@@ -1,0 +1,2 @@
+# The published results were computed with NumPy 2.3.5 on Python 3.12.16.
+numpy

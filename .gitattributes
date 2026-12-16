@@ -1,0 +1,6 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+# Preserve the original CSV writer's CRLF record terminators across platforms.
+*.csv -text
+*.pdf binary

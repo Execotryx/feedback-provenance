@@ -1,0 +1,11 @@
+test_bounds_and_crossing (__main__.Tests.test_bounds_and_crossing) ... ok
+test_equal_design (__main__.Tests.test_equal_design) ... ok
+test_exact_posterior (__main__.Tests.test_exact_posterior) ... ok
+test_full_four_state_tree (__main__.Tests.test_full_four_state_tree) ... ok
+test_no_batch_effect (__main__.Tests.test_no_batch_effect) ... ok
+test_tail_rational (__main__.Tests.test_tail_rational) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.161s
+
+OK
