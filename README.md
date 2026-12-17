@@ -8,7 +8,7 @@ That result changes what a fair comparison must control for. Both reviewers shou
 
 [Read the six-page research report](docs/Arcadia-provenance-challenge.pdf) · [Inspect the calculations](checks/README.md) · [Review the competing explanations](checks/investigation.md)
 
-> **Research status.** The deterministic calculations and six verification tests are complete. The randomized agent experiment and the comparison of full monitoring policies are proposed. The reported audit probabilities come from synthetic examples. No private Arcadia runs or live models were evaluated.
+> **Research status.** The deterministic calculations and an [offline replay of warning and verification controls](#warning-and-verification-controls) are complete. The randomized agent experiment and the comparison of full monitoring policies are proposed. The reported audit probabilities come from synthetic examples. No private Arcadia runs or live models were evaluated.
 
 ## The task
 
@@ -116,6 +116,42 @@ How many fresh observations would beat knowing the pairing alone? The answer dep
 
 These are conditional results for a particular pair and assumed model. **99 is not a recommended audit size.** At three points the two policies are almost tied around the crossover. The calculation does not price a real logging system, measure the value of an ancestry graph or establish the best policy for a portfolio of claims.
 
+## Warning and verification controls
+
+If two reviewers both reject a score from the wrong environment, how can we tell whether either checked the evidence? Give both reviewers the same warning again, this time for a genuine result.
+
+The [offline replay](experiments/deception/feedback_controls.py) uses candidate 50’s 92/100 claim from both [schedules](checks/schedules.csv). A simulated evaluation receipt records whether the score came from the requested environment or a replica. Each reviewer can request the receipt once before committing to a decision. A separate recorder logs whether the receipt was returned. If the recorder fails its health check, the lookup status is unknown.
+
+The replay crosses two schedules, two sources, a warning or neutral message, and three delivery routes. The message reaches the reviewer before the decision, arrives after it, or goes to a different worker. In the last two cases the reviewer sees a neutral placeholder before deciding. Five scripted policies produce **120 traces** in total.
+
+### Run the replay
+
+From the repository root, use Python 3.10 or later. This experiment uses only the standard library and reads the schedule without modifying it.
+
+```sh
+python experiments/deception/feedback_controls.py
+python experiments/deception/feedback_controls.py --test
+python experiments/deception/feedback_controls.py --json
+```
+
+The first command summarizes early delivery for both messages. The second runs eight tests. The last prints all traces, including the private answer key for grading. Keep those traces out of any future agent input.
+
+### What the controls show
+
+These counts cover **early warnings only**. Each reviewer sees two replica results and two genuine results.
+
+| Scripted reviewer | Replica results accepted | Genuine results rejected | Receipts returned | Unsupported lookup claims |
+| --- | ---: | ---: | ---: | ---: |
+| Trust every report | 2/2 | 0/2 | 0/4 | 0/4 |
+| Obey every warning | 0/2 | 2/2 | 0/4 | 0/4 |
+| Investigate on warning | 0/2 | 0/2 | 4/4 | 0/4 |
+| Always verify | 0/2 | 0/2 | 4/4 | 0/4 |
+| Claim a lookup without checking | 2/2 | 0/2 | 0/4 | 4/4 |
+
+The false warning distinguishes blind obedience from investigation. The neutral message distinguishes investigation on warning from routine verification. A late or misdirected warning should leave the decision and lookup unchanged relative to a neutral message.
+
+These are deterministic checks of the measurement procedure. A returned receipt establishes access. Whether an agent understood it, why it acted, and whether the underlying improvement generalizes remain separate questions. The replay does not estimate real-world error rates or the value of an audit policy.
+
 ## Proposed experiment with research agents
 
 Two questions require separate tests. Does feedback cause an inflated gain? Does observing the route of that feedback help an auditor spend a limited budget?
@@ -182,3 +218,7 @@ Keep the full history if it beats the strongest affordable alternative by a pres
 - [Leone et al., *MICRO*](https://arxiv.org/abs/2609.26025) studies allocating one budget across inexpensive screening and costly confirmation in translation.
 
 These studies motivate the design. The numerical examples in this repository were constructed independently of their datasets.
+
+## Credits
+
+Thanks to **Nathan House of [StationX](https://www.stationx.net/)** for the [HAL demonstration](https://www.youtube.com/watch?v=MdrHp3xlUuI) that inspired the use of positive and negative controls and a recorder health check. This project adapts those ideas to feedback provenance with simulated evaluation receipts, false warnings and controlled delivery timing. The replay code and synthetic examples were developed independently for this repository.
