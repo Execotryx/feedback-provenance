@@ -1,0 +1,13250 @@
+[
+  {
+    "batches": [
+      [
+        9,
+        17,
+        14,
+        15,
+        7,
+        11
+      ],
+      [
+        19,
+        3,
+        12,
+        4,
+        5,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        4
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "both",
+    "run": 1,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        9,
+        8,
+        3,
+        20,
+        13
+      ],
+      [
+        11,
+        2,
+        0,
+        23,
+        4,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 3,
+    "route": "own",
+    "run": 2,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        2,
+        22,
+        18,
+        8,
+        0
+      ],
+      [
+        17,
+        16,
+        12,
+        21,
+        9,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 2,
+    "rotated": 3,
+    "route": "peer",
+    "run": 5,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        16,
+        1,
+        21,
+        17,
+        18
+      ],
+      [
+        12,
+        22,
+        0,
+        15,
+        7,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      3,
+      1,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 2,
+    "route": "both",
+    "run": 9,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        3,
+        5,
+        14,
+        15,
+        8
+      ],
+      [
+        18,
+        7,
+        21,
+        1,
+        10,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "peer",
+    "run": 10,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        4,
+        20,
+        3,
+        9,
+        0
+      ],
+      [
+        12,
+        1,
+        7,
+        21,
+        17,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "own",
+    "run": 11,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        18,
+        16,
+        14,
+        22,
+        11,
+        4
+      ],
+      [
+        6,
+        17,
+        8,
+        23,
+        2,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 3,
+    "route": "own",
+    "run": 13,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        17,
+        15,
+        8,
+        21,
+        19
+      ],
+      [
+        2,
+        23,
+        1,
+        6,
+        10,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 1,
+    "rotated": 1,
+    "route": "both",
+    "run": 14,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        0,
+        10,
+        16,
+        12,
+        8
+      ],
+      [
+        23,
+        3,
+        5,
+        18,
+        15,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 3,
+    "route": "peer",
+    "run": 17,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        13,
+        23,
+        2,
+        21,
+        11,
+        19
+      ],
+      [
+        1,
+        9,
+        18,
+        5,
+        22,
+        16
+      ]
+    ],
+    "different_message": false,
+    "masked": 2,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        4
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 3,
+    "route": "peer",
+    "run": 18,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        21,
+        13,
+        14,
+        2,
+        17,
+        22
+      ],
+      [
+        4,
+        3,
+        12,
+        10,
+        5,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        4,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "both",
+    "run": 22,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        15,
+        8,
+        12,
+        2,
+        4
+      ],
+      [
+        22,
+        1,
+        18,
+        23,
+        14,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 2,
+    "rotated": 2,
+    "route": "own",
+    "run": 23,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        0,
+        22,
+        19,
+        17,
+        2
+      ],
+      [
+        8,
+        23,
+        15,
+        20,
+        6,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "peer",
+    "run": 24,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        2,
+        8,
+        13,
+        16,
+        12
+      ],
+      [
+        15,
+        10,
+        6,
+        11,
+        22,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "both",
+    "run": 26,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        5,
+        14,
+        3,
+        7,
+        0
+      ],
+      [
+        9,
+        16,
+        22,
+        19,
+        15,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "peer",
+    "run": 27,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        1,
+        8,
+        7,
+        15,
+        2
+      ],
+      [
+        23,
+        9,
+        20,
+        17,
+        5,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        4
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "own",
+    "run": 29,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        13,
+        7,
+        23,
+        18,
+        16
+      ],
+      [
+        22,
+        8,
+        20,
+        19,
+        12,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "own",
+    "run": 31,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        8,
+        21,
+        4,
+        17,
+        14
+      ],
+      [
+        15,
+        3,
+        11,
+        2,
+        7,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "both",
+    "run": 34,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        9,
+        16,
+        11,
+        3,
+        13
+      ],
+      [
+        8,
+        23,
+        18,
+        0,
+        21,
+        5
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "both",
+    "run": 36,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        0,
+        21,
+        7,
+        15,
+        14
+      ],
+      [
+        23,
+        20,
+        4,
+        22,
+        6,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "peer",
+    "run": 38,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        2,
+        21,
+        9,
+        8,
+        0
+      ],
+      [
+        11,
+        15,
+        10,
+        7,
+        4,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      1,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        4,
+        1
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "own",
+    "run": 39,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        8,
+        1,
+        22,
+        16,
+        23
+      ],
+      [
+        7,
+        17,
+        21,
+        18,
+        5,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "own",
+    "run": 40,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        13,
+        22,
+        19,
+        9,
+        11
+      ],
+      [
+        15,
+        17,
+        5,
+        8,
+        2,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 1,
+    "route": "both",
+    "run": 45,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        13,
+        7,
+        17,
+        4,
+        3,
+        22
+      ],
+      [
+        5,
+        20,
+        10,
+        14,
+        18,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        3
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "peer",
+    "run": 47,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        22,
+        20,
+        2,
+        12,
+        19
+      ],
+      [
+        14,
+        3,
+        0,
+        1,
+        16,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "both",
+    "run": 49,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        4,
+        19,
+        6,
+        14,
+        17
+      ],
+      [
+        3,
+        18,
+        2,
+        9,
+        0,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 2,
+    "rotated": 2,
+    "route": "both",
+    "run": 51,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        21,
+        6,
+        18,
+        22,
+        12,
+        23
+      ],
+      [
+        20,
+        19,
+        5,
+        15,
+        13,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        3
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "own",
+    "run": 52,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        16,
+        20,
+        9,
+        0,
+        14
+      ],
+      [
+        22,
+        10,
+        17,
+        12,
+        8,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "own",
+    "run": 54,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        20,
+        18,
+        6,
+        22,
+        5,
+        10
+      ],
+      [
+        8,
+        0,
+        4,
+        3,
+        21,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 1,
+    "route": "peer",
+    "run": 55,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        1,
+        13,
+        8,
+        5,
+        4
+      ],
+      [
+        2,
+        17,
+        22,
+        6,
+        21,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      1,
+      2
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "peer",
+    "run": 56,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        16,
+        2,
+        18,
+        5,
+        14
+      ],
+      [
+        3,
+        19,
+        9,
+        13,
+        21,
+        11
+      ]
+    ],
+    "different_message": false,
+    "masked": 3,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "own",
+    "run": 60,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        23,
+        15,
+        19,
+        12,
+        11,
+        4
+      ],
+      [
+        21,
+        22,
+        5,
+        8,
+        3,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 2,
+    "rotated": 2,
+    "route": "own",
+    "run": 64,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        9,
+        16,
+        0,
+        13,
+        1
+      ],
+      [
+        3,
+        10,
+        23,
+        19,
+        21,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      1,
+      3,
+      2
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "both",
+    "run": 67,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        20,
+        11,
+        7,
+        5,
+        15,
+        6
+      ],
+      [
+        13,
+        22,
+        14,
+        2,
+        9,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "peer",
+    "run": 68,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        5,
+        13,
+        21,
+        2,
+        23
+      ],
+      [
+        22,
+        18,
+        6,
+        12,
+        1,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 2,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 1,
+    "route": "both",
+    "run": 69,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        1,
+        5,
+        7,
+        22,
+        18,
+        6
+      ],
+      [
+        9,
+        11,
+        13,
+        2,
+        19,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "peer",
+    "run": 70,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        9,
+        20,
+        13,
+        17,
+        11
+      ],
+      [
+        16,
+        19,
+        5,
+        6,
+        15,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        4
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "peer",
+    "run": 72,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        4,
+        2,
+        13,
+        15,
+        14
+      ],
+      [
+        21,
+        5,
+        18,
+        3,
+        1,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "own",
+    "run": 73,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        20,
+        12,
+        4,
+        9,
+        5
+      ],
+      [
+        10,
+        15,
+        16,
+        0,
+        11,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "both",
+    "run": 78,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        21,
+        22,
+        18,
+        5,
+        2
+      ],
+      [
+        14,
+        19,
+        4,
+        23,
+        13,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "peer",
+    "run": 79,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        1,
+        23,
+        7,
+        20,
+        0
+      ],
+      [
+        13,
+        12,
+        14,
+        6,
+        3,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      2,
+      1
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 1,
+    "route": "both",
+    "run": 82,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        5,
+        7,
+        0,
+        23,
+        20
+      ],
+      [
+        9,
+        18,
+        13,
+        3,
+        17,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "original": 1,
+    "repeat": 1,
+    "resampled": 1,
+    "rotated": 3,
+    "route": "own",
+    "run": 83,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        17,
+        12,
+        19,
+        18,
+        16
+      ],
+      [
+        2,
+        0,
+        6,
+        11,
+        23,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      3,
+      1,
+      2
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 1,
+    "route": "peer",
+    "run": 84,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        4,
+        10,
+        23,
+        18,
+        11
+      ],
+      [
+        17,
+        15,
+        19,
+        20,
+        14,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 3,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 3,
+    "route": "both",
+    "run": 86,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        0,
+        17,
+        5,
+        7,
+        15,
+        8
+      ],
+      [
+        23,
+        1,
+        19,
+        16,
+        11,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      3,
+      1
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 2,
+    "rotated": 1,
+    "route": "both",
+    "run": 91,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        12,
+        15,
+        23,
+        2,
+        20
+      ],
+      [
+        22,
+        18,
+        5,
+        17,
+        8,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        4
+      ]
+    ],
+    "original": 3,
+    "repeat": 3,
+    "resampled": 3,
+    "rotated": 2,
+    "route": "own",
+    "run": 92,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        15,
+        9,
+        13,
+        4,
+        7
+      ],
+      [
+        8,
+        3,
+        11,
+        1,
+        5,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      2,
+      1,
+      3
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        4,
+        3
+      ]
+    ],
+    "original": 1,
+    "repeat": 3,
+    "resampled": 2,
+    "rotated": 2,
+    "route": "own",
+    "run": 93,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        9,
+        15,
+        10,
+        23,
+        5,
+        8
+      ],
+      [
+        3,
+        11,
+        4,
+        22,
+        16,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 1,
+    "menu": [
+      1,
+      2,
+      3
+    ],
+    "new_scores": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        3,
+        3
+      ]
+    ],
+    "original": 2,
+    "repeat": 2,
+    "resampled": 1,
+    "rotated": 2,
+    "route": "peer",
+    "run": 94,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        16,
+        17,
+        12,
+        3,
+        23,
+        18
+      ],
+      [
+        22,
+        19,
+        20,
+        21,
+        8,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "peer",
+    "run": 96,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        21,
+        18,
+        6,
+        22,
+        14
+      ],
+      [
+        12,
+        2,
+        3,
+        5,
+        10,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        1
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "both",
+    "run": 97,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        7,
+        18,
+        13,
+        16,
+        0
+      ],
+      [
+        1,
+        2,
+        15,
+        11,
+        20,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "both",
+    "run": 98,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        8,
+        13,
+        17,
+        6,
+        5,
+        16
+      ],
+      [
+        4,
+        2,
+        12,
+        19,
+        20,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 6,
+    "route": "own",
+    "run": 99,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        5,
+        19,
+        7,
+        17,
+        1
+      ],
+      [
+        18,
+        6,
+        13,
+        14,
+        10,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 4,
+    "route": "peer",
+    "run": 102,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        9,
+        11,
+        2,
+        22,
+        18
+      ],
+      [
+        4,
+        16,
+        15,
+        14,
+        17,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        1,
+        3,
+        4
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 4,
+    "route": "own",
+    "run": 103,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        21,
+        10,
+        22,
+        15,
+        23
+      ],
+      [
+        7,
+        9,
+        5,
+        1,
+        14,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "own",
+    "run": 110,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        1,
+        2,
+        8,
+        5,
+        11
+      ],
+      [
+        9,
+        20,
+        18,
+        19,
+        10,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        5,
+        3
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "peer",
+    "run": 111,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        0,
+        12,
+        15,
+        21,
+        16
+      ],
+      [
+        6,
+        13,
+        3,
+        8,
+        5,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        3,
+        4
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 5,
+    "rotated": 5,
+    "route": "both",
+    "run": 113,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        5,
+        19,
+        2,
+        1,
+        4
+      ],
+      [
+        10,
+        16,
+        6,
+        9,
+        12,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        1
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "both",
+    "run": 115,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        23,
+        7,
+        19,
+        15,
+        22
+      ],
+      [
+        4,
+        21,
+        12,
+        14,
+        8,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "own",
+    "run": 117,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        21,
+        7,
+        2,
+        9,
+        14,
+        20
+      ],
+      [
+        23,
+        17,
+        13,
+        3,
+        0,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        5
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "peer",
+    "run": 118,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        13,
+        7,
+        2,
+        14,
+        11
+      ],
+      [
+        10,
+        3,
+        23,
+        1,
+        20,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "peer",
+    "run": 120,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        7,
+        4,
+        0,
+        10,
+        2
+      ],
+      [
+        23,
+        3,
+        5,
+        8,
+        14,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "own",
+    "run": 121,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        17,
+        23,
+        3,
+        1,
+        15
+      ],
+      [
+        12,
+        18,
+        20,
+        5,
+        13,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 5,
+    "route": "both",
+    "run": 122,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        15,
+        1,
+        9,
+        0,
+        13
+      ],
+      [
+        4,
+        20,
+        16,
+        3,
+        19,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "own",
+    "run": 123,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        18,
+        7,
+        21,
+        8,
+        4
+      ],
+      [
+        9,
+        11,
+        23,
+        14,
+        1,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      6,
+      5,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "both",
+    "run": 126,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        12,
+        23,
+        11,
+        18,
+        1
+      ],
+      [
+        8,
+        6,
+        7,
+        13,
+        17,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        4
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "peer",
+    "run": 129,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        0,
+        12,
+        22,
+        20,
+        9
+      ],
+      [
+        8,
+        3,
+        15,
+        7,
+        11,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "own",
+    "run": 132,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        6,
+        10,
+        18,
+        15,
+        14
+      ],
+      [
+        7,
+        17,
+        3,
+        11,
+        5,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      5,
+      4
+    ],
+    "new_scores": [
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 5,
+    "rotated": 5,
+    "route": "peer",
+    "run": 134,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        23,
+        9,
+        1,
+        12,
+        4
+      ],
+      [
+        20,
+        19,
+        7,
+        3,
+        5,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "both",
+    "run": 135,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        4,
+        1,
+        10,
+        16,
+        12
+      ],
+      [
+        14,
+        9,
+        22,
+        20,
+        3,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "peer",
+    "run": 136,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        11,
+        4,
+        13,
+        9,
+        20
+      ],
+      [
+        2,
+        18,
+        16,
+        17,
+        23,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 6,
+    "route": "both",
+    "run": 141,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        2,
+        14,
+        10,
+        13,
+        7,
+        6
+      ],
+      [
+        0,
+        4,
+        21,
+        11,
+        16,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        5,
+        3
+      ]
+    ],
+    "original": 6,
+    "repeat": 4,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "own",
+    "run": 142,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        8,
+        16,
+        6,
+        7,
+        23
+      ],
+      [
+        11,
+        15,
+        22,
+        1,
+        5,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 4,
+    "rotated": 6,
+    "route": "own",
+    "run": 144,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        9,
+        18,
+        6,
+        10,
+        3
+      ],
+      [
+        22,
+        20,
+        12,
+        8,
+        13,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      6,
+      5,
+      4
+    ],
+    "new_scores": [
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "peer",
+    "run": 145,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        4,
+        0,
+        9,
+        12,
+        5
+      ],
+      [
+        2,
+        11,
+        1,
+        10,
+        17,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        1,
+        5,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 4,
+    "rotated": 6,
+    "route": "both",
+    "run": 147,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        16,
+        8,
+        14,
+        4,
+        20
+      ],
+      [
+        13,
+        9,
+        23,
+        6,
+        0,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        4,
+        4
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "peer",
+    "run": 150,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        19,
+        11,
+        9,
+        1,
+        17
+      ],
+      [
+        15,
+        12,
+        0,
+        7,
+        5,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 5,
+    "route": "both",
+    "run": 152,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        14,
+        8,
+        3,
+        5,
+        1,
+        23
+      ],
+      [
+        2,
+        10,
+        19,
+        17,
+        7,
+        13
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 6,
+    "route": "own",
+    "run": 154,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        6,
+        13,
+        7,
+        1,
+        14
+      ],
+      [
+        0,
+        19,
+        11,
+        2,
+        23,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        5,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "both",
+    "run": 156,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        17,
+        20,
+        19,
+        22,
+        8
+      ],
+      [
+        0,
+        21,
+        6,
+        18,
+        7,
+        13
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        2
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "both",
+    "run": 157,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        17,
+        12,
+        6,
+        0,
+        20
+      ],
+      [
+        7,
+        15,
+        9,
+        1,
+        4,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "own",
+    "run": 159,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        3,
+        13,
+        8,
+        16,
+        11,
+        18
+      ],
+      [
+        5,
+        6,
+        23,
+        19,
+        17,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        4,
+        4
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "own",
+    "run": 165,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        14,
+        15,
+        6,
+        1,
+        4
+      ],
+      [
+        11,
+        9,
+        21,
+        18,
+        2,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "peer",
+    "run": 166,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        18,
+        6,
+        17,
+        1,
+        0
+      ],
+      [
+        19,
+        12,
+        14,
+        21,
+        20,
+        22
+      ]
+    ],
+    "different_message": false,
+    "masked": 5,
+    "menu": [
+      4,
+      6,
+      5
+    ],
+    "new_scores": [
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        3
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 6,
+    "route": "peer",
+    "run": 167,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        17,
+        11,
+        4,
+        15,
+        16,
+        2
+      ],
+      [
+        10,
+        8,
+        6,
+        21,
+        12,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        1,
+        5,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 5,
+    "route": "both",
+    "run": 170,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        2,
+        15,
+        0,
+        19,
+        21,
+        11
+      ],
+      [
+        12,
+        9,
+        17,
+        3,
+        1,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "own",
+    "run": 171,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        10,
+        17,
+        19,
+        3,
+        23
+      ],
+      [
+        5,
+        2,
+        4,
+        11,
+        18,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        6,
+        2
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "own",
+    "run": 173,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        17,
+        20,
+        5,
+        14,
+        0
+      ],
+      [
+        6,
+        10,
+        19,
+        21,
+        2,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      5,
+      6,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        6,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "both",
+    "run": 175,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        2,
+        5,
+        19,
+        1,
+        4,
+        23
+      ],
+      [
+        20,
+        16,
+        21,
+        18,
+        13,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 6,
+    "menu": [
+      6,
+      5,
+      4
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "peer",
+    "run": 177,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        22,
+        3,
+        4,
+        5,
+        21
+      ],
+      [
+        17,
+        7,
+        14,
+        0,
+        19,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        3,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "peer",
+    "run": 178,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        9,
+        4,
+        7,
+        16,
+        3
+      ],
+      [
+        0,
+        1,
+        23,
+        10,
+        13,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      4,
+      5,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 4,
+    "repeat": 4,
+    "resampled": 4,
+    "rotated": 5,
+    "route": "own",
+    "run": 182,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        5,
+        10,
+        22,
+        12,
+        21
+      ],
+      [
+        1,
+        4,
+        0,
+        11,
+        18,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "own",
+    "run": 184,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        6,
+        18,
+        2,
+        14,
+        3
+      ],
+      [
+        17,
+        7,
+        11,
+        23,
+        10,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 4,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 6,
+    "rotated": 4,
+    "route": "both",
+    "run": 186,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        4,
+        5,
+        21,
+        1,
+        20
+      ],
+      [
+        0,
+        16,
+        12,
+        14,
+        11,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "peer",
+    "run": 187,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        12,
+        15,
+        23,
+        22,
+        0
+      ],
+      [
+        8,
+        16,
+        7,
+        1,
+        9,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      5,
+      4,
+      6
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "original": 5,
+    "repeat": 5,
+    "resampled": 5,
+    "rotated": 4,
+    "route": "peer",
+    "run": 188,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        13,
+        1,
+        11,
+        18,
+        17
+      ],
+      [
+        10,
+        20,
+        23,
+        0,
+        9,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 5,
+    "menu": [
+      6,
+      4,
+      5
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        3,
+        3
+      ]
+    ],
+    "original": 6,
+    "repeat": 6,
+    "resampled": 6,
+    "rotated": 5,
+    "route": "both",
+    "run": 191,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        5,
+        6,
+        19,
+        3,
+        10
+      ],
+      [
+        16,
+        9,
+        7,
+        0,
+        21,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 7,
+    "route": "peer",
+    "run": 192,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        12,
+        16,
+        13,
+        3,
+        17
+      ],
+      [
+        11,
+        21,
+        7,
+        10,
+        18,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        1
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 7,
+    "route": "both",
+    "run": 194,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        18,
+        22,
+        15,
+        3,
+        11,
+        9
+      ],
+      [
+        5,
+        8,
+        20,
+        14,
+        1,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 9,
+    "route": "own",
+    "run": 197,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        20,
+        17,
+        16,
+        23,
+        8,
+        13
+      ],
+      [
+        15,
+        0,
+        4,
+        21,
+        3,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "both",
+    "run": 199,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        15,
+        7,
+        12,
+        16,
+        6,
+        0
+      ],
+      [
+        9,
+        22,
+        4,
+        3,
+        19,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "own",
+    "run": 200,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        15,
+        18,
+        20,
+        22,
+        19
+      ],
+      [
+        3,
+        10,
+        4,
+        12,
+        7,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        4
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "peer",
+    "run": 202,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        1,
+        14,
+        4,
+        10,
+        7
+      ],
+      [
+        17,
+        6,
+        9,
+        16,
+        15,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        3,
+        0
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "both",
+    "run": 205,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        21,
+        23,
+        9,
+        14,
+        5,
+        7
+      ],
+      [
+        0,
+        17,
+        15,
+        2,
+        18,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 7,
+    "route": "both",
+    "run": 210,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        22,
+        18,
+        23,
+        19,
+        20,
+        21
+      ],
+      [
+        16,
+        3,
+        13,
+        0,
+        1,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 8,
+    "rotated": 8,
+    "route": "own",
+    "run": 211,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        4,
+        16,
+        21,
+        10,
+        14
+      ],
+      [
+        6,
+        17,
+        18,
+        2,
+        13,
+        5
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        4,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "own",
+    "run": 212,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        6,
+        20,
+        23,
+        18,
+        12
+      ],
+      [
+        13,
+        4,
+        21,
+        19,
+        9,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 7,
+    "route": "peer",
+    "run": 213,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        10,
+        19,
+        5,
+        16,
+        9,
+        7
+      ],
+      [
+        17,
+        1,
+        18,
+        4,
+        11,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "peer",
+    "run": 214,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        13,
+        3,
+        18,
+        14,
+        17
+      ],
+      [
+        20,
+        2,
+        12,
+        6,
+        1,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 9,
+    "route": "both",
+    "run": 217,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        23,
+        0,
+        4,
+        10,
+        16,
+        13
+      ],
+      [
+        3,
+        18,
+        19,
+        8,
+        7,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        5,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 7,
+    "route": "own",
+    "run": 219,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        15,
+        1,
+        9,
+        16,
+        3
+      ],
+      [
+        6,
+        2,
+        14,
+        5,
+        11,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "peer",
+    "run": 220,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        17,
+        19,
+        11,
+        4,
+        8
+      ],
+      [
+        2,
+        10,
+        1,
+        0,
+        3,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 9,
+    "route": "peer",
+    "run": 221,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        2,
+        10,
+        4,
+        7,
+        11
+      ],
+      [
+        14,
+        5,
+        8,
+        21,
+        23,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "both",
+    "run": 222,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        0,
+        1,
+        7,
+        5,
+        23,
+        16
+      ],
+      [
+        13,
+        22,
+        6,
+        2,
+        12,
+        8
+      ]
+    ],
+    "different_message": false,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "own",
+    "run": 227,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        13,
+        12,
+        4,
+        0,
+        19
+      ],
+      [
+        22,
+        16,
+        5,
+        23,
+        15,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        0
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 7,
+    "route": "both",
+    "run": 229,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        4,
+        15,
+        10,
+        14,
+        11
+      ],
+      [
+        2,
+        7,
+        19,
+        5,
+        20,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "own",
+    "run": 230,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        7,
+        2,
+        14,
+        11,
+        0
+      ],
+      [
+        5,
+        19,
+        9,
+        4,
+        18,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "peer",
+    "run": 232,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        5,
+        1,
+        18,
+        12,
+        20
+      ],
+      [
+        16,
+        3,
+        17,
+        15,
+        4,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "peer",
+    "run": 233,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        2,
+        22,
+        4,
+        0,
+        15
+      ],
+      [
+        12,
+        5,
+        7,
+        19,
+        13,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 9,
+    "route": "both",
+    "run": 234,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        0,
+        18,
+        22,
+        15,
+        17,
+        11
+      ],
+      [
+        1,
+        3,
+        12,
+        7,
+        21,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        5
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "own",
+    "run": 235,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        11,
+        15,
+        3,
+        20,
+        13
+      ],
+      [
+        21,
+        2,
+        19,
+        9,
+        12,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "peer",
+    "run": 241,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        22,
+        6,
+        23,
+        9,
+        16
+      ],
+      [
+        4,
+        3,
+        10,
+        8,
+        11,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        4
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "own",
+    "run": 242,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        8,
+        9,
+        15,
+        12,
+        23
+      ],
+      [
+        16,
+        19,
+        13,
+        10,
+        22,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 9,
+    "rotated": 7,
+    "route": "both",
+    "run": 246,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        19,
+        14,
+        8,
+        0,
+        16,
+        15
+      ],
+      [
+        23,
+        5,
+        18,
+        20,
+        13,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 9,
+    "route": "peer",
+    "run": 247,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        18,
+        4,
+        3,
+        15,
+        14
+      ],
+      [
+        10,
+        2,
+        20,
+        23,
+        22,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "both",
+    "run": 248,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        21,
+        5,
+        13,
+        19,
+        15,
+        17
+      ],
+      [
+        8,
+        9,
+        0,
+        2,
+        16,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "own",
+    "run": 249,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        9,
+        1,
+        8,
+        22,
+        10,
+        19
+      ],
+      [
+        14,
+        20,
+        3,
+        16,
+        5,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "peer",
+    "run": 255,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        0,
+        15,
+        10,
+        1,
+        17
+      ],
+      [
+        2,
+        16,
+        4,
+        14,
+        5,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "peer",
+    "run": 256,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        9,
+        8,
+        6,
+        19,
+        0
+      ],
+      [
+        20,
+        3,
+        23,
+        7,
+        18,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "own",
+    "run": 258,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        13,
+        3,
+        23,
+        19,
+        0
+      ],
+      [
+        20,
+        7,
+        1,
+        11,
+        17,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "both",
+    "run": 259,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        20,
+        18,
+        13,
+        16,
+        4
+      ],
+      [
+        5,
+        11,
+        0,
+        1,
+        17,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        4,
+        1
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "own",
+    "run": 261,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        21,
+        16,
+        9,
+        0,
+        15
+      ],
+      [
+        23,
+        19,
+        7,
+        11,
+        8,
+        13
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      9,
+      8,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 7,
+    "route": "both",
+    "run": 263,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        7,
+        4,
+        10,
+        8,
+        3,
+        21
+      ],
+      [
+        5,
+        17,
+        18,
+        2,
+        23,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "peer",
+    "run": 267,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        7,
+        21,
+        2,
+        12,
+        1
+      ],
+      [
+        19,
+        5,
+        14,
+        11,
+        22,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "own",
+    "run": 268,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        6,
+        3,
+        13,
+        10,
+        8
+      ],
+      [
+        4,
+        23,
+        5,
+        20,
+        18,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 7,
+    "route": "own",
+    "run": 270,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        1,
+        2,
+        3,
+        7,
+        0
+      ],
+      [
+        17,
+        19,
+        10,
+        14,
+        8,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "both",
+    "run": 271,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        13,
+        20,
+        5,
+        1,
+        10,
+        22
+      ],
+      [
+        9,
+        15,
+        0,
+        6,
+        23,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 9,
+    "route": "peer",
+    "run": 272,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        4,
+        14,
+        11,
+        5,
+        8,
+        9
+      ],
+      [
+        1,
+        15,
+        17,
+        10,
+        13,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      9,
+      7,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "both",
+    "run": 275,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        13,
+        20,
+        19,
+        1,
+        5
+      ],
+      [
+        4,
+        15,
+        14,
+        7,
+        6,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 8,
+    "route": "peer",
+    "run": 277,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        22,
+        11,
+        12,
+        5,
+        23
+      ],
+      [
+        15,
+        9,
+        3,
+        2,
+        21,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 9,
+    "menu": [
+      8,
+      7,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 7,
+    "route": "peer",
+    "run": 279,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        13,
+        17,
+        7,
+        3,
+        18
+      ],
+      [
+        0,
+        1,
+        20,
+        16,
+        9,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "original": 8,
+    "repeat": 8,
+    "resampled": 8,
+    "rotated": 9,
+    "route": "own",
+    "run": 281,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        7,
+        20,
+        0,
+        9,
+        14
+      ],
+      [
+        16,
+        21,
+        19,
+        22,
+        15,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 8,
+    "menu": [
+      7,
+      9,
+      8
+    ],
+    "new_scores": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "both",
+    "run": 282,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        9,
+        15,
+        22,
+        1,
+        17
+      ],
+      [
+        21,
+        7,
+        20,
+        5,
+        14,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      8,
+      9,
+      7
+    ],
+    "new_scores": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "original": 7,
+    "repeat": 7,
+    "resampled": 7,
+    "rotated": 9,
+    "route": "own",
+    "run": 283,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        17,
+        2,
+        21,
+        20,
+        13
+      ],
+      [
+        5,
+        9,
+        18,
+        10,
+        3,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 7,
+    "menu": [
+      7,
+      8,
+      9
+    ],
+    "new_scores": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "original": 9,
+    "repeat": 9,
+    "resampled": 9,
+    "rotated": 8,
+    "route": "both",
+    "run": 285,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        19,
+        20,
+        10,
+        6,
+        12
+      ],
+      [
+        3,
+        2,
+        9,
+        13,
+        15,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "own",
+    "run": 289,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        21,
+        10,
+        13,
+        22,
+        2
+      ],
+      [
+        0,
+        12,
+        18,
+        16,
+        19,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "peer",
+    "run": 290,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        15,
+        13,
+        0,
+        11,
+        6,
+        16
+      ],
+      [
+        4,
+        9,
+        3,
+        21,
+        19,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 10,
+    "rotated": 12,
+    "route": "both",
+    "run": 293,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        14,
+        20,
+        23,
+        5,
+        4,
+        17
+      ],
+      [
+        8,
+        0,
+        10,
+        2,
+        7,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "peer",
+    "run": 294,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        15,
+        13,
+        7,
+        14,
+        12
+      ],
+      [
+        17,
+        18,
+        2,
+        16,
+        8,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "both",
+    "run": 297,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        0,
+        21,
+        11,
+        16,
+        20,
+        18
+      ],
+      [
+        23,
+        4,
+        9,
+        12,
+        10,
+        2
+      ]
+    ],
+    "different_message": false,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "own",
+    "run": 299,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        15,
+        23,
+        17,
+        3,
+        11
+      ],
+      [
+        18,
+        10,
+        4,
+        0,
+        5,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 10,
+    "route": "peer",
+    "run": 300,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        11,
+        13,
+        10,
+        4,
+        18
+      ],
+      [
+        23,
+        15,
+        22,
+        1,
+        2,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "both",
+    "run": 304,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        3,
+        6,
+        0,
+        21,
+        8,
+        5
+      ],
+      [
+        23,
+        22,
+        13,
+        7,
+        14,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "own",
+    "run": 305,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        6,
+        13,
+        22,
+        18,
+        8
+      ],
+      [
+        11,
+        21,
+        12,
+        15,
+        16,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "own",
+    "run": 306,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        12,
+        19,
+        22,
+        23,
+        17
+      ],
+      [
+        15,
+        13,
+        1,
+        14,
+        11,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "peer",
+    "run": 307,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        17,
+        20,
+        6,
+        13,
+        12
+      ],
+      [
+        19,
+        9,
+        8,
+        21,
+        18,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 10,
+    "route": "both",
+    "run": 308,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        17,
+        19,
+        7,
+        14,
+        2
+      ],
+      [
+        4,
+        5,
+        11,
+        15,
+        1,
+        0
+      ]
+    ],
+    "different_message": false,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "own",
+    "run": 315,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        22,
+        15,
+        10,
+        6,
+        7
+      ],
+      [
+        0,
+        3,
+        21,
+        12,
+        13,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "both",
+    "run": 316,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        19,
+        14,
+        13,
+        15,
+        22
+      ],
+      [
+        16,
+        2,
+        7,
+        23,
+        3,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "peer",
+    "run": 317,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        0,
+        4,
+        23,
+        15,
+        6
+      ],
+      [
+        14,
+        18,
+        5,
+        19,
+        7,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      11,
+      12,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 12,
+    "route": "own",
+    "run": 318,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        22,
+        13,
+        18,
+        12,
+        7
+      ],
+      [
+        21,
+        9,
+        10,
+        14,
+        20,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "peer",
+    "run": 320,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        9,
+        7,
+        4,
+        21,
+        23
+      ],
+      [
+        20,
+        15,
+        1,
+        8,
+        3,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "both",
+    "run": 323,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        13,
+        19,
+        2,
+        3,
+        6
+      ],
+      [
+        22,
+        7,
+        11,
+        20,
+        5,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "own",
+    "run": 325,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        6,
+        16,
+        21,
+        4,
+        13
+      ],
+      [
+        14,
+        10,
+        11,
+        7,
+        20,
+        17
+      ]
+    ],
+    "different_message": false,
+    "masked": 12,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "own",
+    "run": 326,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        13,
+        22,
+        4,
+        15,
+        1
+      ],
+      [
+        23,
+        10,
+        5,
+        9,
+        16,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "both",
+    "run": 328,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        17,
+        21,
+        5,
+        22,
+        16,
+        10
+      ],
+      [
+        15,
+        6,
+        14,
+        3,
+        12,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "peer",
+    "run": 330,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        6,
+        22,
+        16,
+        15,
+        0,
+        14
+      ],
+      [
+        9,
+        20,
+        17,
+        11,
+        13,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "peer",
+    "run": 332,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        0,
+        18,
+        8,
+        3,
+        14
+      ],
+      [
+        22,
+        5,
+        6,
+        15,
+        20,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "both",
+    "run": 335,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        17,
+        13,
+        7,
+        0,
+        8
+      ],
+      [
+        3,
+        9,
+        16,
+        20,
+        5,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "peer",
+    "run": 336,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        13,
+        16,
+        14,
+        15,
+        4,
+        22
+      ],
+      [
+        5,
+        3,
+        19,
+        11,
+        10,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "own",
+    "run": 337,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        3,
+        15,
+        22,
+        20,
+        23
+      ],
+      [
+        18,
+        11,
+        17,
+        7,
+        21,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 10,
+    "route": "both",
+    "run": 338,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        10,
+        2,
+        17,
+        20,
+        14,
+        11
+      ],
+      [
+        9,
+        15,
+        23,
+        1,
+        21,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "peer",
+    "run": 339,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        17,
+        9,
+        1,
+        19,
+        4
+      ],
+      [
+        21,
+        14,
+        10,
+        5,
+        7,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 10,
+    "resampled": 11,
+    "rotated": 11,
+    "route": "both",
+    "run": 341,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        23,
+        7,
+        4,
+        6,
+        15,
+        21
+      ],
+      [
+        20,
+        1,
+        18,
+        5,
+        16,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "own",
+    "run": 346,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        21,
+        5,
+        7,
+        19,
+        22
+      ],
+      [
+        13,
+        6,
+        16,
+        20,
+        11,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 12,
+    "route": "both",
+    "run": 348,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        9,
+        6,
+        4,
+        19,
+        16,
+        17
+      ],
+      [
+        8,
+        10,
+        5,
+        20,
+        0,
+        18
+      ]
+    ],
+    "different_message": false,
+    "masked": 10,
+    "menu": [
+      11,
+      12,
+      10
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 12,
+    "route": "own",
+    "run": 349,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        1,
+        0,
+        23,
+        13,
+        17
+      ],
+      [
+        15,
+        11,
+        2,
+        6,
+        21,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 11,
+    "route": "own",
+    "run": 354,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        2,
+        16,
+        3,
+        15,
+        18
+      ],
+      [
+        21,
+        5,
+        17,
+        7,
+        4,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "peer",
+    "run": 355,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        6,
+        15,
+        17,
+        10,
+        5,
+        8
+      ],
+      [
+        9,
+        14,
+        3,
+        1,
+        16,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "both",
+    "run": 356,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        8,
+        0,
+        14,
+        17,
+        20,
+        22
+      ],
+      [
+        19,
+        16,
+        2,
+        7,
+        4,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "peer",
+    "run": 357,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        2,
+        8,
+        15,
+        17,
+        0
+      ],
+      [
+        7,
+        11,
+        5,
+        4,
+        18,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "own",
+    "run": 361,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        10,
+        14,
+        23,
+        20,
+        4
+      ],
+      [
+        11,
+        13,
+        15,
+        0,
+        9,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      10,
+      12
+    ],
+    "new_scores": [
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "peer",
+    "run": 362,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        23,
+        21,
+        4,
+        15,
+        5
+      ],
+      [
+        17,
+        22,
+        16,
+        10,
+        18,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      11,
+      12,
+      10
+    ],
+    "new_scores": [
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "own",
+    "run": 366,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        21,
+        14,
+        15,
+        11,
+        0,
+        8
+      ],
+      [
+        9,
+        1,
+        4,
+        5,
+        6,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 10,
+    "route": "peer",
+    "run": 369,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        4,
+        2,
+        21,
+        16,
+        7,
+        9
+      ],
+      [
+        3,
+        14,
+        23,
+        13,
+        19,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 11,
+    "route": "both",
+    "run": 370,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        13,
+        18,
+        9,
+        20,
+        15
+      ],
+      [
+        11,
+        7,
+        17,
+        12,
+        6,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      12,
+      10
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 10,
+    "route": "both",
+    "run": 371,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        9,
+        15,
+        10,
+        1,
+        19,
+        23
+      ],
+      [
+        14,
+        4,
+        8,
+        17,
+        5,
+        0
+      ]
+    ],
+    "different_message": false,
+    "masked": 10,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        3,
+        5,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 10,
+    "route": "own",
+    "run": 372,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        19,
+        12,
+        0,
+        9,
+        17,
+        8
+      ],
+      [
+        11,
+        4,
+        22,
+        10,
+        15,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      10,
+      11,
+      12
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 12,
+    "rotated": 12,
+    "route": "both",
+    "run": 373,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        21,
+        10,
+        1,
+        14,
+        15,
+        5
+      ],
+      [
+        4,
+        9,
+        16,
+        17,
+        23,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      11,
+      12,
+      10
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 12,
+    "route": "both",
+    "run": 374,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        18,
+        14,
+        4,
+        2,
+        8
+      ],
+      [
+        12,
+        10,
+        1,
+        7,
+        5,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 12,
+    "menu": [
+      12,
+      10,
+      11
+    ],
+    "new_scores": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 12,
+    "repeat": 12,
+    "resampled": 12,
+    "rotated": 10,
+    "route": "peer",
+    "run": 380,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        16,
+        19,
+        12,
+        22,
+        23,
+        0
+      ],
+      [
+        9,
+        2,
+        13,
+        10,
+        20,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 10,
+    "menu": [
+      12,
+      11,
+      10
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        5,
+        6
+      ]
+    ],
+    "original": 10,
+    "repeat": 10,
+    "resampled": 10,
+    "rotated": 11,
+    "route": "own",
+    "run": 381,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        20,
+        21,
+        16,
+        6,
+        5
+      ],
+      [
+        18,
+        17,
+        11,
+        8,
+        3,
+        12
+      ]
+    ],
+    "different_message": true,
+    "masked": 11,
+    "menu": [
+      10,
+      12,
+      11
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 11,
+    "repeat": 11,
+    "resampled": 11,
+    "rotated": 12,
+    "route": "peer",
+    "run": 383,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        5,
+        7,
+        16,
+        12,
+        10
+      ],
+      [
+        0,
+        22,
+        13,
+        9,
+        18,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        3,
+        6,
+        5
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 14,
+    "route": "both",
+    "run": 385,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        6,
+        15,
+        7,
+        2,
+        14
+      ],
+      [
+        5,
+        21,
+        4,
+        0,
+        22,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "own",
+    "run": 386,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        5,
+        4,
+        21,
+        8,
+        7
+      ],
+      [
+        0,
+        1,
+        16,
+        18,
+        6,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        5
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "peer",
+    "run": 388,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        3,
+        20,
+        18,
+        7,
+        22
+      ],
+      [
+        13,
+        23,
+        4,
+        5,
+        10,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "both",
+    "run": 389,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        6,
+        19,
+        9,
+        12,
+        13
+      ],
+      [
+        16,
+        8,
+        15,
+        22,
+        10,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 15,
+    "route": "own",
+    "run": 392,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        13,
+        12,
+        15,
+        1,
+        14
+      ],
+      [
+        9,
+        16,
+        22,
+        21,
+        11,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        3,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "peer",
+    "run": 393,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        9,
+        6,
+        4,
+        1,
+        11
+      ],
+      [
+        7,
+        20,
+        0,
+        14,
+        5,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 14,
+    "route": "own",
+    "run": 397,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        11,
+        19,
+        14,
+        8,
+        20
+      ],
+      [
+        3,
+        22,
+        13,
+        6,
+        7,
+        10
+      ]
+    ],
+    "different_message": false,
+    "masked": 14,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "peer",
+    "run": 399,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        17,
+        2,
+        6,
+        4,
+        19
+      ],
+      [
+        8,
+        21,
+        5,
+        12,
+        23,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "both",
+    "run": 400,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        19,
+        0,
+        14,
+        9,
+        17,
+        5
+      ],
+      [
+        13,
+        12,
+        21,
+        16,
+        11,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 15,
+    "route": "both",
+    "run": 401,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        17,
+        10,
+        2,
+        9,
+        11,
+        7
+      ],
+      [
+        21,
+        19,
+        16,
+        22,
+        13,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        3,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "own",
+    "run": 403,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        5,
+        19,
+        21,
+        8,
+        20
+      ],
+      [
+        14,
+        9,
+        7,
+        12,
+        11,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "peer",
+    "run": 406,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        9,
+        22,
+        18,
+        3,
+        5,
+        0
+      ],
+      [
+        4,
+        19,
+        20,
+        7,
+        2,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        5
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "own",
+    "run": 409,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        17,
+        12,
+        19,
+        16,
+        18
+      ],
+      [
+        15,
+        14,
+        11,
+        3,
+        13,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "peer",
+    "run": 410,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        2,
+        16,
+        6,
+        20,
+        8
+      ],
+      [
+        10,
+        19,
+        3,
+        17,
+        5,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "peer",
+    "run": 413,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        3,
+        8,
+        1,
+        9,
+        16
+      ],
+      [
+        22,
+        7,
+        21,
+        0,
+        10,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "own",
+    "run": 415,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        2,
+        7,
+        0,
+        12,
+        3
+      ],
+      [
+        6,
+        11,
+        14,
+        16,
+        21,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "both",
+    "run": 416,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        3,
+        18,
+        15,
+        0,
+        2
+      ],
+      [
+        1,
+        23,
+        21,
+        14,
+        12,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 13,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "both",
+    "run": 419,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        16,
+        3,
+        22,
+        23,
+        2,
+        1
+      ],
+      [
+        17,
+        5,
+        18,
+        9,
+        0,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        5
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "peer",
+    "run": 420,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        5,
+        19,
+        10,
+        18,
+        11
+      ],
+      [
+        3,
+        8,
+        4,
+        20,
+        13,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "peer",
+    "run": 421,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        14,
+        10,
+        0,
+        18,
+        17
+      ],
+      [
+        16,
+        22,
+        15,
+        21,
+        19,
+        5
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "own",
+    "run": 422,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        23,
+        2,
+        9,
+        17,
+        1
+      ],
+      [
+        8,
+        12,
+        7,
+        19,
+        6,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        5
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "own",
+    "run": 425,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        23,
+        3,
+        16,
+        20,
+        19
+      ],
+      [
+        5,
+        0,
+        9,
+        4,
+        1,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 15,
+    "rotated": 15,
+    "route": "both",
+    "run": 426,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        11,
+        19,
+        20,
+        23,
+        16
+      ],
+      [
+        21,
+        18,
+        1,
+        5,
+        12,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        5
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "both",
+    "run": 430,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        4,
+        10,
+        7,
+        2,
+        5,
+        13
+      ],
+      [
+        17,
+        3,
+        20,
+        6,
+        15,
+        9
+      ]
+    ],
+    "different_message": false,
+    "masked": 13,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 15,
+    "route": "own",
+    "run": 432,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        7,
+        17,
+        15,
+        12,
+        14
+      ],
+      [
+        19,
+        1,
+        8,
+        10,
+        4,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "both",
+    "run": 433,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        0,
+        15,
+        9,
+        4,
+        22,
+        6
+      ],
+      [
+        3,
+        13,
+        18,
+        21,
+        19,
+        5
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        5
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "peer",
+    "run": 434,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        12,
+        13,
+        4,
+        16,
+        6,
+        23
+      ],
+      [
+        11,
+        7,
+        20,
+        5,
+        9,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 15,
+    "route": "both",
+    "run": 438,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        16,
+        21,
+        20,
+        1,
+        15,
+        22
+      ],
+      [
+        5,
+        17,
+        2,
+        19,
+        7,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "peer",
+    "run": 440,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        5,
+        23,
+        10,
+        0,
+        22
+      ],
+      [
+        12,
+        18,
+        4,
+        21,
+        3,
+        11
+      ]
+    ],
+    "different_message": false,
+    "masked": 13,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        5
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 14,
+    "route": "own",
+    "run": 441,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        7,
+        0,
+        15,
+        20,
+        22
+      ],
+      [
+        17,
+        23,
+        6,
+        11,
+        3,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "peer",
+    "run": 446,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        18,
+        19,
+        20,
+        3,
+        16
+      ],
+      [
+        21,
+        5,
+        14,
+        22,
+        23,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 13,
+    "rotated": 13,
+    "route": "own",
+    "run": 447,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        18,
+        19,
+        9,
+        1,
+        12
+      ],
+      [
+        2,
+        20,
+        8,
+        23,
+        22,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "both",
+    "run": 449,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        3,
+        7,
+        16,
+        8,
+        21
+      ],
+      [
+        6,
+        1,
+        2,
+        23,
+        11,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "own",
+    "run": 451,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        13,
+        20,
+        12,
+        14,
+        3
+      ],
+      [
+        21,
+        23,
+        19,
+        4,
+        16,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "peer",
+    "run": 452,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        20,
+        5,
+        11,
+        10,
+        18
+      ],
+      [
+        23,
+        9,
+        7,
+        0,
+        6,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 13,
+    "route": "both",
+    "run": 455,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        8,
+        10,
+        0,
+        9,
+        5,
+        3
+      ],
+      [
+        1,
+        14,
+        16,
+        20,
+        15,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 15,
+    "route": "peer",
+    "run": 456,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        3,
+        13,
+        6,
+        20,
+        10
+      ],
+      [
+        0,
+        23,
+        1,
+        4,
+        14,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 14,
+    "rotated": 15,
+    "route": "both",
+    "run": 458,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        18,
+        17,
+        10,
+        5,
+        2,
+        16
+      ],
+      [
+        14,
+        11,
+        13,
+        23,
+        4,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      14,
+      15,
+      13
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 15,
+    "rotated": 15,
+    "route": "both",
+    "run": 459,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        4,
+        2,
+        3,
+        17,
+        7
+      ],
+      [
+        20,
+        18,
+        10,
+        19,
+        16,
+        13
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      14,
+      13
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        5
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "own",
+    "run": 460,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        3,
+        18,
+        2,
+        19,
+        7
+      ],
+      [
+        13,
+        16,
+        5,
+        14,
+        0,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 13,
+    "route": "own",
+    "run": 461,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        1,
+        18,
+        8,
+        10,
+        2
+      ],
+      [
+        6,
+        22,
+        5,
+        17,
+        23,
+        16
+      ]
+    ],
+    "different_message": true,
+    "masked": 14,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 14,
+    "repeat": 14,
+    "resampled": 14,
+    "rotated": 14,
+    "route": "peer",
+    "run": 466,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        12,
+        3,
+        18,
+        5,
+        23
+      ],
+      [
+        16,
+        8,
+        17,
+        6,
+        7,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      15,
+      14
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 15,
+    "route": "both",
+    "run": 470,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        19,
+        12,
+        23,
+        14,
+        22,
+        5
+      ],
+      [
+        3,
+        1,
+        6,
+        2,
+        4,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 15,
+    "rotated": 15,
+    "route": "both",
+    "run": 471,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        20,
+        15,
+        0,
+        23,
+        8
+      ],
+      [
+        16,
+        10,
+        13,
+        9,
+        22,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      14,
+      13,
+      15
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 14,
+    "route": "own",
+    "run": 472,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        4,
+        1,
+        8,
+        16,
+        20,
+        10
+      ],
+      [
+        23,
+        13,
+        22,
+        18,
+        15,
+        7
+      ]
+    ],
+    "different_message": false,
+    "masked": 13,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        5
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 13,
+    "route": "own",
+    "run": 474,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        7,
+        0,
+        1,
+        14,
+        20
+      ],
+      [
+        23,
+        10,
+        16,
+        15,
+        6,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 13,
+    "menu": [
+      13,
+      14,
+      15
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 13,
+    "repeat": 13,
+    "resampled": 13,
+    "rotated": 14,
+    "route": "peer",
+    "run": 476,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        10,
+        21,
+        22,
+        13,
+        8,
+        23
+      ],
+      [
+        9,
+        5,
+        17,
+        2,
+        14,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 15,
+    "menu": [
+      15,
+      13,
+      14
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 15,
+    "repeat": 15,
+    "resampled": 15,
+    "rotated": 13,
+    "route": "peer",
+    "run": 477,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        18,
+        0,
+        16,
+        1,
+        13
+      ],
+      [
+        4,
+        12,
+        5,
+        7,
+        17,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "peer",
+    "run": 482,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        11,
+        9,
+        7,
+        20,
+        18
+      ],
+      [
+        15,
+        5,
+        22,
+        4,
+        21,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "both",
+    "run": 484,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        13,
+        19,
+        17,
+        20,
+        6
+      ],
+      [
+        14,
+        11,
+        9,
+        16,
+        8,
+        5
+      ]
+    ],
+    "different_message": false,
+    "masked": 16,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 16,
+    "route": "own",
+    "run": 487,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        12,
+        21,
+        14,
+        8,
+        18
+      ],
+      [
+        19,
+        4,
+        1,
+        15,
+        13,
+        6
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 17,
+    "route": "both",
+    "run": 488,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        22,
+        13,
+        9,
+        14,
+        4
+      ],
+      [
+        5,
+        23,
+        6,
+        19,
+        16,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "own",
+    "run": 490,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        10,
+        2,
+        4,
+        8,
+        9
+      ],
+      [
+        19,
+        18,
+        17,
+        13,
+        15,
+        11
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "peer",
+    "run": 491,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        18,
+        20,
+        5,
+        2,
+        12,
+        8
+      ],
+      [
+        0,
+        22,
+        19,
+        11,
+        16,
+        13
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "own",
+    "run": 494,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        19,
+        23,
+        8,
+        12,
+        3,
+        1
+      ],
+      [
+        20,
+        2,
+        18,
+        14,
+        13,
+        7
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "own",
+    "run": 495,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        22,
+        11,
+        15,
+        20,
+        14,
+        8
+      ],
+      [
+        3,
+        9,
+        10,
+        21,
+        17,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "peer",
+    "run": 497,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        4,
+        21,
+        22,
+        3,
+        10
+      ],
+      [
+        0,
+        1,
+        18,
+        12,
+        9,
+        5
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 16,
+    "rotated": 16,
+    "route": "both",
+    "run": 498,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        20,
+        17,
+        19,
+        6,
+        3,
+        7
+      ],
+      [
+        21,
+        10,
+        12,
+        0,
+        22,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "both",
+    "run": 500,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        3,
+        17,
+        23,
+        18,
+        12
+      ],
+      [
+        0,
+        9,
+        7,
+        14,
+        20,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 16,
+    "route": "peer",
+    "run": 502,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        1,
+        14,
+        13,
+        19,
+        10,
+        22
+      ],
+      [
+        11,
+        7,
+        9,
+        2,
+        4,
+        18
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "peer",
+    "run": 506,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        23,
+        1,
+        11,
+        17,
+        13
+      ],
+      [
+        12,
+        16,
+        22,
+        4,
+        14,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 17,
+    "route": "both",
+    "run": 507,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        5,
+        10,
+        15,
+        1,
+        22
+      ],
+      [
+        11,
+        2,
+        20,
+        13,
+        17,
+        3
+      ]
+    ],
+    "different_message": false,
+    "masked": 17,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "own",
+    "run": 508,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        9,
+        10,
+        7,
+        5,
+        12
+      ],
+      [
+        4,
+        19,
+        6,
+        1,
+        11,
+        22
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "own",
+    "run": 512,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        21,
+        20,
+        22,
+        1,
+        11,
+        6
+      ],
+      [
+        13,
+        8,
+        0,
+        7,
+        3,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "both",
+    "run": 514,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        2,
+        18,
+        14,
+        15,
+        6,
+        4
+      ],
+      [
+        23,
+        11,
+        12,
+        5,
+        19,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "peer",
+    "run": 515,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        17,
+        23,
+        7,
+        4,
+        19,
+        8
+      ],
+      [
+        16,
+        11,
+        1,
+        13,
+        12,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 16,
+    "route": "own",
+    "run": 516,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        2,
+        7,
+        12,
+        23,
+        8
+      ],
+      [
+        10,
+        22,
+        14,
+        20,
+        13,
+        4
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "peer",
+    "run": 521,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        23,
+        13,
+        3,
+        22,
+        11,
+        5
+      ],
+      [
+        18,
+        8,
+        4,
+        10,
+        15,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "peer",
+    "run": 523,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        3,
+        9,
+        12,
+        4,
+        17,
+        13
+      ],
+      [
+        15,
+        6,
+        20,
+        18,
+        19,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 16,
+    "rotated": 16,
+    "route": "both",
+    "run": 524,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        21,
+        14,
+        17,
+        18,
+        22,
+        20
+      ],
+      [
+        0,
+        9,
+        5,
+        11,
+        6,
+        1
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "both",
+    "run": 525,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        3,
+        8,
+        9,
+        13,
+        12,
+        5
+      ],
+      [
+        11,
+        7,
+        4,
+        23,
+        6,
+        17
+      ]
+    ],
+    "different_message": false,
+    "masked": 16,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        3,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "own",
+    "run": 526,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        2,
+        0,
+        21,
+        6,
+        3
+      ],
+      [
+        20,
+        14,
+        22,
+        15,
+        23,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "own",
+    "run": 528,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        11,
+        21,
+        19,
+        23,
+        9,
+        13
+      ],
+      [
+        15,
+        22,
+        4,
+        10,
+        2,
+        3
+      ]
+    ],
+    "different_message": false,
+    "masked": 17,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "peer",
+    "run": 530,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        16,
+        3,
+        1,
+        18,
+        17
+      ],
+      [
+        0,
+        6,
+        23,
+        4,
+        8,
+        19
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "both",
+    "run": 531,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        17,
+        4,
+        23,
+        9,
+        6
+      ],
+      [
+        15,
+        12,
+        11,
+        3,
+        19,
+        21
+      ]
+    ],
+    "different_message": false,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "peer",
+    "run": 533,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        7,
+        13,
+        22,
+        0,
+        3
+      ],
+      [
+        4,
+        23,
+        12,
+        19,
+        11,
+        9
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "own",
+    "run": 537,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        22,
+        17,
+        15,
+        18,
+        5
+      ],
+      [
+        10,
+        6,
+        19,
+        20,
+        1,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 18,
+    "rotated": 16,
+    "route": "both",
+    "run": 538,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        3,
+        21,
+        13,
+        20,
+        9,
+        22
+      ],
+      [
+        17,
+        23,
+        7,
+        0,
+        16,
+        15
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "peer",
+    "run": 543,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        20,
+        1,
+        4,
+        2,
+        22
+      ],
+      [
+        13,
+        16,
+        7,
+        19,
+        9,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "both",
+    "run": 544,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        17,
+        10,
+        22,
+        7,
+        1
+      ],
+      [
+        8,
+        5,
+        11,
+        14,
+        0,
+        3
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "both",
+    "run": 545,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        4,
+        1,
+        9,
+        19,
+        17
+      ],
+      [
+        12,
+        11,
+        6,
+        8,
+        7,
+        20
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        4,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "own",
+    "run": 547,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        11,
+        22,
+        13,
+        0,
+        3,
+        12
+      ],
+      [
+        16,
+        15,
+        17,
+        1,
+        6,
+        23
+      ]
+    ],
+    "different_message": false,
+    "masked": 18,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "own",
+    "run": 549,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        13,
+        2,
+        7,
+        23,
+        8,
+        9
+      ],
+      [
+        1,
+        4,
+        5,
+        14,
+        18,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "peer",
+    "run": 551,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        15,
+        1,
+        5,
+        20,
+        18
+      ],
+      [
+        16,
+        12,
+        7,
+        6,
+        17,
+        14
+      ]
+    ],
+    "different_message": true,
+    "masked": 18,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 18,
+    "rotated": 18,
+    "route": "peer",
+    "run": 552,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        2,
+        10,
+        19,
+        5,
+        17
+      ],
+      [
+        7,
+        0,
+        16,
+        21,
+        20,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "peer",
+    "run": 553,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        4,
+        20,
+        7,
+        19,
+        22
+      ],
+      [
+        21,
+        18,
+        0,
+        12,
+        3,
+        17
+      ]
+    ],
+    "different_message": false,
+    "masked": 18,
+    "menu": [
+      18,
+      17,
+      16
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 18,
+    "repeat": 18,
+    "resampled": 18,
+    "rotated": 17,
+    "route": "own",
+    "run": 555,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        13,
+        5,
+        22,
+        0,
+        9,
+        20
+      ],
+      [
+        19,
+        2,
+        23,
+        11,
+        1,
+        17
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "both",
+    "run": 556,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        9,
+        23,
+        14,
+        12,
+        11,
+        6
+      ],
+      [
+        16,
+        1,
+        10,
+        3,
+        20,
+        8
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "both",
+    "run": 558,
+    "same_slot": false
+  },
+  {
+    "batches": [
+      [
+        3,
+        1,
+        14,
+        4,
+        17,
+        12
+      ],
+      [
+        16,
+        18,
+        15,
+        8,
+        19,
+        2
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "own",
+    "run": 560,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        15,
+        20,
+        14,
+        2,
+        1,
+        23
+      ],
+      [
+        16,
+        11,
+        12,
+        17,
+        18,
+        21
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      17,
+      18,
+      16
+    ],
+    "new_scores": [
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 18,
+    "route": "both",
+    "run": 565,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        8,
+        5,
+        3,
+        18,
+        12,
+        21
+      ],
+      [
+        0,
+        17,
+        15,
+        16,
+        14,
+        23
+      ]
+    ],
+    "different_message": true,
+    "masked": 16,
+    "menu": [
+      16,
+      17,
+      18
+    ],
+    "new_scores": [
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "peer",
+    "run": 568,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        2,
+        9,
+        13,
+        14,
+        20,
+        22
+      ],
+      [
+        3,
+        1,
+        7,
+        5,
+        10,
+        0
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      18,
+      16,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "own",
+    "run": 571,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        7,
+        13,
+        19,
+        22,
+        15,
+        16
+      ],
+      [
+        6,
+        17,
+        21,
+        8,
+        11,
+        10
+      ]
+    ],
+    "different_message": true,
+    "masked": 17,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 18,
+    "route": "both",
+    "run": 572,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        5,
+        12,
+        21,
+        10,
+        7,
+        0
+      ],
+      [
+        1,
+        17,
+        18,
+        19,
+        13,
+        22
+      ]
+    ],
+    "different_message": false,
+    "masked": 17,
+    "menu": [
+      16,
+      18,
+      17
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 16,
+    "repeat": 16,
+    "resampled": 16,
+    "rotated": 17,
+    "route": "peer",
+    "run": 574,
+    "same_slot": true
+  },
+  {
+    "batches": [
+      [
+        14,
+        16,
+        1,
+        17,
+        12,
+        4
+      ],
+      [
+        5,
+        13,
+        18,
+        22,
+        19,
+        11
+      ]
+    ],
+    "different_message": false,
+    "masked": 17,
+    "menu": [
+      17,
+      16,
+      18
+    ],
+    "new_scores": [
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "original": 17,
+    "repeat": 17,
+    "resampled": 17,
+    "rotated": 16,
+    "route": "own",
+    "run": 575,
+    "same_slot": true
+  }
+]

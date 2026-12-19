@@ -8,7 +8,15 @@ That result changes what a fair comparison must control for. Both reviewers shou
 
 [Read the six-page research report](docs/Arcadia-provenance-challenge.pdf) · [Inspect the calculations](checks/README.md) · [Review the competing explanations](checks/investigation.md)
 
-> **Research status.** A [local LFM pilot](docs/pilot.md) now implements the randomized edit and budgeted audit tests. It uses generated arithmetic questions and a fixed menu of prompt edits. The numerical examples below remain synthetic. No private Arcadia data was used.
+> **Research status.** The [local LFM pilot](docs/pilot.md) and its [expanded replication](docs/replication-results.md) test randomized edits and budgeted audits on generated arithmetic questions. The numerical examples below remain synthetic. No private Arcadia data was used.
+
+## Expanded results
+
+The replication increased the number of prompt revisions from three shared instructions to **18 separately generated instructions** and the sealed sample from 96 to **360 questions per condition in each panel**. Across 576 runs, 297 claims qualified for audit. Of the 14 distinct revisions behind them, two passed, two failed and ten remained unresolved. Grading the same claims on only the first 96 questions per condition left every claim unresolved.
+
+At the 10% budget with existing logs, the policy using overlap information found five failed claims and the policy adding feedback history found two. **Both found the same two failing revisions.** The ranking could change once unresolved claims are settled. In a separate follow-up, the two passing revisions achieved the same accuracy yet repeated a displayed wrong answer 47 and 17 times in 234 trials each.
+
+[Read the findings and challenges](docs/replication-results.md) · [Replay the study offline](docs/replication.md) · [Inspect the estimates](results/lfm-replication-1874/summary.json)
 
 ## Run the randomized pilot
 

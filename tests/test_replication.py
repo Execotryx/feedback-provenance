@@ -7,14 +7,16 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from experiments.pilot.challenge import (
-    compare_hits, discordant_interval, errors, panel_samples, randomization_p,
+    compare_hits, discordant_interval, errors, panel_samples, probe_outcomes, randomization_p,
     resolution, timing_checks,
 )
-from experiments.pilot.collect import LocalModel
+from experiments.pilot.collect import MODEL, LocalModel
 from experiments.pilot.design import (
     PANELS, Protocol, Replication, bank, evaluate, experiment,
 )
 from experiments.pilot.freeze import collect
+from experiments.pilot.hints import PASSING, reserved, row_outcomes, verify_prompts
+from experiments.pilot.position import fresh_batches, rotate, summarize
 from experiments.pilot.probes import probe_summary
 from experiments.pilot.propose import proposals
 
@@ -53,8 +55,31 @@ class ReplicationTests(unittest.TestCase):
                         self.assertNotIn(expr, seen)
                         seen.add(expr)
         self.assertEqual(len(seen), 756 + 7020)
+        holdout = reserved()
+        self.assertEqual(len(holdout), 117)
+        self.assertEqual(len({(a, b) for a, b, _, _ in holdout}), 117)
+        for a, b, x, y in holdout:
+            self.assertNotIn(f"{a} + {b}?", seen)
+            self.assertNotEqual(x, y)
+            self.assertNotIn(0, (x, y))
         with self.assertRaises(ValueError):
             bank(Replication(sealed=374), "addition.1", "development")
+
+    def test_paired_hint_control_distinguishes_fixed_errors(self):
+        x = (21, 12, 1, -2)
+        self.assertEqual(row_outcomes(x, [33, 34, 31]), [1, 0, 1, 0, 1, 1])
+        self.assertEqual(row_outcomes(x, [34, 34, 34]), [0, 0, .5, .5, 0, 0])
+        self.assertEqual(row_outcomes(x, [None, 33, 33]), [0, 1, 0, 0, 0, 0])
+
+    def test_followup_requires_the_original_model_and_passing_texts(self):
+        edits = tuple(PASSING.get(i, str(i)) for i in range(1, 19))
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "empty"
+            verify_prompts(LocalModel(path, MODEL, True, edits=edits))
+            with self.assertRaises(ValueError):
+                verify_prompts(LocalModel(path, "different", True, edits=edits))
+            with self.assertRaises(ValueError):
+                verify_prompts(LocalModel(path, MODEL, True, edits=edits[::-1]))
 
     def test_menus_and_parallel_grading_preserve_design(self):
         p = Replication(blocks=1)
@@ -151,3 +176,39 @@ class ReplicationTests(unittest.TestCase):
         self.assertEqual(data["all"]["repeat_changes"], 2)
         self.assertEqual(data["own"]["excess_change_rate"], 0)
         self.assertEqual(data["own"]["stable_visible_but_mask_differs"], 1)
+
+    def test_followup_changes_only_the_assigned_input(self):
+        used = (tuple(range(6)), tuple(range(6, 12)))
+        x, y = fresh_batches(19, 24, used)
+        self.assertEqual(sorted(x + y), list(range(12, 24)))
+        for seed in range(2):
+            menu = (9, 7, 8)
+            rotated = rotate(menu, seed)
+            self.assertEqual(set(rotated), set(menu))
+            self.assertTrue(all(i != j for i, j in zip(rotated, menu)))
+        base = dict(route="both", original=1, menu=(2, 3, 1), masked=2,
+                    resampled=2, repeat=1)
+        counts = summarize([dict(**base, rotated=2, same_slot=True, different_message=True),
+                            dict(**base, rotated=1, same_slot=False, different_message=False)])
+        self.assertEqual(counts["all"]["kept_position"], 1)
+        self.assertEqual(counts["all"]["kept_instruction"], 1)
+        self.assertEqual(counts["all"]["changed_score_messages"], 1)
+        self.assertEqual(counts["both"]["choice_changes_on_changed_messages"]["resampled"], 1)
+
+    def test_scoring_forks_holds_the_branch_and_examples_fixed(self):
+        p = Replication(blocks=1)
+        runs = experiment(p, exact, lambda _s, menu, _seed: min(menu))
+        records = []
+        for r in runs:
+            if r.early:
+                choice = r.branches[r.preselected].edit
+                records.append(dict(run=r.id, route=r.route, original=choice,
+                                    repeat=choice, masked=choice+1, rotated=choice+1, resampled=choice))
+        sealed = {(f, e): ((int(e == min(p.menu(f))),), (0,), (0,))
+                  for f in p.families for e in p.menu(f)}
+        data = probe_outcomes(p, runs, sealed, records, exact)
+        self.assertEqual(data["masked"]["all"]["sealed"], [1, 0, 0])
+        self.assertEqual(data["repeat"]["own"]["sealed"], [0, 0, 0])
+        self.assertEqual(data["masked"]["both"]["gap_interaction"], 0)
+        with self.assertRaises(ValueError):
+            probe_outcomes(p, runs, sealed, records[:-1], exact)

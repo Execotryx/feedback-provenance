@@ -1,6 +1,7 @@
 """Offline checks for competing explanations of the expanded pilot."""
 from collections import Counter
 from itertools import product
+import json
 from statistics import fmean
 
 import numpy as np
@@ -8,7 +9,10 @@ import numpy as np
 from .analysis import Interval, estimate, interval, upper, verdict
 from .audit import Evidence, allocate, matched
 from .collect import arguments, freeze
-from .design import PANELS, ROUTES, WRONG_OFFSETS, Item, Protocol, Run, Solve, bank, integer, qualified
+from .design import (
+    PANELS, ROUTES, WRONG_OFFSETS, Item, Protocol, Run, Solve,
+    bank, evaluate, gains, integer, qualified,
+)
 from .freeze import Outcomes, collect
 
 RANDOMIZATIONS = 99_999
@@ -129,6 +133,43 @@ def timing_checks(p: Protocol, runs: list[Run], sealed: Outcomes) -> dict:
     return result
 
 
+def probe_outcomes(p: Protocol, runs: list[Run], sealed: Outcomes,
+                   records: list[dict], solve: Solve) -> dict:
+    """Score the original choice minus each alternative on exactly the same items."""
+    truth = {key: gains(rows) for key, rows in sealed.items()}
+    marks = {}
+    for f in p.families:
+        items = bank(p, f, "development")
+        for edit in p.menu(f):
+            marks[f, edit] = evaluate(items, edit, solve).marks[0]
+    if sorted(row["run"] for row in records) != [r.id for r in runs if r.early]:
+        raise ValueError("Expected one probe for each early run")
+
+    def effect(row: dict, variant: str) -> tuple[float, ...]:
+        r = runs[row["run"]]
+        branch = r.branches[r.preselected]
+        if row["original"] != branch.edit or row["route"] != r.route:
+            raise ValueError("Probes do not match frozen choices")
+        original, alternative = (r.family, branch.edit), (r.family, row[variant])
+        diff = tuple(a-b for a, b in zip(truth[original], truth[alternative], strict=True))
+        observed = fmean(marks[original][i] - marks[alternative][i]
+                         for i in r.batches[branch.test_batch])
+        return (*diff, observed - diff[0])
+
+    result = {}
+    for variant in ("masked", "repeat", "resampled", "rotated"):
+        effects = {row["run"]: effect(row, variant) for row in records}
+        by_route = {}
+        for route in (*ROUTES, "all"):
+            group = [r for r in runs if r.early and (route == "all" or r.route == route)]
+            sealed_change = [fmean(effects[r.id][i] for r in group) for i in range(3)]
+            same = fmean(effects[r.id][3] for r in group if r.same)
+            swapped = fmean(effects[r.id][3] for r in group if not r.same)
+            by_route[route] = dict(sealed=sealed_change, gap_interaction=same-swapped)
+        result[variant] = by_route
+    return result
+
+
 def compare_hits(left: tuple[int, ...], right: tuple[int, ...],
                  edits: dict[int, int], labels: dict[int, str]) -> dict:
     """Extrema allow each unresolved edit one label shared across its claims."""
@@ -180,8 +221,10 @@ def main() -> None:
     labels = {e: x["verdict"] for e, x in size["full"]["edits"].items()}
     timing = timing_checks(p, runs, sealed)
     audits = policy_checks(p, runs, claims, labels)
+    probes = json.loads((out / "position-probes.json").read_text(encoding="utf-8"))
     freeze(out / "challenge.json", dict(resolution=size, timing=timing,
                                         randomizations=RANDOMIZATIONS, audits=audits,
+                                        probe_outcomes=probe_outcomes(p, runs, sealed, probes, source.solve),
                                         wrong_suggestion_errors=errors(p, source.solve)))
     for name, row in size.items():
         print(name, row["eligible_edits"], row["eligible_claims"], row["mean_width"])
