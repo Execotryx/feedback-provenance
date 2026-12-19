@@ -1,0 +1,16 @@
+[project]
+name = "feedback-provenance"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.5"]
+
+[tool.pyright]
+include = ["experiments/pilot", "tests"]
+pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+]

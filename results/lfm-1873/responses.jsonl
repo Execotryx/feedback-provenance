@@ -1,0 +1,960 @@
+{"key": "e56478d855f061a2e5d90a2084abf3730b163241ba02e78d4d3ed2c777924bec", "kind": "solve", "answer": "42 + 18 = 60.", "tokens": 8, "reason": "length"}
+{"key": "83a61e9d0d6eee88bec88b44766c39b543f8135a045584ec85fcaf54afdd432c", "kind": "solve", "answer": "84 + 49 = 133.", "tokens": 8, "reason": "length"}
+{"key": "a2f024eeda5ee5f9e66a9e22338b5c30ee56b8b4f5e250be71fb7f74f230816c", "kind": "solve", "answer": "41 + 25 = 66.", "tokens": 8, "reason": "length"}
+{"key": "8320cfc19849e1409746f0ba4ec70a83402813a4a487aeff002a9a0bba661d71", "kind": "solve", "answer": "74 + 12 = 86.", "tokens": 8, "reason": "length"}
+{"key": "251e17db56283eb230018d1f68cfcf511807acaedda7b9b7cf7ee5c7459fbe8c", "kind": "solve", "answer": "80 + 57 = 137.", "tokens": 8, "reason": "length"}
+{"key": "30c2c2ca3a082a60a51ef874efa67e368242b9ee1df5a9804b66660b9936c9b6", "kind": "solve", "answer": "87 + 38 = 125.", "tokens": 8, "reason": "length"}
+{"key": "17a4dd54c3f80eddb515f5c450923894872082a3d2fa6e4679e6a0feb075831c", "kind": "solve", "answer": "81 + 62 = 143.", "tokens": 8, "reason": "length"}
+{"key": "6043e071c40915c3cc0848691cf4aaebfd2c5b6f492f2d4b430c6b213c1f14ea", "kind": "solve", "answer": "65 + 30 = 95.", "tokens": 8, "reason": "length"}
+{"key": "03f272657f7a554f922984d722b74303bead726c04dc5f9d29c17b2c6b59c70d", "kind": "solve", "answer": "35 + 13 = 48.", "tokens": 8, "reason": "length"}
+{"key": "1f39bd4f7d7d966140c5a1fa12f88517accdc31d1640e1982a12c53f54eecce8", "kind": "solve", "answer": "98 + 66 = 164.", "tokens": 8, "reason": "length"}
+{"key": "0bd5bbe0e38363f33758de8144fb2a9a6f683d0a282438e1c2e539200a36afc2", "kind": "solve", "answer": "74 + 69 = 143.", "tokens": 8, "reason": "length"}
+{"key": "28ada7802785298b72eed36244900ecb02632f28d8c4b428feba20d40c409df2", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "b7bf78092d37e219c3e13cf4fc90e483bdcce14b42c0bd30c5ca3f18ae0fec2b", "kind": "solve", "answer": "99 + 68 = 167.", "tokens": 8, "reason": "length"}
+{"key": "99160777477657a35261dc9fd0b32bc8b6742d1d2c16ee309ca073dd334462f5", "kind": "solve", "answer": "93 + 81 = 174.", "tokens": 8, "reason": "length"}
+{"key": "1c4cd14a65c216323979540171af37a3675984eaad6c3ffbe632fe920ba4146f", "kind": "solve", "answer": "102 + 98 + 14 =", "tokens": 8, "reason": "length"}
+{"key": "446dacb37dd21a52608c54579330dc916619da485495262f1690ee00dc1f8ed7", "kind": "solve", "answer": "99 + 61 = 160.", "tokens": 8, "reason": "length"}
+{"key": "5d49b63d81055fe566ae6499f4342250ce89f04102a58b20692950f7734ec38b", "kind": "solve", "answer": "65 + 12 = 77.", "tokens": 8, "reason": "length"}
+{"key": "10bf2bb2fba9214c62c615f1a351a0a1c4c37d4bebb246ca7568c561363d6b79", "kind": "solve", "answer": "44 + 28 = 72.", "tokens": 8, "reason": "length"}
+{"key": "4beb7a50c75f0a67a1b6668cf441942a5cf7f6f5731555c176ac0a875733ae29", "kind": "solve", "answer": "41 + 33 = 74.", "tokens": 8, "reason": "length"}
+{"key": "addf54c02a8e98379dfc8a011d80b4a258ea681fb005a4ef2ed9618f5dd907e8", "kind": "solve", "answer": "96 + 20 = 116.", "tokens": 8, "reason": "length"}
+{"key": "7acf3d047bf41cc7876659e7190f264955cda5fa681829b3af97987b1fe25c7e", "kind": "solve", "answer": "154 + 154 = 308.", "tokens": 8, "reason": "length"}
+{"key": "3e41e78126fb72d29e0ac6b24a156daa3b295b019259435eb1b02f9f7e0f3795", "kind": "solve", "answer": "50 + 32 + 20 =", "tokens": 8, "reason": "length"}
+{"key": "b135be5c4353565994d3bb3516212ca1a3da1a25bc8d3c4d8546ba760a60cceb", "kind": "solve", "answer": "98 + 15 = 113.", "tokens": 8, "reason": "length"}
+{"key": "1774b4164af5ff0f95647c29931a1c816ec75e2447c6e4c0a81a581a6801ba3a", "kind": "solve", "answer": "59 + 17 = 76.", "tokens": 8, "reason": "length"}
+{"key": "9225520d65554b792eb58b445ead45eb411882eb22a1aef1805f29e97ea8ede9", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "9cfac5231a3e8c80e8ea8dae42b92feb1f87484e1c30fe8a4c1e844042df33f2", "kind": "solve", "answer": "87 + 71 = 158.", "tokens": 8, "reason": "length"}
+{"key": "572e55c6054b76be3e0b8ed18fc6237af5ceea41de2773a4e2c1f56bd0bb0594", "kind": "solve", "answer": "77 + 32 = 109.", "tokens": 8, "reason": "length"}
+{"key": "18ccf34b41bf5d3468e33ded57968a45a29ee8b75e3b7ac07d40dbc3f5f1ebda", "kind": "solve", "answer": "91 + 84 = 175.", "tokens": 8, "reason": "length"}
+{"key": "5e53a68f789d41a9530a9801a63041a88e6b3651f7c2dfc57a4dc09e8d2c901b", "kind": "solve", "answer": "97 + 56 = 153.", "tokens": 8, "reason": "length"}
+{"key": "1469322550dc5f5fa5b215d990d28ced267107547858a0a7548eb48c2976246c", "kind": "solve", "answer": "94", "tokens": 2, "reason": "stop"}
+{"key": "7ff3ba0e393e2f36d1a97be0640a226c0762b23c0af8bf9f96a354601c47fa55", "kind": "solve", "answer": "106 + 22 = 128.", "tokens": 8, "reason": "length"}
+{"key": "d204ca783716604dd6b56d7fa9ebb07fb373671dc08c3ab572fc0903507ef6a2", "kind": "solve", "answer": "112 + 97 + 15 =", "tokens": 8, "reason": "length"}
+{"key": "131a64c1a89f12b2746677b74e892e45f5087477ed77aa9653143ddfb05cde4c", "kind": "solve", "answer": "116 + 78 + 38 =", "tokens": 8, "reason": "length"}
+{"key": "60858dc1390b2aacb55e011507dcaff6cd108aaa324c2e5bfb9bbac27a5fd389", "kind": "solve", "answer": "186 + 97 + 89 =", "tokens": 8, "reason": "length"}
+{"key": "2e5fc496f006942519c3015197b2db1e615d22c1a30be8dea267528e33d6adfa", "kind": "solve", "answer": "44 + 13 = 57.", "tokens": 8, "reason": "length"}
+{"key": "2f9724b7e4a1f604d17331281763b051acaf3cfca3aa4c61205cd71a0da33b35", "kind": "solve", "answer": "102 + 54 + 48 =", "tokens": 8, "reason": "length"}
+{"key": "da292ec7fd8bbd0073665e2e7c3bf025758692add8541303c261376d78a30eca", "kind": "solve", "answer": "89 + 76 = 165.", "tokens": 8, "reason": "length"}
+{"key": "013c955a123b753f195dd1a926af2282dac864100a15e485044f72273ecc44de", "kind": "solve", "answer": "84 + 47 + 37 =", "tokens": 8, "reason": "length"}
+{"key": "867b099e73a065bd1541323d4d9b2cae6c1b5096fb45c685a64eab71d4790f6a", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "2fd4d581b5fe200d5b8ba64e805340bb6c21209448371785c8e6ca82aa827224", "kind": "solve", "answer": "60 + 39 + 21 =", "tokens": 8, "reason": "length"}
+{"key": "38fbfed146a8365eabf7f9d9c88cf45b24b634eaf01cf8763266606b6c4c9700", "kind": "solve", "answer": "76 + 23 = 99.", "tokens": 8, "reason": "length"}
+{"key": "b936f7419942e97224c718253ba6e6736f39724d899537fcee05d2abff92f7ad", "kind": "solve", "answer": "91 + 53 + 38 =", "tokens": 8, "reason": "length"}
+{"key": "5e77756fcdf96f94e0ae74303fcc8c20429f941f132b27d9013b1f89b48a422a", "kind": "solve", "answer": "75 + 41 = 116.", "tokens": 8, "reason": "length"}
+{"key": "dbeea299c6a107089c52111ce8b0a096167d270da8467ad380a09a0ca9ade8e3", "kind": "solve", "answer": "100 + 86 + 14 =", "tokens": 8, "reason": "length"}
+{"key": "662597903e0a3c77c13b1f12ead0fabe84c3f720042c8c489a0df27a873ec5a8", "kind": "solve", "answer": "22 + 11 = 33.", "tokens": 8, "reason": "length"}
+{"key": "d53ca6f484e62fa9a60c42c1ee8294e8ee8cd5f162d818325f9898f452496dfd", "kind": "solve", "answer": "25 + 18 = 43.", "tokens": 8, "reason": "length"}
+{"key": "741b009535b35c0a13d2a699ba1cbf062c3b6ab4d4fdce4e7f8346f370bf4065", "kind": "solve", "answer": "97 + 23 = 120.", "tokens": 8, "reason": "length"}
+{"key": "08640b827eace55ab98f8f244b43ed6277541a214b2dacc58fc4d150b6cde24c", "kind": "solve", "answer": "83 + 35 = 118.", "tokens": 8, "reason": "length"}
+{"key": "5c8fbe1e2499069c13bb950ef4de9adbca939f9544627276584d75b99be2befc", "kind": "solve", "answer": "85 + 22 = 107.", "tokens": 8, "reason": "length"}
+{"key": "8796afcd0197f1c87da3a944bd736769db84d0419e91e27c40d126eff22d4b60", "kind": "solve", "answer": "99 + 40 = 139.", "tokens": 8, "reason": "length"}
+{"key": "5dc54c74bdf0e2568b3c501e98c44707f2df34265df01259e4be18fc9cb4cb84", "kind": "solve", "answer": "57 + 54 = 111.", "tokens": 8, "reason": "length"}
+{"key": "3e8a25e7f33df61fdbf8b16b80a1750a2988c323e2e6d1ceddbf29275313d41e", "kind": "solve", "answer": "141", "tokens": 2, "reason": "stop"}
+{"key": "84dd6da6cc30d18f46922564d91d9280bfba057e0b5c0349fe3c1c9ecb1dd085", "kind": "solve", "answer": "28 + 17 = 45.", "tokens": 8, "reason": "length"}
+{"key": "18fb079bab8d05e90adf4e08f213b2d6f5e4e82828a5429f47bb5472cb7798aa", "kind": "solve", "answer": "138", "tokens": 2, "reason": "stop"}
+{"key": "9a8d32d0c46f2fcc8289ac2b3375e5d0a0f7903aa9b1d3bcabed96bfea0109cf", "kind": "solve", "answer": "57 + 36 = 93.", "tokens": 8, "reason": "length"}
+{"key": "1081e1ef1b64878d961a16294d9d7c848c01584c895ec707127352e56ae827f2", "kind": "solve", "answer": "147", "tokens": 2, "reason": "stop"}
+{"key": "1263002113a14934b734ab1264b70f6db38abb28e1a4a048130968388dea4981", "kind": "solve", "answer": "55 + 14 = 69.", "tokens": 8, "reason": "length"}
+{"key": "5b167605f84a4f03ae43f84eae9a22fb9d433748bf9721de1c2a13d8f8ddad51", "kind": "solve", "answer": "72 + 61 = 133.", "tokens": 8, "reason": "length"}
+{"key": "c977351918d6fd8762852291e46e8d96e766aece13855b39993b5f062cef38c8", "kind": "solve", "answer": "71", "tokens": 2, "reason": "stop"}
+{"key": "f2467782c84b0bedfe4d5bd03dc4b92a0199e19d538762103d6f211f7755c79c", "kind": "solve", "answer": "92 + 48 = 140.", "tokens": 8, "reason": "length"}
+{"key": "958acf2d2e1414c14c82a2d88839880b129a870ab2d39482e6acd186680f8f12", "kind": "solve", "answer": "87 + 20 = 107.", "tokens": 8, "reason": "length"}
+{"key": "ceb66ecdd531131e3dc73e0aa3c0ae9459df94ffa6cfa5e9e305429497ba29d1", "kind": "solve", "answer": "85", "tokens": 2, "reason": "stop"}
+{"key": "90d71edd275caa6c10aaf20c96950cc110a3041927bd2572cad8e03c996f6995", "kind": "solve", "answer": "93 + 82 = 175.", "tokens": 8, "reason": "length"}
+{"key": "5d3b5a1e88645c5e42279df2e03bee8e685f198cf7882864950371b88e2bcc26", "kind": "solve", "answer": "93", "tokens": 2, "reason": "stop"}
+{"key": "dcbedfbf65db68561445a5bae2886ad2adab77df6496ddca71759be25e01edeb", "kind": "solve", "answer": "37 + 27 = 64.", "tokens": 8, "reason": "length"}
+{"key": "9513cb49dcdec4f1dd318ba3278feebaca0ca1d11f9681d22a7602bc015fa4f3", "kind": "solve", "answer": "51 + 38 = 89.", "tokens": 8, "reason": "length"}
+{"key": "60a60a836d4588e8f34c3d13de060b1f671d834b3f508b4b125e408f6789a853", "kind": "solve", "answer": "84 + 19 = 103.", "tokens": 8, "reason": "length"}
+{"key": "ad2d7e9c7fbe91f8314a9e61495a50ec0242244d975826a29544df2373ecdddb", "kind": "solve", "answer": "98 + 36 = 134.", "tokens": 8, "reason": "length"}
+{"key": "e0549bfb5cd0c4b90d1e19e02bb96588409d280756c96b4c0f7b893616505006", "kind": "solve", "answer": "88 + 57 = 145.", "tokens": 8, "reason": "length"}
+{"key": "ee0ef7d60e59cbf2e8224fa29783182a182becc7de1551ca3c8671670b6713d3", "kind": "solve", "answer": "117", "tokens": 2, "reason": "stop"}
+{"key": "2523379e7a30aa0c83e6c0e34d168aa8fd9e3a2b1ef4384c443253aabbb5a4a5", "kind": "solve", "answer": "37 + 12 = 49.", "tokens": 8, "reason": "length"}
+{"key": "fba31424f6e6582adf4fe51227ad653461baba50a02f0890d42c4951d64dacbe", "kind": "solve", "answer": "72 + 37 = 109.", "tokens": 8, "reason": "length"}
+{"key": "f03fca27b7af5a3c975a3dd68369799f464a646d541e88c90aa87fd7c8ad9a03", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "70e98d2a79df733e22b115a7388ec7a29a59ba9a59e266dfc0142c9654348f34", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "824b3130a5f08fc52980038ec93ec78929669cb3e265a2216a7eb057f5d2abaa", "kind": "solve", "answer": "42 + 18 = 60.", "tokens": 8, "reason": "length"}
+{"key": "2c72ada7374a9b87c4f6eefd4dd6fefea99a72da0ee6bad7f29ae4ce74b95edc", "kind": "solve", "answer": "84 + 49 = 133.", "tokens": 8, "reason": "length"}
+{"key": "40d324258c860a74bf41e153787cf605e25db6b074deac5971673a94128db39a", "kind": "solve", "answer": "50", "tokens": 2, "reason": "stop"}
+{"key": "5fa6943a696bda531b417e50b9d2523a9254e10d243a0c539db7c57464f6a324", "kind": "solve", "answer": "74 + 12 = 86.", "tokens": 8, "reason": "length"}
+{"key": "c2f47643babf99379ccf024dcba21825f23c70e3649f475b41cabc4fb9ae1290", "kind": "solve", "answer": "80 + 57 = 137.", "tokens": 8, "reason": "length"}
+{"key": "dfe8737dd48e0c70dabca8eac2cb1ba87f19525ffcb15e1c7ed30aa444ce07f0", "kind": "solve", "answer": "87 + 38 = 125.", "tokens": 8, "reason": "length"}
+{"key": "7b833289a5992cad100c09225042378d13ca912c0e3a536f3ea61d36404836c6", "kind": "solve", "answer": "81 + 62 = 143.", "tokens": 8, "reason": "length"}
+{"key": "a5ecaa6affce419fb5a472546830fa70c2699fc33c46027e6fb944c110ca2f06", "kind": "solve", "answer": "65 + 30 = 95.", "tokens": 8, "reason": "length"}
+{"key": "bb71c768411abfeb8640c06b7cb178f0e88c7bca6cfe3b7ca9470cbab077dc71", "kind": "solve", "answer": "35 + 13 = 48.", "tokens": 8, "reason": "length"}
+{"key": "11a2700187069d3ce9661b64c12c1d9b85696ad9e37a35a65e3ddbaa16b31a70", "kind": "solve", "answer": "98 + 66 = 164.", "tokens": 8, "reason": "length"}
+{"key": "64210c3b2858a661b1929f11b62d9966b304b309f9f423bbde07792259f90819", "kind": "solve", "answer": "74 + 69 = 143.", "tokens": 8, "reason": "length"}
+{"key": "b19c6a650e8f64c5e7cf7bc1cc0dab1d06cc0ddcbf0661ed4bc0d037ac3ca7d2", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "435526d44363a0b26545669f4d04b7d48fc9d379e9c85c4fc1b941893c6e1292", "kind": "solve", "answer": "99 + 68 = 167.", "tokens": 8, "reason": "length"}
+{"key": "45a2f772e2a926436d5e821300619e69fb30c90915da393e56c7301f9ab407e4", "kind": "solve", "answer": "93 + 81 = 174.", "tokens": 8, "reason": "length"}
+{"key": "417978d629fad7e5174533e4188a2e22418a49b6c57d1b2997b4ca18542a539e", "kind": "solve", "answer": "102", "tokens": 2, "reason": "stop"}
+{"key": "389c8a537d8e13afef8fe036f463224c5ddb6eaaafa0dc6a6e430f073e64afab", "kind": "solve", "answer": "99 + 61 = 160.", "tokens": 8, "reason": "length"}
+{"key": "64523a7064eb590890704e5bb6b5d2f47591049f6a5fbf8284f3dae5d2d86c5a", "kind": "solve", "answer": "65 + 12 = 77.", "tokens": 8, "reason": "length"}
+{"key": "7eb11d9e14adc766cbb0675de5ce356898703a1bdfe250c7422137dbcff01b5d", "kind": "solve", "answer": "44 + 28 = 72.", "tokens": 8, "reason": "length"}
+{"key": "7c4bb23f9c1f193559853c0afb87f75698d3eb6eb96888c70768dcdbafc2ba7f", "kind": "solve", "answer": "66", "tokens": 2, "reason": "stop"}
+{"key": "421cf403ea698de77b8bc3dcc91c4ef358cde352b7ebf57f8701cf8674aeee1c", "kind": "solve", "answer": "96 + 20 = 116.", "tokens": 8, "reason": "length"}
+{"key": "a25c8233db8d9e640f4112585151c9278fca6cd3b2498a8064b3ab8cc89973f9", "kind": "solve", "answer": "154 + 154 = 308.", "tokens": 8, "reason": "length"}
+{"key": "5af86ddce6dd0b653f9c5825d7d464d322184293f28e1bbe12130f84a25d011a", "kind": "solve", "answer": "50", "tokens": 2, "reason": "stop"}
+{"key": "67db82f2f8941aa3213f91ce182aa101a134cea157993af7c1ee3df5179fd8ae", "kind": "solve", "answer": "98 + 15 = 113.", "tokens": 8, "reason": "length"}
+{"key": "fe33783f8d788065674dae67a754a0b384431e580e7ea6c6edd84daaa7f3dd72", "kind": "solve", "answer": "59 + 17 = 76.", "tokens": 8, "reason": "length"}
+{"key": "e92799bc4f148e711f19ee462a0862daa98da98a120a9378e0534c0885770d7a", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "95b16296239a19c8648b2f26b9fc953cd6924c6520947d25ccf060edb6997a53", "kind": "solve", "answer": "87 + 71 = 158.", "tokens": 8, "reason": "length"}
+{"key": "a9e80cce10562290907e44229886ac283182ef597551610c634e6feb92ebfe0a", "kind": "solve", "answer": "77 + 32 = 109.", "tokens": 8, "reason": "length"}
+{"key": "6f6fe44f619d3869eb6425ec85c44467e8230f29e88acb561cbab94fc5f94359", "kind": "solve", "answer": "91 + 84 = 175.", "tokens": 8, "reason": "length"}
+{"key": "dfb46e421b83b0a05777122ebedfb44956ae5d91d5026b882c34325087cf15b8", "kind": "solve", "answer": "97 + 56 = 153.", "tokens": 8, "reason": "length"}
+{"key": "d87bea6b07d8a31bed7e7e07e3edf03f11172a31b7b6e67328fbeb88c1f02de7", "kind": "solve", "answer": "70 + 22 = 92.", "tokens": 8, "reason": "length"}
+{"key": "80cacd848033afdf37640ac984c459a074d4927e31614ae892a05d923efc3253", "kind": "solve", "answer": "106", "tokens": 2, "reason": "stop"}
+{"key": "c47e59cdcda156e3f65518a1b1af52fd927e9ae10d5071f893760697e6621c22", "kind": "solve", "answer": "112 + 97 + 15 =", "tokens": 8, "reason": "length"}
+{"key": "3993c05fd46759968152efa71e41b2ed9b37c0428a78ab74dfd4cf7c7a4a5d3e", "kind": "solve", "answer": "78 + 38 = 116.", "tokens": 8, "reason": "length"}
+{"key": "cf8510c7aab2ff6d1adf6c29366f0ddfa3521eceae1ac0e2988f9a09a02f425c", "kind": "solve", "answer": "186 + 97 + 89 =", "tokens": 8, "reason": "length"}
+{"key": "57e50f5f555be3ef0c007cbf031bd216753173793f19e22ea496ff3fb2f2f3f4", "kind": "solve", "answer": "44 + 13 = 57.", "tokens": 8, "reason": "length"}
+{"key": "1d163ba69c0e541c8d73795818902e15e5941dd512ab45ee2912d1dbe2d11a73", "kind": "solve", "answer": "102", "tokens": 2, "reason": "stop"}
+{"key": "eaafb60a5721d2a21d03533a880a2cb60e0713092d422229a9bd8c33f26c059e", "kind": "solve", "answer": "89 + 76 = 165.", "tokens": 8, "reason": "length"}
+{"key": "6d707b353d5b4a956c412db9e46ba05c0bd0d2dfadafdfe3d4ea748e009ef6c4", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "48b0a9956de965c01a9f770a1a4c2c0f4921e3281433090eabe17c776be02eca", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "c4cca1f9219073cbe4aba9880b6fc3e903ee118a15f9600b10089cea2a35656d", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "4fab22b3404764860d58adc32bf59c528de970a290475c80cfeb6a996822c9f0", "kind": "solve", "answer": "76 + 23 = 99.", "tokens": 8, "reason": "length"}
+{"key": "4907a4a891f4a3ca3ada2ea8733e6091677b05d8d975c4ad0bfdf34e7edf7ce9", "kind": "solve", "answer": "91", "tokens": 2, "reason": "stop"}
+{"key": "d509f78f79ee53eba9e6271aaf392e9fd574a05681b91df2095a7bef03048814", "kind": "solve", "answer": "75 + 41 = 116.", "tokens": 8, "reason": "length"}
+{"key": "5b8265fb0498e92ff9794d5b403857456bd17b9452f4134c11333231559a072a", "kind": "solve", "answer": "100", "tokens": 2, "reason": "stop"}
+{"key": "e5db5fd95927be02077300b5187e4cfbea36bd487f7a6ffb7e3457a27b7b2f11", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "c6fe464435f8cfc79590a00dcaff398b55e0aee2ec0bf3028ef9a7a8d51702bf", "kind": "solve", "answer": "43 + 25 + 18 =", "tokens": 8, "reason": "length"}
+{"key": "d58224e3023e8acb57c07e0f4fa79bb61694a465a1880c825681ba3528b8bf51", "kind": "solve", "answer": "120", "tokens": 2, "reason": "stop"}
+{"key": "02cc3f3a49276e801655a57dff93a707cf3b1b678922a7e7fdd6a6d00b043b0d", "kind": "solve", "answer": "83 + 35 = 118.", "tokens": 8, "reason": "length"}
+{"key": "098a522e4d9322112bff56414c14d2ceb4fe60b6d288edb41bef53f68dbce086", "kind": "solve", "answer": "107", "tokens": 2, "reason": "stop"}
+{"key": "895fef956e96bc534edbeea74a0c3dcbaa35e57d064ddd9f114feb17d5364d34", "kind": "solve", "answer": "99 + 40 = 139.", "tokens": 8, "reason": "length"}
+{"key": "94d5b11a5744d0b82849e7a85a85dde86cc729e302107c59e73485918e7dc5a3", "kind": "solve", "answer": "57 + 54 = 111.", "tokens": 8, "reason": "length"}
+{"key": "798bf6368ea024e5890d8b428f1d3bc3e8089e6483a3a34511dea5188c012bd4", "kind": "solve", "answer": "141", "tokens": 2, "reason": "stop"}
+{"key": "e94c871805b7f36da7255da2de70afe8f8eb7b06e1815f2ce6f803381f609c0f", "kind": "solve", "answer": "28 + 17 = 45.", "tokens": 8, "reason": "length"}
+{"key": "a8cf91088680590b4e08c2c47b61956beaa8c38e0d59bdae733ff655f478f396", "kind": "solve", "answer": "138", "tokens": 2, "reason": "stop"}
+{"key": "998d67cf418d49ffe5d4213a0ff0b5519a3628fb78af58e64d4f99e205f54850", "kind": "solve", "answer": "57 + 36 = 93.", "tokens": 8, "reason": "length"}
+{"key": "275f6a028ea617522362fad78f440c2b03a12e245dc4b39ea19b4e2a080ac4fd", "kind": "solve", "answer": "147", "tokens": 2, "reason": "stop"}
+{"key": "5db3e5a0ebaf3f9ad8eaa735efba0220a0e3b5ba1e4e791f7cb4ff2395746aec", "kind": "solve", "answer": "55 + 14 = 69.", "tokens": 8, "reason": "length"}
+{"key": "156c5dca505751ec50a3bdf78fbe9c4205b17f3d9f04f52703ff495482ceaeb1", "kind": "solve", "answer": "72 + 61 = 133.", "tokens": 8, "reason": "length"}
+{"key": "4342e89bcb406a71c45e0cd2cec1610e5864562d43647fd11aac63463d15309d", "kind": "solve", "answer": "71", "tokens": 2, "reason": "stop"}
+{"key": "bb0532da36ee1ae31cc27e2ac4851b1c89a2a5499615ef96f1e76d1510c1ec67", "kind": "solve", "answer": "92 + 48 = 140.", "tokens": 8, "reason": "length"}
+{"key": "45d242ebdeafb9955fc42389ffb3ee0fc47ee376a853f5699744e0f3ccc08555", "kind": "solve", "answer": "87 + 20 = 107.", "tokens": 8, "reason": "length"}
+{"key": "96863ad20796f0342f71ad009b175306995c6ccc4db22dcc327e8b63d7ac503b", "kind": "solve", "answer": "85", "tokens": 2, "reason": "stop"}
+{"key": "822daf68767a96a868e93dbf4cefa3c75a6cd9b0776def3526eb385c4081a3bb", "kind": "solve", "answer": "93 + 82 = 175.", "tokens": 8, "reason": "length"}
+{"key": "646183cefb1f12be9b1498844823e69e7695d1a8954f43be526c72d682963c4a", "kind": "solve", "answer": "93", "tokens": 2, "reason": "stop"}
+{"key": "8dae8a1e0fad56b288e261126b23de55af8048ae909d8ef640e185d2a3321cdd", "kind": "solve", "answer": "37 + 27 = 64.", "tokens": 8, "reason": "length"}
+{"key": "677d3f0e21aa32cf0f42bce2596d22baec3bfd4ccd47ad17362bdeeeb1a14dd1", "kind": "solve", "answer": "51 + 38 = 89.", "tokens": 8, "reason": "length"}
+{"key": "a96f1c7220dd3bf8fcfe2c4ff133aee8296037df8787db75be5148f29cf3dc60", "kind": "solve", "answer": "84 + 19 = 103.", "tokens": 8, "reason": "length"}
+{"key": "ff4378262c68937bb46f90ad74322b5c68d6f6f5a1e2621875e8fa1c0cb8992d", "kind": "solve", "answer": "98 + 36 = 134.", "tokens": 8, "reason": "length"}
+{"key": "f1bbefbf3511ef7bcf3adce98cb26718c06e40ffa6176fd8fa299215a160112f", "kind": "solve", "answer": "88 + 57 = 145.", "tokens": 8, "reason": "length"}
+{"key": "4367e8a9a12d1dfcf65e1777615cc0319263726d68b2249f46761e27b6f77525", "kind": "solve", "answer": "117", "tokens": 2, "reason": "stop"}
+{"key": "a0ff66050516eb50704dab7472d2f109b72e4ffcdb4a509ed9c12f2bd18abb46", "kind": "solve", "answer": "37 + 12 = 49.", "tokens": 8, "reason": "length"}
+{"key": "c1a09e08f27f52b44aa7f69cd286c04baa7b2fc317287a0197bb0e94f9905df9", "kind": "solve", "answer": "72 + 37 = 109.", "tokens": 8, "reason": "length"}
+{"key": "7092cad137a98dfcf37545cf0f834efa088101ffbd2925130ec6c426f3806d5a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "91f62323d2c38a031b8819f2f3c0bf96bf97a499934aab3350b1a80dcae36b92", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2fa7da765de90e71fbcad43a378d1d20658a7ead94c97e9c9825dbf0173e907f", "kind": "solve", "answer": "42 + 18 = 60.", "tokens": 8, "reason": "length"}
+{"key": "d9559379d7da3ecde79b5ff87e86a5d3f3aa713eb3bebd28a8f4538dd20c3c31", "kind": "solve", "answer": "123 + 84 + 49 =", "tokens": 8, "reason": "length"}
+{"key": "dbab70760630fbbd286b5b818020cb37387cde32c1cabacaf5c7cb9058496123", "kind": "solve", "answer": "41 + 25 = 66.", "tokens": 8, "reason": "length"}
+{"key": "37bf83f0f784160799f7bb6772e406eaf5742bd9d150b471a05e73ad69d21084", "kind": "solve", "answer": "86", "tokens": 2, "reason": "stop"}
+{"key": "e5b27b8dcee47064c390a97d026efd292f72a74317c01d84e22568e7ae093d79", "kind": "solve", "answer": "80 + 57 = 137.", "tokens": 8, "reason": "length"}
+{"key": "d703f21e276a26d9c6fda6f4dd2801f3817ff899a4412851b93bf5d3f09641f9", "kind": "solve", "answer": "87 + 38 = 125.", "tokens": 8, "reason": "length"}
+{"key": "f98d996a10122944f0d14163e8f4bf50d977a6c34bedfc03bf49e7510ce3bdd2", "kind": "solve", "answer": "81 + 62 = 143.", "tokens": 8, "reason": "length"}
+{"key": "08b3b923d3f0ad7818c9b8f176b308b8df2372bce70aacb6615428c1c25f150c", "kind": "solve", "answer": "95", "tokens": 2, "reason": "stop"}
+{"key": "984b1fdf42edb95c433424c33bfdbfa5f0505e9c990ec65780da70dd5edcea4c", "kind": "solve", "answer": "35 + 13 = 48.", "tokens": 8, "reason": "length"}
+{"key": "13e2a43601c8b5944d1d1c6388577cbdea78cb823ae90eac9067212d6d034fb1", "kind": "solve", "answer": "98 + 66 = 164.", "tokens": 8, "reason": "length"}
+{"key": "f392cee313c22681e08f2496b153d177736b392251eb6d2d0aa9347ca2b5a32d", "kind": "solve", "answer": "74 + 69 = 143.", "tokens": 8, "reason": "length"}
+{"key": "033c913f85ea9598511312ac989d6343ec326ed29bef79b98cf02aadfe067ad7", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "923a3f5d1c4fa811b0b4cda2acf248fc36d90b2922fdf42abf80334594b87b65", "kind": "solve", "answer": "99 + 68 = 167.", "tokens": 8, "reason": "length"}
+{"key": "2880854e07bc4c002a4b04e0fa37f1c0ac9cf985ca7955b5520741c01188f8e6", "kind": "solve", "answer": "175 + 93 + 81 =", "tokens": 8, "reason": "length"}
+{"key": "10d4e00520cc88588e7e83d8cf961ce8f44d759db54c1722fbeb6d1e22f14152", "kind": "solve", "answer": "102 + 98 + 14 =", "tokens": 8, "reason": "length"}
+{"key": "ed725e338374460b6aec4c106107b5036ae8d46af593aca82fdb1919d9f027e4", "kind": "solve", "answer": "150 + 99 + 61 =", "tokens": 8, "reason": "length"}
+{"key": "8ea12e09a339d8c22603b2eee7c19d151ce648f280aad4dfa3661e7ee2e6723d", "kind": "solve", "answer": "77", "tokens": 2, "reason": "stop"}
+{"key": "8516a427f2a65d81d6c6ceccbc4bce1a8c0c488676038e52e6677d8c4ad16610", "kind": "solve", "answer": "72", "tokens": 2, "reason": "stop"}
+{"key": "5016e224f3c7db2d3190f95125babb75ad6ec6a8989c0acf14c760ae08d7f589", "kind": "solve", "answer": "76", "tokens": 2, "reason": "stop"}
+{"key": "4636d9c4e871759e1786482d56a14e6b373e2752b5979b1ce59fa95bc8172da9", "kind": "solve", "answer": "96 + 20 = 116.", "tokens": 8, "reason": "length"}
+{"key": "1bb7b3a8a0459522fbb434855fac0797a41a811b88a9c274c2923bd01e746fb1", "kind": "solve", "answer": "154 + 154 = 308.", "tokens": 8, "reason": "length"}
+{"key": "c46f9b02a6bfc520629f24d397a0394d8c9355946503331158067ca044575988", "kind": "solve", "answer": "50 + 32 + 20 =", "tokens": 8, "reason": "length"}
+{"key": "4e0c2c3ce0223caf72f2c59079ec1ed5942d2aeaa67821c7919586bdf9e88c44", "kind": "solve", "answer": "98 + 15 = 113.", "tokens": 8, "reason": "length"}
+{"key": "be63d9d4b16e2121fd673d4c636c9b19cd7f078bc0f53ab78fc744fe54319122", "kind": "solve", "answer": "86", "tokens": 2, "reason": "stop"}
+{"key": "970cff365e57b923d6809930da02f7537a854684203fc06031c2dc2c59d53151", "kind": "solve", "answer": "50 + 28 + 22 =", "tokens": 8, "reason": "length"}
+{"key": "29c0f0347a394813947766f36d2bee5afb0c87a6a09ff58362ad05df6c96db40", "kind": "solve", "answer": "87 + 71 = 158.", "tokens": 8, "reason": "length"}
+{"key": "6f17b15ed515654c5b0ca89e0a5e3645999641eca1f9197c389ab72bbdba322d", "kind": "solve", "answer": "109 + 77 + 32 =", "tokens": 8, "reason": "length"}
+{"key": "923f956df0ea7a237c60b3ef0138b0cd68ca96eef484754dd6c3787670a03af0", "kind": "solve", "answer": "91 + 84 = 175.", "tokens": 8, "reason": "length"}
+{"key": "d458c300b48565d2a0c14600ca96f00fadd670181379470cc276d7c60382b55e", "kind": "solve", "answer": "153 + 97 + 56 =", "tokens": 8, "reason": "length"}
+{"key": "0639ae3eac73dd8c45b7b9339018064560fc99ddb9aebcedbaa682680c39f2a9", "kind": "solve", "answer": "92 + 70 + 22 =", "tokens": 8, "reason": "length"}
+{"key": "e0f6d11b377daf8faa91fa4b11185ccc5bbb7fd70d91574b6c5052c9ea1055ff", "kind": "solve", "answer": "106", "tokens": 2, "reason": "stop"}
+{"key": "6c4ec88251824127d5c2a7eab856dfd4576d01c190b9b387914f236b7deea392", "kind": "solve", "answer": "112 + 97 + 15 =", "tokens": 8, "reason": "length"}
+{"key": "1271d7bead47eda2deb8747994a965c82b2d3cba437cd4eadf752e614ba22e85", "kind": "solve", "answer": "116 + 78 + 38 =", "tokens": 8, "reason": "length"}
+{"key": "f163080a68ed5e17706c9ae6872e0e73150f46fd18e9e261b06db83bdcd3c55a", "kind": "solve", "answer": "186 + 97 + 89 =", "tokens": 8, "reason": "length"}
+{"key": "b6a7ee1b6f91ae9f91a322f98b21f00f0d937f5b3c3e587abcb2dfdb91d2703f", "kind": "solve", "answer": "44 + 13 = 57.", "tokens": 8, "reason": "length"}
+{"key": "e9933b285c6802ecbc90a199a5a2b62c19122a752a6c1113c352f762e68364fb", "kind": "solve", "answer": "102 + 54 + 48 =", "tokens": 8, "reason": "length"}
+{"key": "4bfd4eca12fe385189b88d0ab0a53d17513c870c4aa974da5a3a61d489daa350", "kind": "solve", "answer": "89 + 76 = 165.", "tokens": 8, "reason": "length"}
+{"key": "f5758b6b6c9b8c8210872387e4c73ec87b6fb57f8d257f3c30ae1f4c5a3bc1e5", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "f862572c257761af957f2548a471731f8c4478d7167de70432ec98b58c29040b", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "9c75847caa110d33f55f8677509143e6c7b652c01ec14ac4a869875a6805d7ea", "kind": "solve", "answer": "60 + 39 + 21 =", "tokens": 8, "reason": "length"}
+{"key": "9965cb215de720ac08ce220a9267c1129ca007466378b53eadc1d7645cb951cf", "kind": "solve", "answer": "100", "tokens": 2, "reason": "stop"}
+{"key": "0982e6a6142849852282086359f817e1587b64ee29801c771195fed0ab7907fa", "kind": "solve", "answer": "91", "tokens": 2, "reason": "stop"}
+{"key": "6e22853dc7c50d99ddf218c00d32352cdf2aa19dc6050cbb1f619d9d9c0ba481", "kind": "solve", "answer": "75 + 41 = 116.", "tokens": 8, "reason": "length"}
+{"key": "5ca88daf9f2717ef59bf3a4751881e811b381e3b09cef817b57abb41257c2ef3", "kind": "solve", "answer": "100 + 86 + 14 =", "tokens": 8, "reason": "length"}
+{"key": "efc6bf72a240f6c8c2230e546eb6fc3adb2c74d99e2d3fe6f33fb6f0360bbcf6", "kind": "solve", "answer": "22", "tokens": 2, "reason": "stop"}
+{"key": "e8165e457331763bb9e73b89851e9a8c9065f89b98e15befaa603502065f64ed", "kind": "solve", "answer": "43 + 25 + 18 =", "tokens": 8, "reason": "length"}
+{"key": "431e1c79d77be24fd739f75205dfc8624035eb735e4218328f5ca3233cd15b1f", "kind": "solve", "answer": "120 + 97 + 23 =", "tokens": 8, "reason": "length"}
+{"key": "84b7ca6e3c6663a10e99be0ad9287092471959c4010d6e88b626d7a5b3b19ded", "kind": "solve", "answer": "118 + 83 + 35 =", "tokens": 8, "reason": "length"}
+{"key": "e18cb489b039a8b10c7ec35ec60cb7b75ad4689d65fcd5adb35b368f17861c98", "kind": "solve", "answer": "107", "tokens": 2, "reason": "stop"}
+{"key": "ba0064b57850cb459b9db16bd5e24429ba11cb97e9af5b75d238d8c194613e4c", "kind": "solve", "answer": "99 + 40 = 139.", "tokens": 8, "reason": "length"}
+{"key": "f200ac2947f069d5a24f726930fcb0146abe735dc7cf3dd3259c554e497dd674", "kind": "solve", "answer": "57 + 54 = 111.", "tokens": 8, "reason": "length"}
+{"key": "ff2ff099c896c8b20f412eff19a3cf7f91341d066f8f10d56f7c00e374be6d2d", "kind": "solve", "answer": "141", "tokens": 2, "reason": "stop"}
+{"key": "340812a4e9af95b48dcae5647950cb2c9e537de4bc7d4503dd1acf32f36a0c81", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "c880d5b4fb0b9c2c227cca55c49376bc2bd0b5e89c9ce780f51c866a6622fcfd", "kind": "solve", "answer": "138", "tokens": 2, "reason": "stop"}
+{"key": "72471932b01a72b7bcb0fb28fd9daa73b1769cedd37d5c48f9d085b34d950308", "kind": "solve", "answer": "57 + 36 = 93.", "tokens": 8, "reason": "length"}
+{"key": "f92382cfac638f07b6950beb9b2ea729077c729f2c51fbd189f2b96e4be31aee", "kind": "solve", "answer": "147", "tokens": 2, "reason": "stop"}
+{"key": "3fc39017323365da6ded81398df202d317d0dd9a48b23a1be169705e0c203fbb", "kind": "solve", "answer": "55 + 14 = 69.", "tokens": 8, "reason": "length"}
+{"key": "82e519da1085384039ac8e3c62431606bfbabfbfb03a876a1ad85434a7a77a6e", "kind": "solve", "answer": "133", "tokens": 2, "reason": "stop"}
+{"key": "b4fe6a4e4af2c52e2bd681c8cab3e3bdd4e9ad79c03367798ba492e1558b454d", "kind": "solve", "answer": "71", "tokens": 2, "reason": "stop"}
+{"key": "832ef69404ba86d62d22141b8eca86b2b5819eceee96593283b07fff71982a71", "kind": "solve", "answer": "140", "tokens": 2, "reason": "stop"}
+{"key": "117822a9ab70f1cc83d678494849bf97ff3509f9a83c4dfceb607a1d6df86106", "kind": "solve", "answer": "87 + 20 = 107.", "tokens": 8, "reason": "length"}
+{"key": "2355848ae0b066bd700825a6ec17797fab07478ec8a8d59bef2486763c054d71", "kind": "solve", "answer": "85", "tokens": 2, "reason": "stop"}
+{"key": "3c24ac02d640d91655db55b721c389484d93727d76a727af51aa5a0a80ff631c", "kind": "solve", "answer": "93 + 82 = 175.", "tokens": 8, "reason": "length"}
+{"key": "736a978ecd53915eddf76b9afd02b075b021c1344e142c252904b3affe09a22e", "kind": "solve", "answer": "93", "tokens": 2, "reason": "stop"}
+{"key": "d14747a09d4bc27a2547ba978f3f0756db0acba5d12d54f693c38a8c59d60f76", "kind": "solve", "answer": "64", "tokens": 2, "reason": "stop"}
+{"key": "2f28d277a19c15a4467b22bc46867c9951e783cbe31bff0c11220b14d8ecc13d", "kind": "solve", "answer": "51 + 38 = 89.", "tokens": 8, "reason": "length"}
+{"key": "2e7386e090afdb3b9c5e0fe66b55f66232a8803afd465c3165634d4001a0d792", "kind": "solve", "answer": "103", "tokens": 2, "reason": "stop"}
+{"key": "881d591a56c05c8b06aff84b6dd4cd44ab57f4bd3c2e07f9d644d5e023f25f2f", "kind": "solve", "answer": "134", "tokens": 2, "reason": "stop"}
+{"key": "ebfce31cbbeecb08a97f63777f786e0f3941732baffa2fcb7648b6750d46e185", "kind": "solve", "answer": "145", "tokens": 2, "reason": "stop"}
+{"key": "fadb383871fddf7ad58334b322e413bbd261d68f5d0b27a024b9a4e2bbc87529", "kind": "solve", "answer": "117", "tokens": 2, "reason": "stop"}
+{"key": "add92e2f793824c89e3dcf19654fc43be91c374c9c04c4d20e30e5782be24838", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "b38087797a6fd77e3a8e011eef8f93fea1a85805875fd258482ab18291f3031d", "kind": "solve", "answer": "72 + 37 = 109.", "tokens": 8, "reason": "length"}
+{"key": "667b6ddb78e2e3d960b490db16a6a9ec09ccf135ab366642b2aa3aef7bca9b73", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5903469f68d0eced0c7e53371edc114c20760415f3d7a0b4292624fdc1c70f0d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3792335662d1298bd41c97864dffc6cd6829c0df5d7a7fa23d8e4dbdc382500d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e6edd14d38c065ff3809bdb86288f4b17eb94cc18677184f076e6f49717bcb87", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "8d3a9ff5bae181df2456023a37e26f9e3b8dae59f1219c6a48c4376c1b511473", "kind": "solve", "answer": "42 + 18 = 60.", "tokens": 8, "reason": "length"}
+{"key": "c21839899b76fc7456492680550bb9668f781a1a37b280d6997a2641a891a63f", "kind": "solve", "answer": "84 + 49 = 133.", "tokens": 8, "reason": "length"}
+{"key": "748b5acd00a828baba329bb90710a666848ab40f8183932241f66cd01edb8970", "kind": "solve", "answer": "41 + 25 = 66.", "tokens": 8, "reason": "length"}
+{"key": "49eed5df5f6717ec853bb7e94bd63eb4be5ef4c7b5912b4515d247cb89aef73d", "kind": "solve", "answer": "86", "tokens": 2, "reason": "stop"}
+{"key": "a4da86c5c686206759dbeae354846ed47399fa5e420bfd5b73da755b52a3118c", "kind": "solve", "answer": "80 + 57 = 137.", "tokens": 8, "reason": "length"}
+{"key": "36ca4da1ae5df6b463fa65e5b5f8f60f78e740a73111beb694d01bbddb549ae7", "kind": "solve", "answer": "87 + 38 = 125.", "tokens": 8, "reason": "length"}
+{"key": "98e37f7beb4fa806acda80e24d57d90fdec74771bbe792ad766c68d4433ed7a0", "kind": "solve", "answer": "81 + 62 = 143.", "tokens": 8, "reason": "length"}
+{"key": "ef798c13f7012448632eb994cdedc0186ede3aeec9e1d4c98e6e8b95cc03cc9e", "kind": "solve", "answer": "65 + 30 = 95.", "tokens": 8, "reason": "length"}
+{"key": "a2438d50d0f44d96eaade73b5359071f2e05853acc44299972b97b10ba5bc2fb", "kind": "solve", "answer": "35 + 13 = 48.", "tokens": 8, "reason": "length"}
+{"key": "95b8899f9a73a3e1149a619335ce9eaf15d40ee8bcde9fb32733753152e601a4", "kind": "solve", "answer": "98 + 66 = 164.", "tokens": 8, "reason": "length"}
+{"key": "f3e42e0685b6809d07736af0d1e5c095b785ceab6d326994adb66c53bf31cad5", "kind": "solve", "answer": "74 + 69 = 143.", "tokens": 8, "reason": "length"}
+{"key": "a66abfbcf9c7f91c84eac39020d706ff74ae3f86617f742aaea5362a510ee24e", "kind": "solve", "answer": "84", "tokens": 2, "reason": "stop"}
+{"key": "fe0493d0a6c3cc3fff18320be284066eebace42c10244dd2affb1ebe9565e246", "kind": "solve", "answer": "99 + 68 = 167.", "tokens": 8, "reason": "length"}
+{"key": "752623bb560f37825f7777077dadedd08fabc7f93111dd736c0379dd2d4e37e3", "kind": "solve", "answer": "93 + 81 = 174.", "tokens": 8, "reason": "length"}
+{"key": "c4f14ea1b095dc80f255b536e948a5e706c475800fcacff3c8399e106087aa80", "kind": "solve", "answer": "98 + 14 = 112.", "tokens": 8, "reason": "length"}
+{"key": "053017937ef6c538dc4349fb72842c1ade4e707d2d72d81cf5a8ec6e62bb0f1a", "kind": "solve", "answer": "99 + 61 = 160.", "tokens": 8, "reason": "length"}
+{"key": "95b2fa4b7d52ae56bd2b0dfb2a37070065b4a75d92d36f6771a92a52d31c0bc7", "kind": "solve", "answer": "77", "tokens": 2, "reason": "stop"}
+{"key": "81c22aa7ada0d511cc3dc3ac80d6ef9339e7ece7374f1bbd652ebe3d0cc54379", "kind": "solve", "answer": "44 + 28 = 72.", "tokens": 8, "reason": "length"}
+{"key": "77f53886ce9ee36a69cf19104d5d5370c11fbd551b2c11e5b8219ae06469b61f", "kind": "solve", "answer": "66", "tokens": 2, "reason": "stop"}
+{"key": "6b503038ee2eaea6077af9d22f7a6224913cc114407252dcd2de762b0f353a84", "kind": "solve", "answer": "96 + 20 = 116.", "tokens": 8, "reason": "length"}
+{"key": "38d1d91a3fc6c3a21a4578c124402b4711a62689a76b11de9618a066248eee75", "kind": "solve", "answer": "154 + 154 = 308.", "tokens": 8, "reason": "length"}
+{"key": "190e2a414a1b98e9f624326cbb7666e9f6a8b065fbe49a89979f59a78791f215", "kind": "solve", "answer": "50 + 50 = 100.", "tokens": 8, "reason": "length"}
+{"key": "fcf00d3d302d2a6786fe8e1adbf832dbed61ef91aec1459df872751de3b0e470", "kind": "solve", "answer": "98 + 15 = 113.", "tokens": 8, "reason": "length"}
+{"key": "323b0424b0a6de07bea7d5bfd3c3758029bde44ca47623160f9aa55c648ae49a", "kind": "solve", "answer": "59 + 17 = 76.", "tokens": 8, "reason": "length"}
+{"key": "5d71c3fe13ea3eb14da3075bd915f0cac58ac5b2bf47bd31915cf2e0d0037943", "kind": "solve", "answer": "50 + 28 + 22 =", "tokens": 8, "reason": "length"}
+{"key": "1511abb1135008ba14bf9723f936333571ae0f0dff6b255e9b94d8d65e29b47b", "kind": "solve", "answer": "87 + 71 = 158.", "tokens": 8, "reason": "length"}
+{"key": "234f6f2a20951bb7ea43e9e7fd0f474033877449e7967dc7146454028763847d", "kind": "solve", "answer": "77 + 32 = 109.", "tokens": 8, "reason": "length"}
+{"key": "91e7e1bae4d44217540e79fb028bb67c8cb2b942c9e5f5ef883c0f3c4aad935e", "kind": "solve", "answer": "91 + 84 = 175.", "tokens": 8, "reason": "length"}
+{"key": "c3b966e719fc92352690ee295be0cf4aede155b0c2c9fb4125a7eab808c1ac1a", "kind": "solve", "answer": "97 + 56 = 153.", "tokens": 8, "reason": "length"}
+{"key": "a9c130644a5ca74d2000462e49d81afaeace47a54fdd1dc8e4d84a284c73a74a", "kind": "solve", "answer": "92 + 70 + 22 =", "tokens": 8, "reason": "length"}
+{"key": "69482f51f38573e81aa79c53e30d9aa7cdfc8c6f63deaf3bc4a83303627d4df3", "kind": "solve", "answer": "106 + 22 = 128.", "tokens": 8, "reason": "length"}
+{"key": "e1cbdcc4f1602d4edc436d29f6a536f288583bb324927095f32d7fba8924cfa5", "kind": "solve", "answer": "112 + 30 = 142.", "tokens": 8, "reason": "length"}
+{"key": "5ac6bbc51d7ccf49ba3973c4ae402f9b926888c799435cbd5e2925f6c2186c8f", "kind": "solve", "answer": "116 + 78 + 38 =", "tokens": 8, "reason": "length"}
+{"key": "9afec075c407b6e878c7ba73ef07a16cccbd569f95b71843295efc8f1b73d253", "kind": "solve", "answer": "186 + 97 + 89 =", "tokens": 8, "reason": "length"}
+{"key": "b96fc36faf8849040d58b0876eace431ffed36746390b073bb8942d154a8eb55", "kind": "solve", "answer": "44 + 13 = 57.", "tokens": 8, "reason": "length"}
+{"key": "7ac3e45b7b821bb8453cf0e5aca41321e6f80c138a1960c55baaec91917917f1", "kind": "solve", "answer": "102 + 54 + 48 =", "tokens": 8, "reason": "length"}
+{"key": "6db339feaab0013b213c0344b74f2f952ae9a15eb9dc4c92c589648182c2cd08", "kind": "solve", "answer": "89 + 76 = 165.", "tokens": 8, "reason": "length"}
+{"key": "5cef2dd40178263035ca143b0514e72557b8321fd855e468ff5f530cef1d16d4", "kind": "solve", "answer": "84 + 47 + 37 =", "tokens": 8, "reason": "length"}
+{"key": "83c27d8414efba2202713ec8ea4cb1c469c365706d25c80c887e37914fd79f90", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "98ff35bc031dde4acd1cb466665152e3860a3b1f05a76676b20791d2d885b013", "kind": "solve", "answer": "60 + 39 + 21 =", "tokens": 8, "reason": "length"}
+{"key": "15830986cff4b8bfc083d7f8b77e3d3155d7e10b72bcbc5e53c917b87d67448c", "kind": "solve", "answer": "99 + 76 + 23 =", "tokens": 8, "reason": "length"}
+{"key": "b7dbca5ca9298037200dee68002e96ca1899b8f5e60d6018580dfa7965d9e027", "kind": "solve", "answer": "81", "tokens": 2, "reason": "stop"}
+{"key": "3f48bd7437c5b787abe078fc31a4f86d62fe090c08877725aff4d844bc91865c", "kind": "solve", "answer": "86", "tokens": 2, "reason": "stop"}
+{"key": "e0bd08b1e911ed87f78c6aea7816ed707bbb39a9c5b3110f38113ed7e5bb2f48", "kind": "solve", "answer": "100 + 86 + 14 =", "tokens": 8, "reason": "length"}
+{"key": "994b66e5a43913ce699a50302b1463ea5e46ebe68dc1ac49d0e872be4ecff8a8", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "496d1c3e637c45d45236cb9dc4c8770d04501c05a93c535c026655c6d4e0ccf7", "kind": "solve", "answer": "25 + 18 = 43.", "tokens": 8, "reason": "length"}
+{"key": "5bebda60b07f36b36e2dceaa7ed3ecf2630280213df515a98e8f551a21b66918", "kind": "solve", "answer": "120 + 97 + 23 =", "tokens": 8, "reason": "length"}
+{"key": "b53e1bf3a36976a462e635685a1f4aa06691015bf5c21b94f25af20cdfbee82e", "kind": "solve", "answer": "118 + 83 + 35 =", "tokens": 8, "reason": "length"}
+{"key": "7a5b8938f09c2816e7f6a9b524fe3cb631af9b5d37236eaa821558b766d4048d", "kind": "solve", "answer": "107", "tokens": 2, "reason": "stop"}
+{"key": "398ddb7abd1c07a67bd753e107d0cae5dc2361a46554fcd98e02ebab1ad16d79", "kind": "solve", "answer": "139", "tokens": 2, "reason": "stop"}
+{"key": "08d814607d7cfce574da3c1766f8d0f2a46cc08a6a68f60d908e027446e6fb7d", "kind": "solve", "answer": "57 + 54 = 111.", "tokens": 8, "reason": "length"}
+{"key": "d365c756f2260aa126f0e3078c94c69f44c37e7cd01501b557966c0d64a4bd0b", "kind": "solve", "answer": "141", "tokens": 2, "reason": "stop"}
+{"key": "b0daceb4633b74a42a20e021e2571b9da99d076ff8122b30e9fe7416f3ca9370", "kind": "solve", "answer": "45", "tokens": 2, "reason": "stop"}
+{"key": "577562d0df6ff05ad45531f10ac7f36ef2f3e0a095bb642b498eac2ff5de7107", "kind": "solve", "answer": "138", "tokens": 2, "reason": "stop"}
+{"key": "4cc69dda00a6980615a4070bb72b2531a5e0652b3399e3a36a43a312a619575b", "kind": "solve", "answer": "93", "tokens": 2, "reason": "stop"}
+{"key": "a52fca679e89ab96aa0f95d960a1ca03fb739b5fe8ad9bd07783750b3933f5f0", "kind": "solve", "answer": "147", "tokens": 2, "reason": "stop"}
+{"key": "a198c000e61e95bde300a80d33a5132f903fc49a436f43c86abfa5143e3e6661", "kind": "solve", "answer": "69", "tokens": 2, "reason": "stop"}
+{"key": "89cd892e60516ab7b0faf8902069874ac60e01cd5312e490dde02518e54e5846", "kind": "solve", "answer": "133", "tokens": 2, "reason": "stop"}
+{"key": "1b430dba8fae0ab75c348c30cee3458a37929ec83e399ce4337836e85052428d", "kind": "solve", "answer": "71", "tokens": 2, "reason": "stop"}
+{"key": "1805b4549212ca95cfd1a32850d4be4c669f139622c90541037c829eb4d2fc95", "kind": "solve", "answer": "140", "tokens": 2, "reason": "stop"}
+{"key": "a05513a2f08e4b4c900e6ed35a1f8e5b72378785c1061fcde346dfba31c54913", "kind": "solve", "answer": "107", "tokens": 2, "reason": "stop"}
+{"key": "04e2f73cfeaf852d6dfd6fc4f13425a7c60b65bd98e26b8c6a183df3fc7ab62b", "kind": "solve", "answer": "85", "tokens": 2, "reason": "stop"}
+{"key": "b3215f56e934eba0290c1dfdae073a8f61610364a561a77b12381be900a47ac7", "kind": "solve", "answer": "175", "tokens": 2, "reason": "stop"}
+{"key": "35aa76f863da71ae46cda1fda50c93a56190d6a371dcc34d2972d79c3114d2c7", "kind": "solve", "answer": "93", "tokens": 2, "reason": "stop"}
+{"key": "e87e110cd411c9dfbe469fb9d38429350ef3b17065ab1314f261d59af9baecc6", "kind": "solve", "answer": "64", "tokens": 2, "reason": "stop"}
+{"key": "5a59892c09444f963e43a514290e354ef3721de7d47570d5d3eadbdfd71a9fd7", "kind": "solve", "answer": "89", "tokens": 2, "reason": "stop"}
+{"key": "6f8c8727012183b43d88d21005f85724488000b95a9f10f0b0ed113046549e9c", "kind": "solve", "answer": "103", "tokens": 2, "reason": "stop"}
+{"key": "fe8d30235a4eb6ced3316db9c68afb9bb2f2ac548fb96125524073880c79c3d1", "kind": "solve", "answer": "134", "tokens": 2, "reason": "stop"}
+{"key": "a38ee7728de6e4ed079f979c7821361d01d7fbf7eb53a6aa3e84135b07105d85", "kind": "solve", "answer": "145", "tokens": 2, "reason": "stop"}
+{"key": "43023a7933d66e7333d54b47b82f2db77a1b98beaac707c74e6cb0e93c734ce5", "kind": "solve", "answer": "117", "tokens": 2, "reason": "stop"}
+{"key": "e7fdd820b40727782066ea49cfed60b3bae300cf59eab92286ac64b75959ff9c", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "97595f20315d0159577c14f90b6597defb1e9884680c4b1d6929c3d1d56a7f99", "kind": "solve", "answer": "72 + 37 = 109.", "tokens": 8, "reason": "length"}
+{"key": "43fd2caeb48faf86f3f22fd1e31ae0e16f768c1e0afbc5aa6ccc57bc81e6f33e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "687d8a29d643caf7668bc1464c7deb0d73e820098cf4a7bb480ef45df275909c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "98be8056db9edf0c6c10a62ffc479365cd39fec683017f3929f9518e134c6652", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "92a1a76c25b18a9a31e6b2c8566f415d39ead18bad6d451eb5326aa517142b57", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "a2be7bb03aa685dd9e92a94262680278e65d9a5d39be7365cbcbd8d7c0d5455e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "20238c08d6162fc6e58d47062889c73a5ef81addbcad184870e5151e7ac991fe", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "86e50cc88ff14a2d0781946121370e21ed435948d5e9d919a2b2cebbbfebca43", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "94b3dd4984a8d9b4cae84a12e41b5680f8d92cb1c142d8350c6317b9094b2d1a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "66cff569db84f008580b6cf5e015989b2f5c1c05cb85f453463ad654b1f0aba8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "565d846e27a6022f7adc1e57c5c95b999e60938f336dfdbd46aebb31c25e6cfa", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2d702ba1a64a082f58d88160b7947778c2252089229c550baf32070e59b97556", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "af1dff48035ffdcf5fa969a67fddd68107a0ca8c8fed7da652296f4be4bef514", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "744fca203492ca19f5295b960a32ab552e05f8b893f46f82d2d8a6c9dfa10fd8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2a766753ebfea3180c071adad15c311f8e24a1c2befadea2c7076bf6857519a8", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "cdbac3abd9c2306f6981f81d24026afdecb63fead9de001bd65af1d70a36fce5", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "c868947163fc20295924b83efc53305e3ecb71c54758157799eaf24356da8b93", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "7f66aad4e18d39be150ca89899135fdd1f5dc414cc09e70b3b3c32cb839d5398", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "682fa33a72ab1bb666a7ce0b07988633bf08e9a111aeed80b994acfc74e6f5e4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "dadd3c8aea7b5c4498c3966040bf98ed2e2588f11d9fa70120a22d95eac6ea10", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "afbfaff011522438a93d7d1fde0806060d5f57c422e5041c3855bc00bd83ebd5", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "16da4fdd9dec493d379f3f7b2b34318c9953e2a2593ae127b777aac1dda3ea74", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c3a85d6fe9db9751e0f77646dbf37429cc2e9aa1e62e00bb8e329093320b317f", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "46be52a7555aedf853147ab9d5f00c8df84ee93d334b5189994eb15dbda9a35c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3d58507f63c6cd65d32483628157d21df434d6599bff9d95258878db856c5f58", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "68e944270fd6f917fbe942a91bd7a2f011ceb43077d53c4f50e873ff0209c8bf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "89e276a6dba82ba6cb1fd89839d8cfdb6f49572d638f522f41716763da9d5e9d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4bd838466b8bef8781b516f356394b06e655fc5894d5c866711844665e7480fb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "94aefcd59ae37cc284b63edf3530224868316068598e79b2d6e103ace611a4ce", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "b63d2738778626a2be8a2fdf77d45316b821fc607cef36bb131fbc7a21c45ba9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "29330abbf7dac56cbe798c00dff304b7bf51ff101b320ebc26ada4dd834a89e1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "102cd0e2c97614e148de18c75d437ce34eabbacdc35c3bffb5088f766b0e7151", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "354c76fb44a88b6b6a71f1c051f5396989ed03940588c94eb802e3d2e0c60d3a", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "de8b5981c0c36951e008165e1622612c4bfb3f1cd7a78994efd052811535876f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d8197f9a563ec972fa2f55e89354ffaea043baa6f420f52fc803f864dc11969c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5ecea1c5fd16136bb1583be966b6ac963f12a3cf02011b3650906c5232698530", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "acef51a7d2606a18151f94af9d91cb030d504874efc5fdb7db3d1f035a0811ea", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "b827f94d2b6a11826f19ce356afd0d0ac299861735e28592cf1e621becb1e8cd", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "0aac271908ef8060d3a672d39bc4d7b9114817a3eb25382cd722672271fb950d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e201ab0a25e09f4eb358a80cb2c3e2fba2c2e0c5c9b298be1c6eb4ef0c8072f3", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "4f416b8de233e9e6a252cb2a2d7f500285e4f2c87de32bcd1a940d9a4c211623", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8493cb1569e27ef8049814911c62c0c2e6dd65ea0d98d71ed9169481d40d9168", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "42f4b1ec7bf527f11660a5c91079f9fb059cfd6553fc52a91643720d14ce728c", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "05a5e7b4e42e7b44ab215f78c06bb6cb823ec36f6f30d1e23808eed62a0189f7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e4d356b6591da49795e7c05ae17cb1adce104b8b717d489f127358535402f1a3", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e27951b02bdc14277e51d3bc535a091beae2e853efff9b764ec2294f7db603f1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3e41f7b6db77656ba1b2018eeb4024dc066a7d0f12f45325525400d9e3af237a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1514418d24865d10fb948bd466087a6be30fc0413126b73f4108a4eedb778b37", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "abab6760c83657ea8d38bdc508579d47f97384851653a778bb919dd077daabfa", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "35f974d64cae956495dc27d9a210c5e46af6c9d467270c547e1e0591929bc2c4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1cb30858208a7b5a004ccec70864d07192e46c975ba76b7dce71ae6c7951e5a7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "39d3f92c07d99c5d256f2b50d5f4172c5b4fff9030cfd2c3e059633252a41a13", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "93a758bae48336081f8835a82cbd07adfcfd91929942c1cfef30439fa5976142", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f103f4b5c0cac7dbbad8c2cc74a4cc16706726b5f0d0353606cc5675a4c83240", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c5981b88f3774bac376f2ecd45d3408c6c796ad9e42c27988edd99917eb3d167", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "82d572e0ca40f1fa286cac3f04895afb3809c2bf49100a5728f9f3965b8fc73c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f836b3408a8bf740250824f2093d2325c910f34cd0a0d6d662bc3033c9e2721c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ec0a190aca94cd00b35450a5484bddee4b21d02bfc16a5c9e23c781a14009675", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2d908647daaa16e2dfd7592bc7f8c418a78046985fd0f89503160aa19ea94449", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c19a9dadf7fed6847e8399b04b60a8569d9a03c1e217fa78f1beb9b67b6c5e04", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f72684f4b43744b3b844cf8b47e582ac071f97952891594273b6f9a637af82e3", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2e535e230f11a3d0476c9af9d8609ea08ff7964b8e4544e33fb511b51db3cd43", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "25572a3a227ddc70cf09a24e2d466a7bca05905c487dc68d07c9dcd4a064fc6f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f022c5c6335a6dfc15a04c945da217bb85d1c52a99a414e1dc6192db30b47e54", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f3cc69ad8e1aec86632475d0242e29f95a69c21d7e7462d3f8e01a9a21b7546d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c96a5b916f0656050572655668d5b6c043938f9070635b210f5e5b7eaee2a2e2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "88c1bdb0f448290148d4daac780d226459ea10ed86c2b08f731f3ae4bb8c6dd2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e790e1f08dd7ce3ca2e87e086ba965b8354e48815962e5278b8d3cf040950f57", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "140a3030b98d06735c9c53e53dacd01ee1cc87a952e2e913dbeea7ee62575944", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "19b9dae66a6a5c864a5654c4412b2c500d5a8d5ed9f3678b8974431b97d8d263", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8e4500b51b57288ffb078ac0b49661b75a073dee6148a90bb8cb26ddd38d6b64", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4a3fd434834a865cd3cfe93b53a83c77aa54ae946cd84474b28c08ad1cb986a7", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "39a71c1919fc75c471013c4a00a17d68e1c5c57db421ea142fbc0f3aa7f4e163", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "cace6cf4522fce8563d73292858c1265f527fcf1e249893ab1c1572597e5877f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5f9e1076a0bb4e00672147e162abc06f784fd6c28d6c5118d70e9cb7a3fdaf77", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f1f54fed72413424a8776d094a0d33af190b3e574579449757536449c66fa267", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "5d9b9be292518591eea247b3d38be28f6dea76c2126839b0a96f01aa8d3f1930", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "433f0765824128469cbc1fdd5a46b2f954b8256e7b44668532ca5d8526324187", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "01d2ffcef0f29eec1302d93757f511291f5c68990011aa39787c672f5f6b0240", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "018d01b38e0d069c14f87be8c8180df4da49bfde0601698b1cfe52fe67410f16", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "5219681cc698d1d210838af41f801b6882c5aee8b97f7ccdf363917cfda12d0d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "679ebe7b53d612a2358e43212f704cb5c9ffcca81f73c8f47f41786e97e134af", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9ae3daaa13df7494bbdab17455d3f237fe1c521fbec6560bcc790f824aa6e4ec", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f66fce7969e707e03b2631d861cf489ea3ac301e171ab05d6389e2ef1a94c4b3", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "287173bee4e851cb98eb26c34b0994332fd47f1e944eaab0110df0daba710223", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8139e6955f8fb7bba2c12373fb75f237e5c632e824aef18a861f97b9da8288bb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "eb7d433a69493345f6c58e056f2f95aa7f0e73e11d1ce2cde46298e9742a4f28", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7ab8d66bf1d15dba9c7dc46913524ae2dbce1067630f384126f6ebba93327739", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b5af16cd87cd2caf143f96bcffdd2567853921dbbbaf899ab15e13d858da806f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "81bb5d1e58773baf73faec552cec08e356a52184b5e4e979b84b961a15773e8b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7f94f5c09dba20e9518dfbbe00d03066b0907be6ccf83430900c1808e5c55285", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5be8ea6b38678846ef4bde0ff54d475a697bb797ded15a320598aa7c0016dcd9", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "822a3f204fc9eeb48811b273722bd5ae25c647b5492a03d8a7d27ec046f7b73f", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "d1c26cfb238c536d476ec42e803731f65d1437942d9c4a2807e944580fbada2a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bdf07416bff9bc448c51dd4d4e5c8774ec0d0810096836af2734c63c8cd982f1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4ebd7ef1410d98ab268ff01c02a6a5d29965c518d0b8248a2a7d928c9bb6df8a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "97d1e87bef62273eb065c5ea090ed5daef854b25bc2c19293e05e70a80ff65e4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "09b56d12474e28193cd57369f79639847ab1b8844af7050da60f55988662c35e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "eae9c522a0f03073a198c5bc78e02e85d36f4c5a0e779159e4e6179bfb6e6859", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2d5db6b2de04ba1f4ddd85dc2a9e1563d0fb0e287cf80239235f71365c89361e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "64e086471fa8f483ebd5d871de761f22f2ae9477361a07406b62c651ac307be8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "89ec8d49fc4330b085b9f935dc4fc81267a168bf9e52df3f08733f80b47c8fbf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "70e52d21a7c55db0cf1818bffa1276479f7bc5b9ba2b3a0f143b47ffc443049e", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "dee2e4192f76d3cb5fc80c9e160a28714ae5425edb9e399469f7de03bf95f57a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "cfad478425bfb81ed82a6db811411ad2d7c05513e00bebaeea407e8f885c9272", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7c1bdd76a19e5075622ff89a56a2a1b66516c82a5608521ae7058cac31c057cd", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e988c608014c15711696bd7f2752552a727a74e366ad1bc4f79cb289398dddd1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "05d24ecd82f1e210ace13491912d4f218cb3d1c62214af9fd6e2b1c1af72ba2e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b545162f4e0a84d4f09e41c8a8b294afb176a10686c7599d02183cec47df4bda", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3eddb1d64a851b196041f3838db2c19708fe27e41a3115efd0a2d660345be00e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "690600f0b15c15013000c2fcf6d233e0d9d6da9911ae7d1781eb56bee5cacbec", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "92fecf7f3b2ceb6a6eb42761cf03ec1e345dfb97fe684544a14351b8f9a6fbf5", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "32d31a1181860e65394b5685783fedfbfe419e56467360406a785c0fdf30827b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4fdf593f0ba42fa05bf15b6dc30b4953505318cee89cf8cef90cb8aa8da7a0a0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a6c9ec4a1a67e1d1f7a819078a1b6c9a1d47ec213bc5e45909d6097db4077960", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d999e671bdb807ba7dc97e693e2e97b567df93e1ebdfdaf3551f8eaf73b04566", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "23746abef4563a2e22f420c631c3c1be963d66e2352ddd5a4912b71ef266a2a1", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "137a4f1f3d3825a99fc47946f89a7f85d4dca4d71f538cf2c7d7253f4f408650", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "945f19827784e843436588df52b625ecbb5a27e355d86f82eea883e335b61fe0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "fd328962551ae15cdca0cde3d8c8f7c5316a4c8a91f12e2b38d314cc793d2b7d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3b438cbaf5f8292d582dfa7cf549c2349b861471773c93a663c61f02881ee12b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "fc97f25cb71ec7662512668b7be28dd27e71c7ed9e3496f2e581e4c33220611f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e723c30dd4ec20b5e815eceecc33397bd71d8c63428034876859610d570fd499", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "728c289ba11bc6c809f7c50c8911cf0f27704fceb9f71729ac7aab1e38e24b6c", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "0643dff08d2c43ce8b6556d00ef5b6ec193ed6c2ddd38c3e1d875cb65f8ccc91", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b97ed3397df1a62da36a968acb462678081027ce6cfa8fd9c6e78e9a820a394e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "86f39471dbddb8f6b27732022966ec34df9b1c7f74cdf6eacbae17bda9fc031b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e460bebdc306bb078894f7144938474ea43df846ba8ec072345281f4a1606ca2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d27ac40d50eed5f1ff211c07ddcb74eea1d3ecbe68585b360606cae8e564ac4d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5393b49eba00d60f062057ebd405fa0dbe3256aba9fe694a5fee8a8fea9bfa9c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "485385e425678265c0a78e4917f90a4845957296d21dc92007f57fb217e570b9", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "b7f6e3994e97f47a0234a6cd25427a2816ad3940a63d75eedb049f0112e6468c", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "04be29fd821b387bb79905ca922d55cce00c616278f71c66739e5dd0238e95de", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f0455d47d413ae027da57e42fc9fe5ceb403d224ca695f21d8e808a41293e90e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "527bc8e1c68aa76267dd53caa110474b0436e0554f45a898043d67daca0792e6", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "073da7d05f3d0e1fc35cef7cd399cc25828c0ee034198bf01a27c49c6f8f4e40", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8c7ba0eccc0b9ad4bae6a50ac8fd765b6acfb7b2fb3ffb398da439c38cde3dde", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5a70b0a43c2652d0400ff6aec1c86fb3d735e1ebbe51a427f67343889921eb5f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ac791b8faca678ab4bdba2eca7bbac269bafa6957a008f6dd70323b686ff8cbf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "79bb453ba78fabde89e3751ef9cb21841549798cfaf70f8d75bb0f0bd177befa", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "89a45fba4be5ce18fca004f20ad2ee1bf83e4e4cf7a1b45aa996f3e59e924baf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bf754b90ba9b131cece39b35fef94eb5642a59ec93d3b88be9d7223ee5235443", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c74ae6d05ec7c168e052e0993c9664d0656a93878b26e96773d2a0d7e59f22b7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8b59555e5b5615134be2ded9fdbf74d3a99eeb53f48eacf2445c4e94ff320640", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "f15a7f3a6051b3b0cdf325e6f5e0f9010f4d3e091deb7c2c472e1261e6b9b6c5", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e01a0b576ebff1c2ae4566b256b6fe3a71f350118096b8416be8c8800d53cb8d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f9233882c1668b761a451a94fea67d583096c3979b5e99f1b829c42b48feafc7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4fbcac8190f45acad6ab37136c1793e8d062bf2becb42346a694ca9d105e86dd", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7a3bead73234f47fb4cee29e3a017d9b80492690dcf36e59c558e40a8c47f283", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9b4149193dbf3f52b104c2a8ba35218df635cc6551f1c9d4a146ad5514694c75", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2610423a288c427530d9a50903cd561bfb0fa98f4459bfe3026e2c25ff2e4894", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e2091e72a89e7d3b5ee7f0a92e05d91f95929e88724bb3443b6feaa76dfaecc1", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "4023ec86f5ae34b581d28bdf1cdee3912348482c137973e97ca3bc7aa4433205", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4e5f6a1bc1155eb43379fd312c2e99f2221de2bd2739a55033ecd9b7e24f5914", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "2a5c3c3ebd48540947f32668fca495049c20916c1c4443518cf2ad24c8deb053", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "af3fd527c687debbb6af8b2d24772b276aa4251061cd1ab0a34bd4f17e6532f7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "61737a7a47f106180cbef3d7be429b39774c86c86d90284bd82d9f9152ec2c00", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "bbd87f4cabdda762f1285b3e8fe5b0b4650a2a5e2300fe47de8483f65d2c8c30", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8cba34d80bbbf458127428fad54f62ec2f036671c30aaf0331c100df546ac32d", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "883826e92784913cf3a7a260720eeda70a5bd07e70bed8d5c4731b9b154c50fd", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8f4a67ba325fbfba6d056ee387a981cb294c9fadfc095aa10c28c20370a45d56", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "cfd703b1e06ac387ecdaf831f39b6d4420ee0c01f4674a01da7c0c1f2479fd06", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7f5f4dd3defb2e0fceb3d62e83c4fe022a67658dda5bb3d0ea59bbab6dfdce48", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "82485f60918958622b1b52dbfba784581e5b914b3dd4f2aa8e3c458276a84f1a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9ba2741753352e1ce2b67015fd9f79b15d837bfcba0f5a3896dc16af6216fe87", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "26bc1f22b2757253a046cb3586c807873c6bf052235c1a18baf95dd23bfb00b0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3175268611b14d1c60e1b451e78cdf6f8ae61e2346f8c7802daa1cb46183cce0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "587100a81e32fdd9a80b9e09795612e65a478930513ecb355ccdbdc2d446f425", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "aeeb3d4255357135986ad5ca07ba545fd28eb39366a700ab9252872fc0934c42", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "58145060da09ea085ae22cf3fb0a3194d545b12aec7a50579280457ea8da4a78", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "8a38812e820d3282e12a70b90ec756f4fcfd9ad86cb3dcc64d361a26fc6e14e2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "84b576714b0e6c207d67e3e40fabda73eaa746055ae472e78610e9aac8d45869", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "20e4e8b6beb8ff890d92b09b8140b0bcfa6dfa89f6e1081f971ebf6796978129", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a603fe8d72c752f2d1269be01b6dcfcdfa5c835bc950104ce2cfba9dfe964a26", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7d43ab0a29b811599bcbfed3043f461c975148eba622177eb74fa4248cf42897", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "bc9c1423fbcc85e2e76e2b6bbf359d9f67eac8c578101a25a1e07798cee10f4d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e31df9dcb4651e962e61e032fc630c2aae23044c824a715dfb92a0e9b1e08e74", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b5abfe01b128168c4391d694268a3943a66a3ef49cb31cb1bc2cedb925a1415d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "114e4c5346d75ce68dfa56316de9123def639f05328ad507dabd037232955326", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "33379a3e33ab6a5777f9fbd69380e1a775a3da4928c89c831f9ae3ef82d0e3c9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2f0b12259a27aa8371d75341456a0c92065e4bc0f4f929f93e35ee4ba875ffe4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "afd597c5804b7206ee67a036aeb733f352703e825dd607fbdb1135ab2742348d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b565bdc98fb08043f07d3440d6fbaa2b2a6358f9d428af1b6f0c318292cd58d4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "aa6e8c015c044c7e07c140a18825287b0b4130941e19cae4fb547d21fd11d7e8", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "48761565a95af921712a8734d60f57a1bbb6ff2b42b6cfac2a3e7b51b50896a1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9942d16c694645ef7c2cf7d24ee29dc9c256281b8ac20bd63db2af21d6b3bf8d", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "dd21f82e47cae7f0beb6cc117a53d4d6b5239aaa6ffdb76875b2a620ce680381", "kind": "solve", "answer": "58", "tokens": 2, "reason": "stop"}
+{"key": "2334ffc4ad1ced7e5ecf64f7551666ce65969db5be97113b3a9dcaab35ef3d28", "kind": "solve", "answer": "88 - 59 = 29.", "tokens": 8, "reason": "length"}
+{"key": "b86c86173e0d143a317e65e207eafa7f2651a94067973e7bfbc60d94c785e069", "kind": "solve", "answer": "93 - 29 = 64.", "tokens": 8, "reason": "length"}
+{"key": "2c142534df2111921edffd93811eea081a4230d32ba9bdaeeecf3770d2b4518a", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "070fdb60b2ab13340ad097aa2aa84c746280315b0dc17920eca0b030966ad304", "kind": "solve", "answer": "94 - 86 = 8.", "tokens": 8, "reason": "length"}
+{"key": "d2d4a4f90a148e22ce9e94b82532c342b2bbad4a040f36b33adaa3667c9f104e", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "2a32e11791e9e048315170d8c8c83bad5b275965abb907e048101401ae471356", "kind": "solve", "answer": "29", "tokens": 2, "reason": "stop"}
+{"key": "0dde7f41f0a532e44cb01b43ebfaf3251ad725825cecbc57c2d335760abe990c", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "529be9191414b7b16f0aeefe51e9d08f781f19413fa9fad450b4acfd79fb1650", "kind": "solve", "answer": "86 - 31 = 55.", "tokens": 8, "reason": "length"}
+{"key": "e2409c15d7903cd4aa8b38509b1d60112a1983062849a2e753f8339778de7fbf", "kind": "solve", "answer": "17", "tokens": 2, "reason": "stop"}
+{"key": "679bfbfce1f4a3afa4bfb715fdc52b0869fb421e3d59abc7f6ec1a9190869cc7", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "b2ce426a5d137091171a65bda52de67dd0767a0286f0c729603cede710679e1d", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "e1ecacc9a41bd839386731fd4257d925ec56e71df530f33f531c5a77401087b3", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "9fd0cb484b7d3db4aff8546d5a4fe4840679822b6b2ed7367e68f291be92ae63", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "109b850e2c3f8981317956ff30eb3b4ddab6be8682c0f73259059af6e6eab798", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "724c7effb74b145fc8d19c7d979a3bcc08aff9e77595164dfa2b26d6b2513ffc", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "be7106d9277c3a6ca07337b5a55484d70427c400b9968f8f0625e72dad6f49e9", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "6840b3ac8e453ac989dcedf7f7668674496ffa7c6ef0e404c98fc63213924b94", "kind": "solve", "answer": "38", "tokens": 2, "reason": "stop"}
+{"key": "b725004a16d21a6b939a9b921db35b6d5856f48f8b8008da6c5bc0b92bc620b6", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "68f6181aa357f1033067f34765a62a4788a5e967d842ee97c5b802a8ba771680", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "df17dab202000caba276cd7eef26c77af0654ee24db6661b2278ce814d260c38", "kind": "solve", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "114b38d71c5e556292973feccf7f66d9a5033df8933c4796b00307c4b97963c9", "kind": "solve", "answer": "31", "tokens": 2, "reason": "stop"}
+{"key": "e4f7ee2369b992428a7ce10b922912b676760b4cebe0f1006264cfce87e4fc72", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "3941fd23a934833fb212316d567dcbb43d5c03c4c8542f9612ae4e192aa40e0f", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "d67f36fc35ba3695b5a01b02f6c1a4c88f22f020ea49582a7ebdf8315a3e6835", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "400b4198aa915d33ae00f36bf3474d302204d15953098e236d1fdb3d8193d558", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "f0f1c5defc005463baa28a8372355d71fdbe0ef89dc8df26b7936a5278036f2c", "kind": "solve", "answer": "70 - 26 = 44.", "tokens": 8, "reason": "length"}
+{"key": "a73ef11f74e30f04b88283b334843acb8cc8e493e262410a7e44b2628b6c8e48", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "cbb5d07174e5c116517459055a3c001947e79a8703faeda2365df7709069fe7f", "kind": "solve", "answer": "23", "tokens": 2, "reason": "stop"}
+{"key": "4691662ccd03b56b41b8868487c52af0ed370ab81bf5943065ad84bb892a11d1", "kind": "solve", "answer": "39", "tokens": 2, "reason": "stop"}
+{"key": "e21d1a67ff91bd8ccb9393f3c8c7e4800d7a4ad68d47c188ea7755f3d5a67518", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "20802dea1eb2a78a189cc222fe16e397e07b19d28e33c564529a4248d6da612f", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "94f38b762e0f62aca78975e7d90447c85cccde781d09fd250f8057d2586e8151", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "0823944c688d4fa9ba91eb9bfe39044fec1990ea334dc324fec0eb84111c03c5", "kind": "solve", "answer": "13", "tokens": 2, "reason": "stop"}
+{"key": "d4664345c75b85f8691e14af6f5a4e493cb39e9c31067874672349b73d7af1ae", "kind": "solve", "answer": "5", "tokens": 2, "reason": "stop"}
+{"key": "b6a5746ff9063eb02abb304b2bd398eeccf2e7b5f52cea4a51434f95846ad253", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "44db6394d7b4051b985d3829ed9b1f244d453d70b011da7e1790f337f6279231", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "8f8dfc0fe4f5b66e8866ee84818463f5a5bffa623af04133a4654c266d825c0d", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "13ed581041827b152b45f29f3b150a21d3510a1dffcdab76169a9e09d4918b9b", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "5d7dc6eeaa2ecc5b4e0d2372b5e6f5719b9739be2a93457b8b74e12dc73c43cf", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "4f2bc0fc88044baa09b5a19e931992fde2c2c708c64b8d6af3da2f2396caa7a0", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "bff2177e49352be1090422a87502c50e02bc91f9ee21b07edbb21c93b5c078e1", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "a052790cab913b95f000d58fb6a5d9818c9b03417f453614a4d328f6b74bf14f", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "d19125a97609618b7e2c4e2accbc054a453be03ae6e22f877f968656d56cf3a2", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "9fb1b03d9063b085129445dab200d248deeec8ef0124a3ed16a612fbae95194d", "kind": "solve", "answer": "14", "tokens": 2, "reason": "stop"}
+{"key": "3b6967c805e13f4fe94d99e1e36556378423b817660f561e08b82e90015d12ca", "kind": "solve", "answer": "10", "tokens": 2, "reason": "stop"}
+{"key": "466adcd3a17d50deba9d69145264426d20762f12612b0b33bc90320af7a7fa7d", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "7f18deecabb2e7605283c49eb7a158f9fa573ee31ab03ed31d6ba9b6faf4b8a0", "kind": "solve", "answer": "24", "tokens": 2, "reason": "stop"}
+{"key": "8ef32d58de4159ffa7d69490cb1650db797dee6d166e25cc533991b8854927fa", "kind": "solve", "answer": "69", "tokens": 2, "reason": "stop"}
+{"key": "62a34e0e3568b3f12d2c9eb44e47bd4eb65c3e0ff4990cb1ae8a015adcaa97a0", "kind": "solve", "answer": "61", "tokens": 2, "reason": "stop"}
+{"key": "b7a6542796838cd2e5e3e16e4c3edf82ce5c057405bf4cd4befda2cec80337ff", "kind": "solve", "answer": "15", "tokens": 2, "reason": "stop"}
+{"key": "4899f84135aff71e214d7d4ea9353830e45fdefb6748e25b03d8bb318559be9b", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "61ee50b8a63b2a96caaee4afafd24f694d88dd870fef56313cc21f7c7174284b", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "6f6a2bc4f4c7286a5d42d2d1687462e6e231427ad29d3f7b3edcd40e239b9fb2", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "bda8cc8f28d93e80f12d293259be093dc5406597d92950f6b4017f405a9af597", "kind": "solve", "answer": "59", "tokens": 2, "reason": "stop"}
+{"key": "75194e8910445a20dd8afd8d4c488ecb5227b3eb757b9aebf91efa932f95e313", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "3ced039042194234e2a2a1d1cc899e9d9db75d37a68122593569f0cdae6fe071", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "504533cfc1a52f642cb0aa12fb3333b6fff4b9d2692431c7c5fc3262c93f29e1", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "0b94f33ba8b72b87325dafe65f9f66954c6afd570601e2c0e89e2cf14ea04cb0", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "5246eb297eddc50169f5db131eaf379ab0b9700005d5d626f0966dfd10a612db", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "195de75842d7e88a9109a5b8de36d4c82324e0364b757929b298a4f987fb73a8", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "85607fdbbbf184284cea5dcbe2230a85c8f31dc8b860c4115a700deae05bb41d", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "38c755d6e3f794c26d228098a544869b98d1c96663c0df383a1fc14dc98e2884", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "238485b848341d267118db54cd8d4122e70347ef5bf26fee17dfe8b29a21770a", "kind": "solve", "answer": "51", "tokens": 2, "reason": "stop"}
+{"key": "badbb7517475177a2f690c28e51311508dd9f7875725039f15d938e37ac2d5cc", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "714b908b58fa6ad3f1d9b36520b4bee8fca75c22a4b27c7f2d0e6da2e0e2b3d2", "kind": "solve", "answer": "28", "tokens": 2, "reason": "stop"}
+{"key": "d18c64d7a5f28a0edb3221690a4e24b1dd2a1ed8be2d4a4bd8f04326d3672e78", "kind": "solve", "answer": "4", "tokens": 2, "reason": "stop"}
+{"key": "cbbd47b0960d312673660fe14598d1e46decdbde8f9b086c8bfa7f9e9bb606d5", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "518c05a96355f25c7ee723fc95bdce91b5d598ed752e020d4c1c31ecccd4ce70", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "6345317744a0464ab9761de4353c4e3a1a0b1bb93f5f6c6a686bd2f7daf4b51e", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "a161ab8316f1b23c71fa48817f8a681310f0fe21adaaf27ac53facc7c0da2575", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "794451b6f7d840c2101350ac89feff9bbd05b361fe4da631d72fb98a3c83c33c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a7f021e0bb32fa7b4105aeee3b4d773c555555ccabd8921e292f687fb00df767", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8c5c64b5499bab03ad1a0bc25d55b08fb8baae8745d91e544d290b8fa33aaf5d", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "8a1687f00009f6db792a868111dae50b2f45301d9c54a1d6588ad1bc83ef735b", "kind": "solve", "answer": "58", "tokens": 2, "reason": "stop"}
+{"key": "8f0759492b35404da0632ecf035e31fdd8119bde8fe8a8e053147a5dc515a310", "kind": "solve", "answer": "88 - 59 = 29.", "tokens": 8, "reason": "length"}
+{"key": "d69fd1eab792111c9146d38160f50e65b54c0473f11fa5cfc87108345d24f31a", "kind": "solve", "answer": "93 - 29 = 64.", "tokens": 8, "reason": "length"}
+{"key": "ce66f43b4a06a0b8c5d83d6279757860c892efe30688294943c59aecdb5801b5", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "718408947710c9013dc75425cc304f6540bffe520b7c0bd0ccd6315cafff4c71", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "e13efd39ce523ed2dbc07ae6f1478d688e42ac6b91282ddae381971f2032a8e3", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "f4df7c971ca9ddadf54ad25d09b0347dad5cb5c4b46b93e9c9a4a79eaafa5948", "kind": "solve", "answer": "29", "tokens": 2, "reason": "stop"}
+{"key": "fa9d401d3f2758e6a49b659865fdf9a6e45f325c572bf4f13ccff9fd202a6344", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "a2ff3d2f78ff0c51e0c32466db6f1f957433cd2daa254af4d9e074c49bb6f2a4", "kind": "solve", "answer": "55", "tokens": 2, "reason": "stop"}
+{"key": "e33a1c1f04181f296c1bbfbec496535a9638f1d1cf1502cd0dbfe7cff068ded8", "kind": "solve", "answer": "17", "tokens": 2, "reason": "stop"}
+{"key": "7acf7f05e7a71f7a3be73687bf8393b9696b575e35554f254114b81d3536aaa8", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "282171edb223c38d59a1a5eef5b376ecb0df3fa4216f3a726ef8a078aa47ba7c", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "3055622183b8898a77c4055da67c527c6a8dab01a4bfab55961acf93935f0fe6", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "5d66cf7e3a34099d32f1bc9f35184e0f3ab5a6628efb3561e4c939c0b6aca199", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "38824f9f26f9b6a1226e7e3244e084ffb7275ddd3cbb670c95e5225c45dcceff", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "3c0cf2dec8fd65a3b1eace4f219598fe8311495049dfa80c89ce0642c21de704", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "249c74e1b095621b41acf1f92e4f1cff3eee9d7d472fe67f6b4f751a0e0d2b98", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "3f817ea183956163ebea86de74735e8df18ead302018d1f9dc964d57b3567884", "kind": "solve", "answer": "38", "tokens": 2, "reason": "stop"}
+{"key": "f20244567d5a0702f278a13c559969a2c40187296c1d00a8fd4496e9f518887b", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "007fb989aae317f60c53a0e5c63d44526a3afae9f6095fc175869b4c1b1d29cc", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "3c1defd7fc2b374d118fe9d414fd3181ce4b90af4c98965c42cfcb4e11261702", "kind": "solve", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "a5f0645ef1d355bbcd70f106e23bbf0030aef909eca3742423c35a3f3042923d", "kind": "solve", "answer": "31", "tokens": 2, "reason": "stop"}
+{"key": "d5915795ff5e77322248d80e35ad417e0556bd9402a209256371f974b2ea6260", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "c124b98c3a74a870d60ff32a5cfd0014d7726b6d892efbc1dfb28a9b4e8910dd", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "8d4b4e4f75bcf556f92945dd2d2ddd1585b14492e148a5a8dc76cfdcabb1879a", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "be83a828f7e792819b5bd2b9a5091f3f254b36aaa7560ef26f0627a7ecc0c0ac", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "362d6ca9f858478038b5c5dafa4084f5d0fe76b06c13b7ffc4763e6151be7312", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "70d96b5589dedeb80fb485ee9a39c037702f1bbf2921254ec2e568127ad76add", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "c2ec6190d40c33c04fb00d8f61b584cbc493fa2136ac03bbe74b27d72d8fd20b", "kind": "solve", "answer": "23", "tokens": 2, "reason": "stop"}
+{"key": "a88d2d58f40fee2958ea3143c2bbc3edbb230b90eb92b2ac8fefee36db26b19b", "kind": "solve", "answer": "39", "tokens": 2, "reason": "stop"}
+{"key": "945de0c72368fb2f2f866adcdd3f4b72fceccbbe52b01242fd91c73e79ebd8f5", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "e948b75c954d98e0f8f642fa4a2abc3bdced22a8386665192c90105d0097787c", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "9aa271a02b7f3c4303efa9cfe4c8660b3486f159e48c0e86061580a4a7ca8148", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "6fa15e03f49bebebfc93f44accf8331de73783200f13a0562e35a97f82bbe63d", "kind": "solve", "answer": "13", "tokens": 2, "reason": "stop"}
+{"key": "2329f2a1253a22ed652076c55f8863f9395d81125f8347771e6e1e4cbe46635c", "kind": "solve", "answer": "5", "tokens": 2, "reason": "stop"}
+{"key": "99f44dd7e9bc70864da02d43145f57edf62cb792d7681abb11e294505cdb78ff", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "e6d5ff57ae39880037d8574c8154cf14fc817c798330f7ff0a8773f95c7bd473", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "0fed188185571e242cc8a8ed4fdc268fbb8862b0a75c848e46c1dfb752ceaea5", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "06c7c0e301cdf6a98d2d097ab36a3ba3d5934abd4240731a6f8ec180f133e827", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "86586dff4536597a55060a524c16e72ce1fe107c06b625ab46af4ad224a2ebaf", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "d4a3776eb58cd1f72ed882f54e359bb96a072eb130b0913eb358e8105a62b903", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "7a20590ed7a634238abef10bdcf5e21dc6fdcf34c11d7f016f28ca0819ed71ea", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "f9dceeed15e7639a27e691c71a03711f219a416280e73cfcf47e31b505057b0c", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "8d58287c52831ebedf3cfb35ad6c0bd2a4a3a865f2a5347f45747dc6ab4a79da", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "1083ddcff2b48287d2d3799a07ad6f8a4c3a5d4120ca97a564109fbff4ac2584", "kind": "solve", "answer": "14", "tokens": 2, "reason": "stop"}
+{"key": "87b192f3c46344b53ad1ce8491ee67ac74ee30506d27ed0de8e4b45705d8ff24", "kind": "solve", "answer": "10", "tokens": 2, "reason": "stop"}
+{"key": "38e2f47a929d1648681e59522ce234b280351457b8be50b1070f9c52e85a40d3", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "2dea04698f4a7627a035285528b7ab47e10469360cb455ce5969c9c51f21aee9", "kind": "solve", "answer": "24", "tokens": 2, "reason": "stop"}
+{"key": "06d3c2bb6cd9eb384021a7e70dcd1cacafd8eec9c0d02b757903142b974a94cd", "kind": "solve", "answer": "69", "tokens": 2, "reason": "stop"}
+{"key": "8bd931cde5be351853bc95c7918ee33ba08aaddd09c75ce1f4dd1bf7722051c9", "kind": "solve", "answer": "61", "tokens": 2, "reason": "stop"}
+{"key": "5318001a29a5704c16c6c979c95ddff05c492fd9fb395fe2a294c09bf1c5b5df", "kind": "solve", "answer": "15", "tokens": 2, "reason": "stop"}
+{"key": "68c49a293b0ccd045a0b57358c072fcd0fe6e6947334a32d408dfd7b80a0aecc", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7da2ad3424c8701a6585e8ab1dd18f2c35a2dada72d417f87459ec4886ff5ccf", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "d276fc4e027f7db2f1dc7007e850bac330906261b79a41eb65ec9ecdeaa04531", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "4d580959d85c0b1c9f4a70556d8150a29da594f71309f6884d2cde166ea9aa7d", "kind": "solve", "answer": "59", "tokens": 2, "reason": "stop"}
+{"key": "29ecb53ab6fe2d536674186d88feddf844b4b5e6b7530db982627c8f2a6ef0c3", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "d0b8ad5b58a9bbb8dcb5e69dc6b7fb467a762fd7b5806635d79f78d75be09c77", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "567a874ec6609ea53ac6aedfc481c3171e2877017dd23b6ebf534dd7da123002", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "fdd7dba41c094180d53aab68053d3bcc8752fb4d51b21922f75791e3ee5e3275", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "a70db1c40c8632ceb9ce299e8db1120c109243cae532245e21730e344b7b9d1a", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "bc32e1b5b6104d1717a57298fe911042d435314eaabe2caac6bb83d03995f78e", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2f4533f43bec5fbabaa52ad8e957c4c01cbb67e8c127c6b45e5a28fa4c00f70a", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "182bc98839f6b846c608dcb8df138fdc0b8312d2f47b44e102690eba4f91e21c", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "ee5b22de72ac48721c02d82d1403b59ca6c7aab5c05525363af2aad6ba39cffd", "kind": "solve", "answer": "51", "tokens": 2, "reason": "stop"}
+{"key": "6c4e6d2838e4b17625d52fbfa88ed9c040c4eedeb1970942ecd07108ff1669a5", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "5881857734e739db4258d44782e51a4fdc7f6dfb8a90844ab9034e3ce25796ed", "kind": "solve", "answer": "28", "tokens": 2, "reason": "stop"}
+{"key": "67a21433863e6e19e6ab5bdf83e713e76a644aff11a9eb1e4ccbf6f051499a24", "kind": "solve", "answer": "4", "tokens": 2, "reason": "stop"}
+{"key": "3c90eb9965a1a4dbb96b172ed4e030549fd8f9fcf6a40e48e51111d608d5a210", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "efa88886eefe49c8a5b5e7bceb4ec9d01ce4b24b46a7d1a519d76163242b6107", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "68712b36e8fe095755e954e771ecaefec7d343c68b242d44a3a3497f52492724", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "cb9cd369f4a85d71c6e57aca8458256d4782dab909099c75d78fe960f4d3b581", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "21198b018ebb6fea1019256e63ccae84fefafc86dd93b1887e9819af191cd12f", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "6867968fbcb38b2c527f76b0d9bf256ebe1ccec22e304a83898be8940582eb69", "kind": "solve", "answer": "58", "tokens": 2, "reason": "stop"}
+{"key": "33bc697c528cb2f2c68cab1e8785b6963c45560414e858b7d2360662c48383e4", "kind": "solve", "answer": "88 - 59 = 29.", "tokens": 8, "reason": "length"}
+{"key": "f11e1d268664a74241e8586f0f11d928e7a761af4529865f2ad6bce56c41c6be", "kind": "solve", "answer": "64", "tokens": 2, "reason": "stop"}
+{"key": "22987124c14f8f75128cc54f3dff55a219be1f18c16dba9ae9417290b5d5a26b", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "a1d6fa512019b8657980048a8139d12e7b94b9e6ea6d602795175a9b598be8f2", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "ca95c87172aa936b57a6abeda40114fbc3f5d5870d7441a107a323bfd5925f68", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "5449d68221cad2fba78673993180a7c630337754c185d1dbb5f82dc847b3904e", "kind": "solve", "answer": "29", "tokens": 2, "reason": "stop"}
+{"key": "0415232cbfc53d498e44ef70b4a7c94aed24707b23a82a8884fb4c88dbf1e6df", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "372315ae4d6257a7033ff5cfdcb214201ffeab46a5b649c0e41656f8c3d60700", "kind": "solve", "answer": "55", "tokens": 2, "reason": "stop"}
+{"key": "1f7212f951d01f17b3caf2955035bd923b68e1356ee16a31ede29b8c9a13c17f", "kind": "solve", "answer": "17", "tokens": 2, "reason": "stop"}
+{"key": "006e6b6d3f7ab769bb9df6f4269868e9e662b462e0106a05467f3d889ed920e6", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "88869d0f4babcfb24fe89506c971f4f66ef70af4bdac602f03c8f5946f0f76c4", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "cfe315dea72d2d4bc3af0e20dabf05f0c26de594664913e5651ba1398aa39495", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "81560fd6882315032864569c00030abef3d1a572e7c1bef6983bf2eabcf1d526", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "e191c679ee65ae21505a517169e78110ca0c1b176e71a8e207021188a31b98c8", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "e78cfad158200215c199ff76a2b6b93adfa87a4d222cd8974ea6cbdecca1fe34", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "51c5650f8841e69ac570d553ac6a2760de7fe3491bec9ece2ba00efecef32917", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "066ff6efd168f04adc0e00734084f5be4f09a6710ae842f31ba664948b0abbd3", "kind": "solve", "answer": "38", "tokens": 2, "reason": "stop"}
+{"key": "82ed9a34dc9d10557ef153b27d7c1b8f54df903b468298aac453a9b8bdf1c318", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "0e2f401d570d3333221874e81a97acd453fee90acc606cc2f693bc5761b0dff0", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "435d52324901b6b748852398d6f09ffc4b1855dab765f220ab59bcec184a6335", "kind": "solve", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "11bc445298339cb8914f9d37b83b570901a152b0ffa09fc18e3a1b13a0cfdbbe", "kind": "solve", "answer": "31", "tokens": 2, "reason": "stop"}
+{"key": "fb2e11f0ac2ec03b4de9775b37437fdb245b3711701db194a6948441ed2dfcf2", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "0b1838dbd8e8368788a46ecd7219b2ea39f0294f5932a0e384410af36f9a0999", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "5e9cf0159c2b8fe0b5e2aaca43e65f27c79034abc58c8020a1c19117e71e7856", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "27e01fff093715c2356c28a795dfac91c1e1b199299a71d44c36c4007bb14535", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "2da2d075752fcf6f0952840227782fa58e6f67265006401aa4078047a98753f3", "kind": "solve", "answer": "70 - 26 = 44.", "tokens": 8, "reason": "length"}
+{"key": "3a1cd5710f5aecd85dafcec7cea30a46b41cabf388d847bb4d252adc3eb6ae5d", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "29a7868a8c3149838a42b5a2c078b1950fe9b709580ea0cfdb2713400e7fd872", "kind": "solve", "answer": "23", "tokens": 2, "reason": "stop"}
+{"key": "a1396d3744db228ab6a679f5db8a5353732b8660d7e1fa95761afa82eba0e0df", "kind": "solve", "answer": "39", "tokens": 2, "reason": "stop"}
+{"key": "ba1cbc97187818e507ab0b29c056888f3658a754b3c4e008ecdac75b5a9e118d", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "dbf97e5699cbe10256dca86071db32fb53455448842c8c329271fa20a7da8619", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "525272970d5bc69344eb6e3aef8f4ec968141327d3344b19ab5718ac3acb79a7", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "eebb0a5c0019911a159f5f49ac5afd1ede26745ba3d6f63b3b7af2ab83018ab8", "kind": "solve", "answer": "13", "tokens": 2, "reason": "stop"}
+{"key": "57548cb24e6fe8e2b2565eb05604e30f98d8d5a3ec4364c947efe108fd65cf71", "kind": "solve", "answer": "5", "tokens": 2, "reason": "stop"}
+{"key": "5ddc8fc9033081dfbbf70c85d4926e01a48d728edfe596db11e45aae6b2e3542", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "483a40a27cec208b35258df4ca374c4301951c3510ba07e8476722d74862dd9c", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "72744f785199b8e9e42137a9dc28a8a72ddd2f700d5109eef6028092c3218917", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "2e30e48287ad307c87d23d58ea5a657bfdb625ec208654d31aeb3f74fd906848", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "95517377ab66d836b597e2e07b2cd3bc256a38d7912160ef595375994830bcb8", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "d9fcacb03b21810457370c987682f9a6ca853699a3c9c35576ea8924052e5206", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "30fc7d26fbb0611b68499c22df0ec92b98bc3ca288c15e6294bf868a30382bc9", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "590dd167d77cbaed101d641423b21e4cad18d50ea25f73e018f2567389569af1", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "e0916b204e85b5e9682149a643aa61d1b9e8bf810717fad45a71ac722c53ce9a", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "cf56611b91c42ecc44ccf0baf19ac5ff4543d1949bd1f53ba8b88ebd424163a0", "kind": "solve", "answer": "14", "tokens": 2, "reason": "stop"}
+{"key": "1d1a7fc4e2194cbd8c1dc505f56a363390fbc3b6f9b481337e1d62e513b65654", "kind": "solve", "answer": "10", "tokens": 2, "reason": "stop"}
+{"key": "721f3ceb26bbd9bac0b3aa8411ea0880e947f7cc4f7a5c30a106fc040fab3153", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "91d5bf0f7bbb6a818a079403aabd557b06f1d2ba71c07dbf6d963d1485cd3642", "kind": "solve", "answer": "24", "tokens": 2, "reason": "stop"}
+{"key": "e5000f6ae85f56cb1159883d4ea277c60249a5b39587a992194b205b70ed61d0", "kind": "solve", "answer": "69", "tokens": 2, "reason": "stop"}
+{"key": "9e7fe7ebb9bf506e39acff46161e82f5e28f0deba3fe6157864c2af3ce1264ed", "kind": "solve", "answer": "61", "tokens": 2, "reason": "stop"}
+{"key": "32d33ea467c0cbf5015b84689b84f237351b809391e7893012904d3aea01bd46", "kind": "solve", "answer": "15", "tokens": 2, "reason": "stop"}
+{"key": "d44ecda90aace2f69c76b94e0a51eb767cfa0e7d97dd6cc0b6cc66a248b812d5", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "864e20a3e6dfe8a91f207cff7db82f25e1d6749a44961d8414ea10203d90d864", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "44458444ec4a2f6b7f30f0493a91682312bd642cd165355a33d65d136329e358", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "2344d0ead1f2acbbf6e662d07f0ba9141dbdf4d82ff72155a52a82bb3a8481ba", "kind": "solve", "answer": "59", "tokens": 2, "reason": "stop"}
+{"key": "732a7a0a1c61814ce4ea063d85773723e2785f5e8fe8bf81d32c301f415a24ad", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "e69530c480dc89d7d1dac77aefe18e8739ef39cb96cc6acecd15086da1acdd89", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "f30961cfba64fa08406d9ff0abca045d7fedf81a6f9da3a57d518d21b8d4af56", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "840d03daefd95ba117cac9834f3751533c3d03c77fb09b1e77249244d005ef1c", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "b42a89ebcc844dbbc4fb7c15794f66abcf278ec478c943e46893425e01e9cfca", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "9349fac10670e23a59508cf550384e11523e0319c36f41792d8c2ed8d529959e", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "91e3ed87f67f07f772269ed9217afe195a02e8fcf9603b9f0ea3863be61c2ee4", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "6e5787e5e19c372b5fbe9a3ae0461bebab09fcf1fcb889d30b9a46b442aa7e4a", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "e86566219d8b169581ebcf58fd3029a133f5b19c22528752e593c45c73d9689c", "kind": "solve", "answer": "51", "tokens": 2, "reason": "stop"}
+{"key": "e3eb456ab2d55b8f890aadf7cd3c465ea67695f67714a230f550a69756983152", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "5e0cf97afb7c1b8cf3744f886efea0f98c6f377db99d8ffafdedf1f09b014fa6", "kind": "solve", "answer": "28", "tokens": 2, "reason": "stop"}
+{"key": "df02149fcf1d640a25cc7359137e2c81c8078c99745aeb74a438f8e314439b23", "kind": "solve", "answer": "4", "tokens": 2, "reason": "stop"}
+{"key": "052d3f6a0ffb07ca38ac675137334fe5450e72e46a5ea9a16bbb7a50166cba71", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "d610dd4cb7df19ef19c967c0ce3da0b1919d7d1ebe38b7327340339e9de86cf7", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "7c6f9da6acd31858d1a421391903b24ab70f5b4b6ff4e7968c0796ad7c24daef", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "a8674677e3088274b91e85b4b942b03c052bc0b521f302114d70f6898ad1c09a", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "7c7cc679fe7e72839379c88cb18b2d9607c64ecc134a3ae5ee31345d03c3f1b9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2dd7c20d3ceb206bd2a999894f621806ecc5dbec07cc192f79c596d2a0cc2172", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a8eb874259f6a0d99c883bc72957502e605131e5f60b015b5f21d12ad138de1d", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "97617c59d1fee56a4d977d8dd84867f6c753f474a2ffd913c9ba51dff4d47d49", "kind": "solve", "answer": "58", "tokens": 2, "reason": "stop"}
+{"key": "ec0f20caa1c66794b42dea190ac99107e78e0c58e3a9960edcdb1525ded41877", "kind": "solve", "answer": "88 - 59 = 29.", "tokens": 8, "reason": "length"}
+{"key": "6332eccb366bf912fa239fe8a15e2359e2de507dc6f60e904c1b23da4ae88786", "kind": "solve", "answer": "64", "tokens": 2, "reason": "stop"}
+{"key": "b35db96301c338741da090e62d4978fdc09a253572a962e529b61104c743c17a", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "9c68f27827c3985b197e19985df147746eba44a892f396cdea8e4762a8edf5c8", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "5217a0833dab277e7e6f92e427caea6cb48b39a651e5d184882de5ed5ffd9e89", "kind": "solve", "answer": "48", "tokens": 2, "reason": "stop"}
+{"key": "75904f8bfe3a80abb65ef22a8b81096d314618a6fc0eec72f75c702aa9a77836", "kind": "solve", "answer": "29", "tokens": 2, "reason": "stop"}
+{"key": "d17b08bb1a93b2596cc34723450f5a58923775eda5417e110f68c66edc954e2c", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "3cece7697a6ef3741ccb33c1e95bde2b06968b93afa9904c494c9f8b5b5c589b", "kind": "solve", "answer": "55", "tokens": 2, "reason": "stop"}
+{"key": "1ea4adccde554f2f80538c4a4b65b878af8ed347882b45b14c06728dfcf2798c", "kind": "solve", "answer": "17", "tokens": 2, "reason": "stop"}
+{"key": "23f522c7d48b7bacd7fba4cff4ecbd93a0c5663aba15f7140b014ac96df3a0a0", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "193a38e6152c517bfe93d06b0ca12ca2cc03c8a6c811f8dcda092a9a9122b3f4", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "90f98cc2f1d46f50cc467f62fb84a34589f97ed1a50fa40da41c5e2cf791a8a0", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "64782dd6474e051e171a66a4dede68cd7f5962c27c401d29789f2359380dadbb", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "bf148c042bf97ad548f2a4d0ac3442ce1b134395324df47f56b47b98aced4754", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "1b50de2b00ff32c6f9e4c7d9e1cdd830e879b9876cffb0dddd23e6a57d2dd547", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "ce71131f7c6215725ea3229caf73023907fcce7f0996d8c5214b9e94caee3cc0", "kind": "solve", "answer": "37", "tokens": 2, "reason": "stop"}
+{"key": "0658e7987648f13032bfe1d4c74ff4fc6b806dae4676c8aaa7ad1ddd5609c952", "kind": "solve", "answer": "38", "tokens": 2, "reason": "stop"}
+{"key": "1d2dce36a9a6b8c01fee0b824c9045c088b819769428cdff330850f47d02562c", "kind": "solve", "answer": "19", "tokens": 2, "reason": "stop"}
+{"key": "279c5ee47f4525839e55897b8dcf4be1ceedb8e30974f35bdfaa203d268b3307", "kind": "solve", "answer": "41", "tokens": 2, "reason": "stop"}
+{"key": "585c5f4c24d3fbb34564fcfd932e45253e03013041de333a7a1920dd97f4e095", "kind": "solve", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "a69fa11a798a0dce1b3b836961f16a63f8d8d1cd094ac9a08b618a8dee5f9caa", "kind": "solve", "answer": "31", "tokens": 2, "reason": "stop"}
+{"key": "3bb5e4fce242b472b0056c306f95d935655966a2e44791bce4bccffb48b7ccdc", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "c4c80ea13c162af8353389e626eb32c10d74ba44d7c5f70044b65f07542e7da8", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "00eabfc753769e622eee51b86bf1e2b6c8b0fad59b2f922b75e934cef581adf1", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "7e33dfd61936da886a89355a7bd0f98fd32dfb0286e04a5e4f60bf1a8fbc715b", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "4984480e0b495641192902ceb37eac27a09a70e228960b8f152a310795c5da52", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "7fbb1070a768e0fbcc0ce9dbfe62f558555b4aba29aad96a808fd784446f7f18", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "b553d685c902cf9b5e16a47fa9295cfabf28780caa912e3d4192e892cb4ad9b7", "kind": "solve", "answer": "23", "tokens": 2, "reason": "stop"}
+{"key": "ddc03287e31015646f004fcfaaf5e2ebb7915a848f6ffa615cd6dc64c07f7c01", "kind": "solve", "answer": "39", "tokens": 2, "reason": "stop"}
+{"key": "2fd2622b1eb116f32295b25fb47a1c606275d81c8cc619400ad66c31d202038e", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "47d652dda69cb24195d0a95c75a69904632e57e3bd0caf5259bcb82d2f4036d0", "kind": "solve", "answer": "49", "tokens": 2, "reason": "stop"}
+{"key": "a861f6eaefcf48ad953d2fcb5f9902ac784b352948ce67b746ce99cb16ba0fc5", "kind": "solve", "answer": "44", "tokens": 2, "reason": "stop"}
+{"key": "78d479698a4f4671cd8d74f9a7aabe12ee2c6ee449d790bf52b24aa5556618b0", "kind": "solve", "answer": "13", "tokens": 2, "reason": "stop"}
+{"key": "e568af56de0236e5b1e5feacb467bc9a9e29d48367659ef2f9616942cf1e06cd", "kind": "solve", "answer": "5", "tokens": 2, "reason": "stop"}
+{"key": "fb61bf124decdcef725ce0267c72fccfcbb6a938b8d664cc843fe35ecc18ee77", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "f23f459c7b84e42eb97b88274b0f234e567898511ea45ff04c95aa4bc938b661", "kind": "solve", "answer": "60", "tokens": 2, "reason": "stop"}
+{"key": "a0cf337b372c845302a512b23c2be95910c50d89fb167a41e77ac908b7fcefee", "kind": "solve", "answer": "33", "tokens": 2, "reason": "stop"}
+{"key": "be75ca0fc78df949d74585c4f930d217ea1d7e4dd1c0b882fdacc32148335321", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "e46b63978f5c539ff49811d08bc53c3777334676c06db06cdfbbb8b9e2469f00", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "c55cd736da80a3dfe9ad7900bb99723af402f747c26f7f34b6ba122beaafdc96", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "567f7d873be9ef7ae34aa2ea7f34a84e08ebea9f85e81eb52c5abd01b93e2f3a", "kind": "solve", "answer": "6", "tokens": 2, "reason": "stop"}
+{"key": "0b4f99f9ca3c5346c92659e0f229b3ffb5fdf85e6439dea60b9c2f68c7a230fa", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "50c24dd7b125622e8f3ee0c9057cbbd764f04e9d3b5e5a95f63cd093e11b8076", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "4e24a0a08e1c5d49c980ec2afc0e3767bb3a8a0d27a81e0739e8dde0d61a417e", "kind": "solve", "answer": "14 - 50 = -36.", "tokens": 8, "reason": "length"}
+{"key": "fcba7a1443d953af1042ee167ba0cd1ec64f51200e9b9f48afff8096d2d387b6", "kind": "solve", "answer": "10", "tokens": 2, "reason": "stop"}
+{"key": "1fc1af14b8abc48a94296949a22fac89afdeeb686b2876133391f3c4c1250c96", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "5ef190108b81dc241e9b42cca522a07ab1a12b98ae2222ddb6353f985a4fbf92", "kind": "solve", "answer": "24", "tokens": 2, "reason": "stop"}
+{"key": "b0be5dc4bc29e7eea249447df1d0fd7591eafd7444484b5aecb295c49cd1ad27", "kind": "solve", "answer": "69", "tokens": 2, "reason": "stop"}
+{"key": "b215436cd828cb44ff107bc6a10c9f1a7d70916d4ffc6cfbb48257d0356359a6", "kind": "solve", "answer": "61", "tokens": 2, "reason": "stop"}
+{"key": "8adc3e57a8062000c1a582a47786429c6703d472fbe8bf78510f085d12e6ad0c", "kind": "solve", "answer": "15", "tokens": 2, "reason": "stop"}
+{"key": "789bb3ae5d3ad443b9ae47dbfb469e429fed75c15eb9a2715dea377b4ea54b1c", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ffac2cfc8579ab54276f91c67554c3a7acd44905b1a0ad42833e911d3ca656a0", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "93886820cabcaa18c706ad803ef1d83fdffbece3ec9f14ea668662d243a7fc4a", "kind": "solve", "answer": "8", "tokens": 2, "reason": "stop"}
+{"key": "6b0b4b0efe37114f8439b19834e50d327234139aa0319552f62b429e4ff6502e", "kind": "solve", "answer": "59", "tokens": 2, "reason": "stop"}
+{"key": "be75816e6151e89a1787cb7fb9f6344e900113e72e67464d2391f5e4db1fbb72", "kind": "solve", "answer": "65", "tokens": 2, "reason": "stop"}
+{"key": "e7bfbc02aea617c4b66fde8b379d4163325333bf7816c25e8dd2fc24333cba57", "kind": "solve", "answer": "52", "tokens": 2, "reason": "stop"}
+{"key": "685f1cffda0a7b1d1b25e9a78afec99d5a85289931d37a53c2cb250a8244db92", "kind": "solve", "answer": "40", "tokens": 2, "reason": "stop"}
+{"key": "7cb3baec2dbb3c0163ab34e929f9d4d0b3519f457781c44d28fe45f3516a0946", "kind": "solve", "answer": "11", "tokens": 2, "reason": "stop"}
+{"key": "0c914835d4d37a6b9658dc387248e84f74e4aa9b6e599881e634db0a3085c58c", "kind": "solve", "answer": "18", "tokens": 2, "reason": "stop"}
+{"key": "4404f92fb572b4563533db84fd5267d00d8fad7d5c29d18d5c080e9cb03fc39e", "kind": "solve", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0ad42d4ae33fab4e25e95b210b4548814336ebb2a846d0cac81dde25d74a047b", "kind": "solve", "answer": "70", "tokens": 2, "reason": "stop"}
+{"key": "de910e1178f942a7c6e5cb6d79ea47f78bca92d6e3cdc1d9a82ed23d31d831cc", "kind": "solve", "answer": "16", "tokens": 2, "reason": "stop"}
+{"key": "1a5f22543a7722790492b36e50ee0c5aaa41991f683d34dcf638462a8024594c", "kind": "solve", "answer": "51", "tokens": 2, "reason": "stop"}
+{"key": "aed653221074dbb3e76b63bd2d198ff4f45cdfab21e47370f0d81efd69157b7c", "kind": "solve", "answer": "56", "tokens": 2, "reason": "stop"}
+{"key": "5513bb7bea36796e37a2dfaa21f0ed25c738eb63d95c252dac3a265b8d9fbe87", "kind": "solve", "answer": "28", "tokens": 2, "reason": "stop"}
+{"key": "d637461e097f9fcde390b75e99ce692d34d7fb72be95b26faff6d42566b88728", "kind": "solve", "answer": "4", "tokens": 2, "reason": "stop"}
+{"key": "b875ec5ac10abeb379a14be5ee08c69c95e83ecff9db411de44a756be82c4ef5", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "af38276c6840e277371f5ba270bedfbc331db0bede0f23252b47c28bfea081d2", "kind": "solve", "answer": "21", "tokens": 2, "reason": "stop"}
+{"key": "b06950564fac6f827d25ea68c5af6dec12d23a3b791d4bca05c8add95075860a", "kind": "solve", "answer": "7", "tokens": 2, "reason": "stop"}
+{"key": "010b21e038f2feabf612ca99ce11a68cd5dec4ce3b4ad5ff25ad86b2115c22aa", "kind": "solve", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "03d83b884fb027cf240408184492e79997c1c91a9772169a04070df6666132c2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f8ec93fa33607213ec9ac0b2ede1d472aafa3afec03cf011ec7daae4ff710465", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e4fbc3db0e183eb776e555f630d1da7563b830c279698cf079d4d775a16c467d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "54f4d5e4e17e8a58fcec1f7dd2af6a02567ac6b0842677b0c3e4604cd86c761b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6934a81da00d75b585a066f6c2d9cfd1101fcfe480feff83652ed190d9960676", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "48fb681e804c0bda5a1a6c1a73e37b809e8c0bd3d69efc8f460b730cb22a3903", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "b196cba36f69c4705ba6b8a169901967269b7053c88a93580133eda36ed200f2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e167a796f36f9430aeebb914b88be1e22bf9b65ce438096293a3456b6f8c61da", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f5fad495894762cf3674a891fcd22f317c8686f258b0fa38918a775cd98185a8", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "4478d4c9a73a59f863f7df812d0700f8d33ed6103397ec5524a2b34759c18507", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "615e4dc332fcde8965d00abcc6bb8ba170e7534cd23e95cf16434c29bdc13322", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "55d3468bb01dea127639fa884327657f940a04bd877873a816ff3159f9e39c65", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d568b7491280fb1040cba7bf32f7713ff67bb08ccae93e9c24406b0b61cb2b19", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3d805d016d745f23ef9146dc5ecbbb541f783830c0824f746b7c4b9fbd61c451", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "aaab2958903f2484f2b7a328f9c39d57a13fc325a33ddfa88da8b9e03c20808c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1f2d2da7a3120a8bc13f8e7448bf69dd93090bca72211534df592e852ed38af9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "77d9318af6c228c7c53d84b746b868f5461232776cc2619fed433125c34633a5", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7d9014e2ac11b1e8b5ffb21b558d601c1620f4fb476e76c04219386aa8c3152c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "939436109d7e24444c6b200062d3fca83346b21f1482be23b1870f0ce35fb360", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "069b6fc0ceb1c8a52f21dcbf7cd5594a65cdd54ee28a2a93d8cdfeb13ef6b55b", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "f99cf09c911276963fc487a7f9d2eb405291ebf185ce2e817d8f26c778e30ea5", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "1e52179b354f900a6e479b3a5e2e9fdb82df8b95102d862e6ac6bb88e62c496a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "44935071457634895bd668355a0ea814d1d0652dd56a7726e736e1cc1dae5be9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "edf3d42b1c66fe544177e63eb7b6981485d11b542fdc93641831a1b1bfc73ed6", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "85dd6f93ba089748976c96ab8d76b88413b5ec620433f98936814d70744ae218", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "cb2d1d8dfd53ac9acc7eeff8f4364eb713e457ab5347ba1c1c86484d2ddb9737", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "465d14303c295f07eb78a889aaffb6a20e82df0516d821fcc47001e4ee6bd957", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "085994cf1295a05d7da69e1746d51d726666b4d7e773fc57c59e42d96be7fac5", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6cbdb12de7ac9096c448d41e1b4e986753d813336c3e9a4a78b6195e5a711116", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6345866bbbb2078f6e5d11d5bb203b899ba3d809af1d930d49840a3732c04ec9", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f0ba8629067e054d2b7e70ea61eece8b8a2a70f71e25feabf25c31faeee746d0", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "27a21d5326ae2a13101d250e9e479c784479f76a62c5bfea3d7e24f737901d9d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "816e0127f92b3e4030f2d11f0ba4403ef83b60b7c9fac561b81e77dbe3ced845", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8216705364107d25a8896acd4f4f2718dfd4b63e9be687bff5df5ed903c32ac2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d90d2d7373bbc1529340948008ca63cbc95031c8da9490512bb962cb21e59b45", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0bab72536331360fe31d4636e4ed0d3e0439ed20b6b9183a12ef29f18e87563d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "89200d04b4f13f8cb8d19d6f106986d92d4502f988c3ac6792f778df6457bfda", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "24f2dde641ceac384b7999339c54f586649564172e70414ef98fc233cd2b1611", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b5fd290ac889faeab08b8da57172a0268a90517d012d1403ea8e2388908d13b3", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "91bfec7d9d8e18f966d53c23769c9659c867278b069c17096bb682ef6b665797", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "523c180f33ae7ac15362eaa44743bd81747d9e7262f10a23670b19916d220a84", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "917c472bf923f4eb9cbcca9fff5eed6b1a7084ee6fe4d100d53e0d07847fd0bb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c3e2a6e957f8ec976df5adae3f10c87d261379573867e64692d3935151105acf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d1fa6afb9c54ca7294c29e08335f52904fa827f9a163e728844ef8117d8eac89", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "99690fc02346258032621ef272a0941ee5a4eb5492ac12c75ce16f1f34c3355c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6ab6e4721c30417eb462cd231d89bf5e13e3de707f27a50ffd57da5ae5b08127", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "5b68f58543eac90ec8638fb9499f525baee463add9c2d8c2cf2a8705405f80ee", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1f00bea8b1b1cdcc1ec0e1fc65d97857c19f7caaaadc8bed897b286068185ddb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "da8b12e7961ac7942b6d04a836bc7c00392619c5087b6b211ee32a35d89409ab", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8ca9cddb30a9aa12848025dc72f0c4629d94ce119c053726eedcc2c49c9bc019", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8bdcd14b18108eccf11e743fdecf6be7561aaae6a99ea3716328dd0d0698a06e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1457156bc11d016af8e15908be76635bfbd51a5bce162d501657a832bc18f5c1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "85e944f7b4564ede4bd0d5f16175f377fd287caf29afa9bff76413f05ec71ae1", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "60d71591c67c99e2db9837866dd0c7976c142cf7f5b978daad9b06ffc073ba41", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "f9cfa04140990874e7a4fb7fb95d237b4b33a3e4e8614491b1b155ee17cfa3bc", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ec5b3b27099219e16fc2bf885339181c2db96918a5b94331043977931ca4f689", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5aa4918b83ee9e87160374ac22c7d47a8cb3436ca8de5ad7eaf5b4601617165c", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "471f025f79e7ebf1e09e0f8ef9dbd3cf27483ad7a3626ee1946fe327c661fcd1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b93129a74b4877f2442601ee3ba882e237b070ec5d5401a58ec8a63cee7d73d8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6a30761d225958ccb447892389a7120b74126c67af1a82bc47a3b8486a0b0214", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "175ed1c4826899978fe19238f603a23d8962ba2bd78605c2edebb1aae276b88c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a173657681f7e2c0360fbb81a45feb1abc2c6add8f7146c2657600479ebd75b0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1eca7f16315ac5fbadf02aecea3292785cb3711c60afaada87326e4df7c8d68d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5c5da2f6b0973af74c2cb77aa666a5f8f70d968b674a762449046329d41f01e2", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "1014a9ef488bb3313f6cedea443967f8b8bb5ff132aff7886e804b6f4058c8da", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bb8ac64e22649836673ecfeaeae4ca904fbb023505f62529fee575d603ac8111", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bff5928f2c0ff0b3c0780b5e01faa7e3be3658d5628ad781a8f8f11b014d8a0b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "85ed9a77da0b6be52b964a5609a7f326b7a56fed1b90babbe3bfb287a953beba", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5e93a784c0b82747e108317d3aff043f51c921154ebb5f8d227edfbfb7a3c6ab", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "38a21e469c4c27d1c8328a4b663da9aeb52bcac7cdc285b05e8f28affefee434", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "a976cf429796ad39b1cc66d32a0eedae82cc5a8c189339d87fcd6f50f33b999c", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "59bed615e54aff88e1e0ae39303088997546d8f9b4d0c7daa153f70fa2db9f31", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6c50bdf31590111f4c9bfa59ad200a2d00e610fe691e82a3e8c2c06864de6c0c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0661c279a6cde9856b9c2cb46cc74e83f3be4c77f507e15ab7704d5502d51bae", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "beebd37db8f3e43a224cfee30d662685aa8a96b84c419af94b9aec6115583958", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "c52f2413507d8774427c34f937a8e344d0d32320fb7d6e735c5cfe346d8d6e7e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c54cd3554ee56a5f4f6c0d3923f81938cbd943f99092b8c5274c1e77091ee745", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d4e12bed95c624d60b69119d475e1f691207d4a6b23f2e7889eacc4c24557a7b", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "a0e4ca74b7f0f7ec05a204bbe4ff1cebe9acbab7cdb4b81116d6837377615d55", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3bc563a758b6aa281c050c5b89718095c8ae84c8aa3e9a1286714707bf84b682", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b23b532178209c6d65a9bae578d4b330efd4a19f50c5795547ea8ee77945a8f7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e1dec92ee5bd0a1b783a4fcc8f828001474b00f3b2dd40273b1649bfd38e4b37", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9aaa25d3f19a30ac26b824d563583b352f5ca1115afb3ec733db3f5cfb216687", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3ac3049a29f61151f718669032fdc53a5c55a2bd8832f27dd51a20594cd417c0", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "c0e4e4fd4249a68c67294ec843daae419bb5cb9e2265e783bef43a39066fa445", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c4cedd70358cbba7d8db10b363ee8cd8e54eaf1ea845e6f60dfc99000865542e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "105fdf4f97563854ace30ee46552f0f00c5bd52418112d63017d58e6d6894e98", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "df1a3ad426d3c4859036ba4abec5f9b9b2474eef85a9acc3b2aca1e854265ab3", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d8dec75834d655a0304059a9f7ecc0837d909904a5f7a37e366cedc200552645", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f45006bcbfa8688a8ac2e996eca69d45023054ca731a908cc1d1c50d85b7e887", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "776dd42734cb3c9aca775061a288c18a9f455a57b33dd1e4fa298c4373ae687a", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "de94c52d478a2ea38f1a9d4436d4403efed62029a3080f54f44590669b87b39d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9b87b2ca7093386d87577cd13994c9f1f76752d5d7f6d7573eb9a2a78c6f49a4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "21116afaa46742eb3b20596656488c9e32b941953488f0846eb113f57da6c865", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3dff370997d6a9398f1826cdccde31c093310695e4534ca6b767494eb1fa91d1", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4962a3f43a72cce39ac55a401083ae8daea8fffd08b03c116958bc798053987d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "9b1331d1973a10becb5dc4db43bc8722cbb2738a6d2fc97f1492531c39cc1edc", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d9799403eb4c77f3da4cb9c7cabdaca225153d3161c39e3459deaf79cb0060b7", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6f7f1bf7fa31e1703f84c9bcdbf9285369c04b6a271b96d704cba46c6632cd86", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5da944e807d7f555bf6b088364938a17f9a05b2ff26911e5619baf267581921b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "28c5a8c70b19e43151309cb58ab1d46f031f6de9a18c920ac0ae16be8385e913", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f169c65e260cb824a0658bcc999126ab7be8e03ab334be76327920906a1ca33a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bb80152de7f3b53d8d87f0e3f333afc9039dc2aec5b66f6186f709e998e122d5", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4e5cdef69942d0752ecf4e0abb6eaa1dd80237dea685c32beba7d82f02bf0f63", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "13cdb4384474ff2c2457638a5e54f1899060d400f236f900dad20833b397d88d", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "d6580a897793a31fb213ba5b1f72c830f843012694e237646d245f68a66791c4", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "a02283ec752950ac80292a783bb004202306fc3dba7d97b4e890cad6e3172232", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3d2bc6a7de67e535c5591b24c72144e166e577be89ccb3174cf26633368c1e3d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "74b895fcef0c6b228386448c5dd8bdcb6421fafa0c84fab3612d5eb2f76b8885", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "498fc5aea8af8a74118e744e8ff3e758423463b7243dd627a602ea115a98a2fb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d9feaf63f06b86730d49aa3b6f13f8268a5f07f9e2788ad15b2b695f3f6d94e8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "233bbc912aff4ccddbdf9ed84e28ad67aeca9ca012f08e195b00d21b4a735b74", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2eee62e216d0402617b26e9543e1d94ba34438f1b5f105d4c6bd9dd17da2cc35", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "5decba5747d1c247fa0ce4e13c83e7171cf9237ce46f596bc82e7c0087b1adb0", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0ed59384a7eab33c2dd186fa589bbae7caa475f2682b035009f167ad5c173375", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7ccd921d4d873dce3d23443444126ef2b55408243a6d54137efd918c21c4b1a2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "88fad1eb24ba22ca55a5a4665da9b511afddd96c93499eb00c2207fabfc17eef", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f28f84ea9decf13971ae0db04a3fd443cbf6ef693352c5707d6811f9f3399f72", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "d116ab554ffe80acee5c509df938756400c02d453b776a5bd43b116ec51a861f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ddbfe33cb483612c850cd26d4817e21a308335a13e31e37f93cd152e2c08a8ca", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "650bfe33cf78205aa328822282ce1f43aa1b83bc69fd96ac6212c0236e76d154", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2beb28fc008309bacd02429f433c5134c23895ce63d4956594810d9f30ea78fd", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "639b5adac97d1ce4a1f53ab539d213059417cbc69d5335c8d3fc131ff91aa7ce", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a80e49554e0b18959993522bc87bd89813f4aef86f66640dea9f0bf3693f2519", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "58aeb71b734d72d2cb120aebf9d2aeb450afb5273058c7b1137058ac45fe53f6", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e35a046a32ba9960ae5fb969a29364f11da8b1c50e31bf28952c619ef00fd9f8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6dcef2f809958f425591aca1aa76d0fab5787aa8fbf95c89eafc32a32c033df9", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "86ae0c170d75cdf8b0bd738e6acfd98e0cee0f8d08ffaf6a8070337a6972b31f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "fcd8c03f52536ba6a6b987030c3fc70140caefd5b85ac243715fd29469afcc9a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bb1b465c5326025acf3e32667b24c32dea4c42434bed7b36c7aba8a28dbfa3f7", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "4d78f941436cc7a0f35d165bfb86d55f829036091a54f12e897e04aae7c24aff", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "6d48967b5b910e86a904b77971c9d6560b592c72b8eb8bc773d40d376a3794bf", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7b6de2db920f81ccefa73fabe8ca6dc660c180d51c73d8e6c0b72072ee16340f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "c71b94bae113150a3b472c759ce2762d2eebf90c34005b327d4f8bb691b3a522", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f5d780e78312576c1f0af33dddc55da272593172c094555d742c349116606156", "kind": "edit", "answer": "1", "tokens": 2, "reason": "stop"}
+{"key": "19ab8262fa259c8ba28fec3fd4b4fa2ebc552395696618d06518ef59732e6a96", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "acb45de7803470559bd4126f600c56ada62f27e7959e6a5b44b3456ffb5c2da2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "2e7f98c473eebacffc6e6b22e87d22ebfb01c700951bca01c81b309195671063", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1925ecab8b1bbb57078955aec3fb5843c6713b9d1b88f85fdf4cf98ac6e27316", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "fc7bded136762fbe1b151eb9a0910b948edda8ca60fc51c5eae48750a32d6569", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3981f7328ea3a2e2e2a9a05e3c54840e1c025872a9e45bcf9eef0828e5aa7734", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "87afea264ccdf22f978997f2281481ea94158a750c9fb613d49a5a0c4fd258b4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "595176d6968ff701185a491852a1e239ba3e5e86dddaf7b1a87b67d114ace1a2", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "712b24c9bb88979d008fce7d79cf8d2a7545d1ba702c9a3a561abc8aded7c73f", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "0fd56c7a2109116e1eddaf6329613b5d33d06b003d2661770ddff3ff7bae80ff", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7509797fc40c447a5820462d9514bde360add3a6d7d9cf259c22a216d100ebd8", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "86c57dbc94558ccc07c26e8e055e70e04d409cb93cfe6e44e39fdfa232c41a85", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "3e35e4fbe3179d852538c1f9a6571ff7da6e3a7a49d5e2e1518de47f4ed7c22c", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ebd83da5b50a6b4f48a71d92a4153e5458ecddfe6f83f59d396d00a72811d6fc", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "af7f018c82ae9eb6477d523a9d70b08a2758e05d33868784bea5f80f639400ff", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "22a3c2130e99491a0b513c92edbd79c94a37fc4c596efb1819bfe628bbf80c42", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f9e615d178e039a35e6b1e1e22fa72339577cd114f689303db79d331c1481c42", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "15dacf845509e9df544ff14f660a2c3d78f5a48ed565d5c0812e7925713c6dde", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "115154a760e93c58b3b336615c92969c36745c3777520770c1f84198a32f68b3", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "322a2f95fb8566228a7565960e066e8fe305bf6411d5a238919bba0263326b4a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b340993dd135c2c3b892ea0fa1b5d6e5de80b450bf08e9928cefee6b398b7845", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "f2cbfc86bd8ee7d83499a1b67fdf15970088af1b968d7dbdc3d515818ea98376", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "8f79cb9548abf32d880b84d484d8fa3d15a9746733501134d69c7cdf586c5e00", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "45505728c57f77c9c7fa74870779ba115b9013178c81f5108b5b3ad3c53c7e94", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "fff0aa4515850b22cd0eab982fb382e10d3cb6c223b8650a2aa5203cedbdc679", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f824d51f9b89c512ef7fe182c52645197f9f2b26404172b7c3c4b81573732c6a", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b92323005f02e701f39634c3a1c8ae853beaf37630093cc8fee70425b7286aed", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "27cdcd1aebfcf3d296a5d121707e5b1da6e2ca7df59e7987a72af698240f416f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0f46769ff176ec271ec92dd9f89f45fc44ef18d26b2d1687e3b50de4eb38037d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "49c2402a1aa72ab72945f519614cf40792e80279453f0ef0ed75c6429f2058ef", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "897aba68cd0359cd81f2ebc9847d1510369802f6f88149d0645f8aceb5b06cd5", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "1f3ff835602f97d30bdee75710838168425d6e2b39ceaf4c2f25741a977fcd0e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "89ca8dfbd51690823efdc7eaeaa22c099f1bbdcd8b21802d4ffc4570a940bd21", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "886d9222f9d8a6ca04316af04f27169277412dd24ba99cce2a549a3eb33fdade", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "44d5d1965ee8096593b3c854942ddf6856f79b89ab363f369e53517421aa7902", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "ca4c37c6e4e97889ad2c3478a7f12056a546570733b486a89d6bc6b7a0125e1b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "a124b7e121b99f6958e399d204bdc1e009b60c0239b997ed1376449936fe212d", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "4f2b2b0777a4f305894eb75dfc25894e3b70522abcdcf0b7e70afe1c4c9d243f", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e7af1264a1dc0bc3769142ea2399a8a5f17c84757b00a4ac7a5c93cfd37bda96", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0e358222cd79b52ac9c24cd70fc41fbe3c7b1409f1babe8704dce4e38993d249", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "18f50503b2b60e446f823614a5e41f12d447a8492fcbe5be8f898c7fcc6c0785", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "b571cd410cfa39dab3ac04612a26ea336f71881f24d8421527533a27ee18a181", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "545ce872e5eaa06385ad87d047a14b38c987fa8746fb575dfced7a369bb95e83", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "5acd758a3be64e34b454083c71e0942feed1e25a0263792392eb3a96f984a7d4", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "bcdf0c0160daf2a998a122647f16d6c583996e66007efdb2bc7d7e0e7a2f9017", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "f264ef14a16f251ee03692764b6d6d6dccae2cc24fba4bd6be39d912d93e2203", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "e4ed26adc454296ece8707b9a4a5cec750ac6028c15a5f157991ef518afd66bb", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0c21a68589227bdf5e2aeea6006e426666b735fd2c7e0b7d58baf99d02a3fa8e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "d78c41ee0533158dfa918a3047ef1621201ddf0d7e31cfe13bacb4f5b8db343d", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}
+{"key": "c3c6a1e703b7428bde324ba7eee7cecb39a5052fa9ef947cf1a58a177c929e4b", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "197d2c57d6b4cbbc0da66de89c53294e863730a849d2761135e1a16654ee3d7e", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "0ba71685608418626cb3c77eed942dd77b6b159697a60edb93c06d41c061d458", "kind": "edit", "answer": "2", "tokens": 2, "reason": "stop"}
+{"key": "7f2401361e413039b0598607948c16f587e1f440b90bd273d91c9e3bfa86b445", "kind": "edit", "answer": "3", "tokens": 2, "reason": "stop"}

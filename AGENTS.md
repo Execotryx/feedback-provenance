@@ -1,0 +1,8 @@
+# Working on feedback provenance
+
+- Use Python 3.12 and `uv sync --locked`. Run `uv run pyright` after Python changes. The pilot and its tests are the configured targets. Pass other changed files explicitly.
+- Run `uv run python -m unittest discover -s checks -v` and `uv run python -m unittest discover -s tests -v`. The latter uses small offline fixtures.
+- Run `uv run python -m experiments.pilot --replay --out results/lfm-integer-1873` to verify the recorded pilot without a model. For new observations, check `ollama ls`, prefer the installed LFM 2.5 Thinking model and choose a new output directory.
+- Keep the paired baseline, development, screening and sealed boundaries intact. Freeze decisions before adjudication. Reuse an output directory only to resume or verify the same protocol.
+- Keep the original warning experiment independent. The pilot must run without importing or invoking it.
+- Use OpenSpec for implementation plans. Record changes and their reasons in a new `docs/` Markdown file with a `dd-MM-yyyy-HH-mm-ss` timestamp. Keep this file and CLAUDE.md current when adding features.

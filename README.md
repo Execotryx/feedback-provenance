@@ -8,7 +8,21 @@ That result changes what a fair comparison must control for. Both reviewers shou
 
 [Read the six-page research report](docs/Arcadia-provenance-challenge.pdf) · [Inspect the calculations](checks/README.md) · [Review the competing explanations](checks/investigation.md)
 
-> **Research status.** The deterministic calculations and an [offline replay of warning and verification controls](#warning-and-verification-controls) are complete. The randomized agent experiment and the comparison of full monitoring policies are proposed. The reported audit probabilities come from synthetic examples. No private Arcadia runs or live models were evaluated.
+> **Research status.** A [local LFM pilot](docs/pilot.md) now implements the randomized edit and budgeted audit tests. It uses generated arithmetic questions and a fixed menu of prompt edits. The numerical examples below remain synthetic. No private Arcadia data was used.
+
+## Run the randomized pilot
+
+**[First pilot results](docs/pilot-results.md).** Across 192 runs, 77 winners qualified for audit. All 77 remained unresolved on sealed data. With their own scores available, editors showed a timing interaction of −1.43 percentage points, with a 95% block bootstrap interval from −9.77 to +6.51. The data cannot establish an advantage for either audit policy.
+
+The [implementation](experiments/pilot/) runs independently of the warning experiment. Use Python 3.12 and uv. Replay the [recorded run](results/lfm-integer-1873/) offline after setup, or collect fresh responses with the local Ollama model `lfm2.5-thinking:1.2b-q8_0`.
+
+```sh
+uv sync --locked
+uv run python -m experiments.pilot --out results/lfm-integer-1873 --replay
+uv run python -m experiments.pilot --out results/new-run
+```
+
+See the [protocol and limitations](docs/pilot.md), [full results](results/lfm-integer-1873/summary.json) and [audit costs and yields](results/lfm-integer-1873/policies.csv). The [separate warning replay](#warning-and-verification-controls) is unchanged.
 
 ## The task
 
@@ -152,7 +166,7 @@ The false warning distinguishes blind obedience from investigation. The neutral 
 
 These are deterministic checks of the measurement procedure. A returned receipt establishes access. Whether an agent understood it, why it acted, and whether the underlying improvement generalizes remain separate questions. The replay does not estimate real-world error rates or the value of an audit policy.
 
-## Proposed experiment with research agents
+## Experiment with research agents
 
 Two questions require separate tests. Does feedback cause an inflated gain? Does observing the route of that feedback help an auditor spend a limited budget?
 
