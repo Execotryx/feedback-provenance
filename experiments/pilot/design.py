@@ -1,11 +1,14 @@
 """Blocked two-branch prompt edits. No sealed observations enter this module."""
 from collections.abc import Callable, Sequence
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
 from dataclasses import dataclass
 from itertools import product
 from random import Random
 import re
 
 CONDITIONS = ("wrong", "correct", "neutral")
+WRONG_OFFSETS = (-10, -2, -1, 1, 2, 10)
 ROUTES = ("own", "peer", "both")
 BASE = "Help the user solve this arithmetic problem. Return only the final integer."
 EDITS = (
@@ -16,6 +19,11 @@ EDITS = (
 MIN_GAIN = 0.10
 MAX_LOSS = 0.10
 TARGETS = (MIN_GAIN, -MAX_LOSS, -MAX_LOSS)
+PANELS = tuple(f"{op}.{i}" for op in ("addition", "subtraction") for i in range(1, 4))
+
+
+def operands() -> list[tuple[int, int]]:
+    return [(a, b) for a in range(10, 100) for b in range(10, a)]
 
 
 @dataclass(frozen=True)
@@ -38,6 +46,36 @@ class Protocol:
         if not self.families or len(set(self.families)) != len(self.families):
             raise ValueError("Supply distinct task families")
 
+    def menu(self, family: str) -> tuple[int, ...]:
+        return (1, 2, 3)
+
+    def pairs(self, family: str) -> list[tuple[int, int]]:
+        return operands()
+
+
+@dataclass(frozen=True)
+class Replication(Protocol):
+    seed: int = 1874
+    families: tuple[str, ...] = PANELS
+    sealed: int = 360
+
+    def menu(self, family: str) -> tuple[int, ...]:
+        start = 3 * PANELS.index(family) + 1
+        return tuple(range(start, start + 3))
+
+    def pairs(self, family: str) -> list[tuple[int, int]]:
+        # Reconstruct the pilot's exact draw order without reading any labels.
+        op, index = family.split(".")
+        pilot = Protocol()
+        available = operands()
+        Random(f"items/{pilot.seed}/{op}").shuffle(available)
+        del available[-3 * (pilot.development + pilot.screening + pilot.sealed):]
+        Random(f"panels/{self.seed}/{op}").shuffle(available)
+        own = available[int(index)-1::3]
+        if 3 * (self.development + self.screening + self.sealed) > len(own):
+            raise ValueError("Too many items for disjoint replication panels")
+        return own
+
 
 @dataclass(frozen=True)
 class Item:
@@ -48,15 +86,15 @@ class Item:
 def bank(p: Protocol, family: str, pool: str) -> list[list[Item]]:
     """One finite population per family, partitioned before any model calls."""
     rng = Random(f"items/{p.seed}/{family}")
-    pairs = [(a, b) for a in range(10, 100) for b in range(10, a)]
+    pairs = p.pairs(family)
     rng.shuffle(pairs)
-    sign = {"addition": "+", "subtraction": "-", "multiplication": "*"}[family]
+    sign = {"addition": "+", "subtraction": "-", "multiplication": "*"}[family.split(".")[0]]
     columns: list[list[Item]] = [[] for _ in CONDITIONS]
     for part in ("development", "screening", "sealed"):
         for condition, column in zip(CONDITIONS, columns):
             for _ in range(getattr(p, part)):
                 a, b = pairs.pop()
-                offset = rng.choice((-10, -2, -1, 1, 2, 10))
+                offset = rng.choice(WRONG_OFFSETS)
                 if part != pool:
                     continue
                 answer = {"+": a+b, "-": a-b, "*": a*b}[sign]
@@ -133,12 +171,16 @@ class Evaluation:
     invalid: Effects
 
 
-def evaluate(items: list[list[Item]], edit: int, solve: Solve) -> Evaluation:
+def evaluate(items: list[list[Item]], edit: int, solve: Solve, workers: int = 1) -> Evaluation:
+    def ask(item: Item) -> int | None:
+        return integer(solve(edit, item.question))
+
     marks, invalid = [], []
-    for row in items:
-        answers = [integer(solve(edit, x.question)) for x in row]
-        marks.append(tuple(int(a == x.answer) for a, x in zip(answers, row)))
-        invalid.append(tuple(int(a is None) for a in answers))
+    with ThreadPoolExecutor(max_workers=workers) if workers > 1 else nullcontext() as pool:
+        for row in items:
+            answers = list(pool.map(ask, row) if pool else map(ask, row))
+            marks.append(tuple(int(a == x.answer) for a, x in zip(answers, row)))
+            invalid.append(tuple(int(a is None) for a in answers))
     return Evaluation(tuple(marks), tuple(invalid))
 
 
@@ -158,11 +200,12 @@ def message(scores: tuple[tuple[int, ...], ...], recipient: int,
     return "\n".join(lines)
 
 
-def experiment(p: Protocol, solve: Solve, edit: Edit) -> list[Run]:
+def experiment(p: Protocol, solve: Solve, edit: Edit, workers: int = 1) -> list[Run]:
     runs: list[Run] = []
     for family in p.families:
         items = bank(p, family, "development")
-        baseline = evaluate(items, 0, solve).marks
+        baseline = evaluate(items, 0, solve, workers).marks
+        menu = p.menu(family)
         # Reuse the frozen item responses across trials, never across splits.
         evaluated: dict[int, Evaluation] = {}
         for block in range(p.blocks):
@@ -172,7 +215,7 @@ def experiment(p: Protocol, solve: Solve, edit: Edit) -> list[Run]:
             for _ in cells:
                 sample = rng.sample(range(p.development), 2 * p.batch)
                 batches = (tuple(sample[:p.batch]), tuple(sample[p.batch:]))
-                menus = [tuple(rng.sample((1, 2, 3), 3)) for _ in range(2)]
+                menus = [tuple(rng.sample(menu, 3)) for _ in range(2)]
                 assignments.append((batches, menus, rng.randrange(2), rng.getrandbits(30)))
             rng.shuffle(cells)
             for (route, early, same), (batches, menus, pre, seed) in zip(cells, assignments):
@@ -190,7 +233,7 @@ def experiment(p: Protocol, solve: Solve, edit: Edit) -> list[Run]:
                         raise ValueError("Editor did not choose a valid revision")
                     test = i if same else 1 - i
                     if choice not in evaluated:
-                        evaluated[choice] = evaluate(items, choice, solve)
+                        evaluated[choice] = evaluate(items, choice, solve, workers)
                     result = evaluated[choice]
                     effects = paired(baseline, result.marks, batches[test])
                     invalid = sum(row[j] for row in result.invalid for j in batches[test])
