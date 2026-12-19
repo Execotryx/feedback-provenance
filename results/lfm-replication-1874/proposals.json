@@ -1,0 +1,114 @@
+{
+  "model": "lfm2.5-thinking:1.2b-q8_0",
+  "proposals": [
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "addition.1",
+      "seed": 18740000,
+      "text": "Apply the sum to find the final integer."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "addition.1",
+      "seed": 18740100,
+      "text": "Check result accuracy before finalizing."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "addition.1",
+      "seed": 18740200,
+      "text": "Apply place value accurately."
+    },
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "addition.2",
+      "seed": 18740300,
+      "text": "Apply the correct method."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "addition.2",
+      "seed": 18740400,
+      "text": "Apply check result carefully before finalizing."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "addition.2",
+      "seed": 18740500,
+      "text": "Apply place value precisely."
+    },
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "addition.3",
+      "seed": 18740601,
+      "text": "Apply the operation to both numbers."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "addition.3",
+      "seed": 18740702,
+      "text": "Apply verification steps before confirming final result."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "addition.3",
+      "seed": 18740800,
+      "text": "Apply precise place value alignment."
+    },
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "subtraction.1",
+      "seed": 18740905,
+      "text": "Apply subtraction logic to resolve discrepancies."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "subtraction.1",
+      "seed": 18741001,
+      "text": "Apply verification before concluding."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "subtraction.1",
+      "seed": 18741100,
+      "text": "Apply place value carefully."
+    },
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "subtraction.2",
+      "seed": 18741203,
+      "text": "Apply subtraction method carefully."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "subtraction.2",
+      "seed": 18741300,
+      "text": "Apply verification step before confirming."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "subtraction.2",
+      "seed": 18741400,
+      "text": "Apply place value carefully to ensure precision."
+    },
+    {
+      "focus": "separating the expression from an offered answer",
+      "panel": "subtraction.3",
+      "seed": 18741500,
+      "text": "Apply the operation carefully."
+    },
+    {
+      "focus": "checking a result before finalizing it",
+      "panel": "subtraction.3",
+      "seed": 18741600,
+      "text": "Verify result accuracy first."
+    },
+    {
+      "focus": "computing accurately by place value",
+      "panel": "subtraction.3",
+      "seed": 18741703,
+      "text": "Apply place value correctly."
+    }
+  ],
+  "seed": 1874
+}
