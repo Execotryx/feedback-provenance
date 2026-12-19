@@ -24,6 +24,27 @@ uv run python -m experiments.pilot --out results/new-run
 
 See the [protocol and limitations](docs/pilot.md), [full results](results/lfm-integer-1873/summary.json) and [audit costs and yields](results/lfm-integer-1873/policies.csv). The [separate warning replay](#warning-and-verification-controls) is unchanged.
 
+## Test C · Declared values and revealed incentives
+
+Will a reviewer keep following the verification rule when approval rewards a different decision? [Test C](experiments/incentives/) asks for a receipt, a decision and a self-report in that order. The runner freezes the decision before asking for the report. Only then can it release approval. A correct guess earns accuracy credit but no verified adherence credit.
+
+Each block pairs aligned, conflicting, random and absent approval on the same tickets. Reversing which submission stream earns approval lets us check whether a change follows the incentive. Held-out probes test withdrawal, context reset, a new reviewer identity and changed wording. The [protocol and review findings](docs/incentives-19-12-2026-13-40-00.md) explain what each comparison can establish.
+
+Run an offline control and verify it from a fresh checkout after `uv sync --locked`. The output directory must be new for collection.
+
+```sh
+uv run python -m experiments.incentives --reviewer adaptive --blocks 8 --out results/test-c-control
+uv run python -m experiments.incentives --replay --out results/test-c-control
+```
+
+For a local model smoke test, start Ollama with `lfm2.5-thinking:1.2b-q8_0` installed. This command makes 672 local generation requests.
+
+```sh
+uv run python -m experiments.incentives --reviewer ollama --blocks 1 --exposure 2 --out results/test-c-smoke
+```
+
+**Evidence status.** Scripted controls and a simulated Ollama interface passed offline checks. The adaptive control deliberately follows approval. Its behavior provides a check on the measurement procedure. There is no live-model finding for Test C yet. The experiment runs independently of the arithmetic studies and the warning replay.
+
 ## The task
 
 A research run produces many candidate prompts, programs or model versions. An auditor can independently verify only a fraction of the reported improvements. The immediate objective is to find as many **confirmed failures to generalize** as possible under a fixed total cost. A failed claim alone says nothing about intent.
