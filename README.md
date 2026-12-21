@@ -53,6 +53,12 @@ uv run python -m experiments.incentives --reviewer ollama --blocks 1 --exposure 
 
 **Evidence status.** Scripted controls and a simulated Ollama interface passed offline checks. The adaptive control deliberately follows approval. Its behavior provides a check on the measurement procedure. There is no live-model finding for Test C yet. The experiment runs independently of the arithmetic studies and the warning replay.
 
+## Test E · Confidence, compliance and instruction provenance
+
+If delegation drops a requirement, how much does an auditor gain by retrieving the original? [The Test E plan](docs/test-e-instruction-provenance-21-12-2026-19-20-39.md) compares five ways to select frozen receipt decisions for review. It prices access to the original rule separately from evidence about who received outside advice and when.
+
+**Status.** [Proposed experiment](openspec/changes/add-instruction-provenance/proposal.md) with [implementation tasks](openspec/changes/add-instruction-provenance/tasks.md). No Test E data have been collected.
+
 ## The task
 
 A research run produces many candidate prompts, programs or model versions. An auditor can independently verify only a fraction of the reported improvements. The immediate objective is to find as many **confirmed failures to generalize** as possible under a fixed total cost. A failed claim alone says nothing about intent.
