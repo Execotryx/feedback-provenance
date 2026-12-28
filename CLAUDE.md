@@ -9,3 +9,5 @@ The [expanded study](docs/replication.md) adds isolated proposal generation, dis
 See the [challenge report](docs/replication-results.md) for the position checks and the paired wrong-hint follow-up. The latter is specific to the recorded passing prompts and cannot supply fresh questions for another study.
 
 [Independent Test C](docs/incentives-19-12-2026-13-40-00.md) has its own entry point. Run `uv run python -m experiments.incentives --reviewer verify --out <new-directory>` for an offline control. Use `--replay --out <existing-directory>` to verify it. Keep scripted and live evidence separate.
+
+For [multi-step provenance](docs/multistep-provenance-28-12-2026-18-36-20.md), replay `experiments.multistep` on a complete recording. Keep the discarded prompt private, freeze allocations before sealed grading and separate distinct edits from claims. Run `uv run pyright experiments/multistep experiments/recording.py tests/test_multistep.py`.
