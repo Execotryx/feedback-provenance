@@ -1,5 +1,7 @@
 # Feedback provenance in automated alignment research
 
+[Study findings as of 28 December 2026](openspec/changes/README.md)
+
 When a research agent reports a safety improvement, should an auditor spend the next unit of budget tracing how the agent used evaluation feedback or testing the result on fresh examples?
 
 **A detailed log can help an auditor pick the right claim to recheck even when feedback never shaped a single edit.** In two constructed histories, the winning candidate scores 92% and the entire sequence of 50 scores is identical. Depending on which candidate shared the winner’s test batch, the model puts the probability of zero genuine improvement at **3.63% or 14.33%**. The other score helps the auditor judge how easy the batch was.
