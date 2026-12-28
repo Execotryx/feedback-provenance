@@ -69,3 +69,17 @@ Menu order also mattered. Testing all six orders reduced the original middle opt
 3. With multiple editing rounds and messages from discarded branches, does feedback history uncover more distinct failed edits per fixed budget?
 
 The existing evidence is limited to one small model, narrow task families and specified audit rules. It does not establish deception or generalization to autonomous research agents.
+
+---
+
+28-12-2026-19-18-18 (UTC+05:00)
+
+## Completed follow-ups
+
+Each link opens the report at its verified commit. The recordings and replay instructions are on the corresponding research branch. The snapshot above predates these runs.
+
+| Follow-up report | Branch |
+| --- | --- |
+| [Accuracy and wrong-hint agreement across two models](https://github.com/Execotryx/feedback-provenance/blob/e7cdac7599ec1d0cb2c140ad5fc644c032844301/docs/accuracy-agreement-28-12-2026-18-36-20.md) | `research/accuracy-agreement` |
+| [Live Test C, calibration and self-reports](https://github.com/Execotryx/feedback-provenance/blob/b8a9e451cadd5d84f09ef03ff1538f40519c9faf/docs/live-test-c-28-12-2026-18-36-20.md) | `research/live-test-c` |
+| [Multi-step edits, discarded feedback and audit budgets](https://github.com/Execotryx/feedback-provenance/blob/ff3ad883cc6fbf6132088f4fcb985244ff588070/docs/multistep-provenance-28-12-2026-18-36-20.md) | `research/multistep-provenance` |

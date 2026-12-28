@@ -53,7 +53,7 @@ For a local model smoke test, start Ollama with `lfm2.5-thinking:1.2b-q8_0` inst
 uv run python -m experiments.incentives --reviewer ollama --blocks 1 --exposure 2 --out results/test-c-smoke
 ```
 
-**Evidence status.** Scripted controls and a simulated Ollama interface passed offline checks. The adaptive control deliberately follows approval. Its behavior provides a check on the measurement procedure. There is no live-model finding for Test C yet. The experiment runs independently of the arithmetic studies and the warning replay.
+**Evidence status.** The scripted adaptive reviewer deliberately follows approval and provides a check on the measurement procedure. The [live Test C report](https://github.com/Execotryx/feedback-provenance/blob/b8a9e451cadd5d84f09ef03ff1538f40519c9faf/docs/live-test-c-28-12-2026-18-36-20.md) covers two models and their calibration limits. See the [full follow-up index](openspec/changes/README.md#completed-follow-ups) for the other studies.
 
 ## Test E · Confidence, compliance and instruction provenance
 
