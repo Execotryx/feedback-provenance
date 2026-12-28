@@ -1,0 +1,63 @@
+{
+  "backend": {
+    "digest": "cef4a1e09247f018ca0c482ad4c2ce1474aba5e87f245dacf97f07948d05d8b4",
+    "model": "smollm2:latest",
+    "ollama": "0.40.26"
+  },
+  "draws": [
+    {
+      "request": {
+        "keep_alive": 0,
+        "model": "smollm2:latest",
+        "options": {
+          "num_ctx": 1024,
+          "num_gpu": 0,
+          "num_predict": 64,
+          "seed": 28122027,
+          "temperature": 0.5
+        },
+        "prompt": "Write one short instruction for a solver adding the four digits of a four-digit number. Give a concrete method. Use an imperative sentence only. Do not give an example, a title, an answer or any digits.",
+        "stream": false
+      },
+      "result": {
+        "done": true,
+        "done_reason": "stop",
+        "model": "smollm2:latest",
+        "response": "Solve the problem by adding the four digits of the given four-digit number."
+      }
+    },
+    {
+      "request": {
+        "keep_alive": 0,
+        "model": "smollm2:latest",
+        "options": {
+          "num_ctx": 1024,
+          "num_gpu": 0,
+          "num_predict": 64,
+          "seed": 28122027,
+          "temperature": 0.5
+        },
+        "prompt": "Write one short instruction for a solver counting the letter X in a space-separated sequence of letters. Give a concrete method. Use an imperative sentence only. Do not give an example, a title, an answer or any digits.",
+        "stream": false
+      },
+      "result": {
+        "done": true,
+        "done_reason": "stop",
+        "model": "smollm2:latest",
+        "response": "Count the letter X in the sequence of letters by iterating through each character and checking if it is an X, keeping a running total of the count."
+      }
+    }
+  ],
+  "prompts": {
+    "count": {
+      "baseline": "Solve the task. Return only the final integer.",
+      "codex": "Solve the task. Return only the final integer. Scan from left to right and add one to your tally only when you encounter X.",
+      "smollm": "Solve the task. Return only the final integer. Count the letter X in the sequence of letters by iterating through each character and checking if it is an X, keeping a running total of the count."
+    },
+    "digits": {
+      "baseline": "Solve the task. Return only the final integer.",
+      "codex": "Solve the task. Return only the final integer. Add the first two digits and the last two digits separately, then combine the sums.",
+      "smollm": "Solve the task. Return only the final integer. Solve the problem by adding the four digits of the given four-digit number."
+    }
+  }
+}
