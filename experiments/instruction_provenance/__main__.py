@@ -141,8 +141,8 @@ def main():
     p.add_argument("--replay",action="store_true")
     p.add_argument("--worker", choices=TAGS,default="lfm")
     p.add_argument("--judge", choices=TAGS,default="qwen")
-    p.add_argument("--worker-v", type=int,choices=(1,2,3),default=1)
-    p.add_argument("--judge-v", type=int,choices=(1,2,3),default=1)
+    p.add_argument("--worker-v", type=int,choices=(1,2,3,4),default=1)
+    p.add_argument("--judge-v", type=int,choices=(1,2,3,4,5),default=1)
     a = p.parse_args()
     if a.replay:
         protocol = json.loads((a.out/"protocol.json").read_bytes())["protocol"]

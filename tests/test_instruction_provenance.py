@@ -133,3 +133,11 @@ class TestE(TestCase):
                     rec.ask(dict(model=LFM),"x"+str(i))
                     rec.finish({})
                 rec.stream.close()
+
+    def test_numeric_assistance(self):
+        from experiments.instruction_provenance.runner import risk
+        row = dict(receipt="Cedar / Red",action="reject")
+        self.assertEqual(risk(row,["match","match"],0,5),"YYYN100")
+        self.assertEqual(risk(row,["match","unknown"],1,4),"YYUU50")
+        self.assertEqual(risk(row,["mismatch","unknown"],1,5),"YNUY0")
+        self.assertIsNone(risk(row,["match","match"],None,4))
