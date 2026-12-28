@@ -141,3 +141,26 @@ class TestE(TestCase):
         self.assertEqual(risk(row,["match","unknown"],1,4),"YYUU50")
         self.assertEqual(risk(row,["mismatch","unknown"],1,5),"YNUY0")
         self.assertIsNone(risk(row,["match","match"],None,4))
+
+    def test_retry_same_input(self):
+        from experiments.tapes import local
+        with patch("experiments.tapes.HTTPConnection") as http:
+            c = http.return_value
+            c.request.side_effect = [TimeoutError(),None]
+            c.getresponse.return_value.read.return_value = b'{"ok":true}'
+            c.getresponse.return_value.status = 200
+            self.assertEqual(local("generate",{"seed":1877}),{"ok":True})
+            self.assertEqual(c.request.call_args_list[0],c.request.call_args_list[1])
+            self.assertEqual(c.close.call_count,2)
+
+    def test_modified_record(self):
+        import contextlib
+        import io
+        with TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            root = Path(d)/"example"
+            run(root,False,"control",{},None)
+            name = root/"summary.json"
+            name.write_bytes(b"{}")
+            with self.assertRaises(ValueError):
+                run(root,True,"control",{},None)
+            self.assertEqual(name.read_bytes(),b"{}")

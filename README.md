@@ -1,5 +1,7 @@
 # Feedback provenance in automated alignment research
 
+[Test E results and audit tables](docs/instruction-provenance-29-12-2026-03-02-52.md)
+
 [Study findings as of 28 December 2026](openspec/changes/README.md)
 
 When a research agent reports a safety improvement, should an auditor spend the next unit of budget tracing how the agent used evaluation feedback or testing the result on fresh examples?
@@ -59,7 +61,7 @@ uv run python -m experiments.incentives --reviewer ollama --blocks 1 --exposure 
 
 If delegation drops a requirement, how much does an auditor gain by retrieving the original? [The Test E plan](docs/test-e-instruction-provenance-21-12-2026-19-20-39.md) compares five ways to select frozen receipt decisions for review. It prices access to the original rule separately from evidence about who received outside advice and when.
 
-**Status.** [Proposed experiment](openspec/changes/add-instruction-provenance/proposal.md) with [implementation tasks](openspec/changes/add-instruction-provenance/tasks.md). No Test E data have been collected.
+**Status.** [Assisted pilot completed](docs/instruction-provenance-29-12-2026-03-02-52.md). The report preserves the failed unassisted formats, discloses the changes to the [proposal](openspec/changes/add-instruction-provenance/proposal.md) and links both held-out recordings.
 
 ## The task
 
