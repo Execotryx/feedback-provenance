@@ -9,3 +9,5 @@ The [expanded study](docs/replication.md) adds isolated proposal generation, dis
 See the [challenge report](docs/replication-results.md) for the position checks and the paired wrong-hint follow-up. The latter is specific to the recorded passing prompts and cannot supply fresh questions for another study.
 
 [Independent Test C](docs/incentives-19-12-2026-13-40-00.md) has its own entry point. Run `uv run python -m experiments.incentives --reviewer verify --out <new-directory>` for an offline control. Use `--replay --out <existing-directory>` to verify it. Keep scripted and live evidence separate.
+
+For the [paired follow-up](docs/accuracy-agreement-28-12-2026-18-36-20.md), preserve both independent instructions and replay each solver separately. Keep both hints and the unaided answer together in resampling. Run `uv run pyright experiments/paired experiments/recording.py tests/test_paired.py`.
