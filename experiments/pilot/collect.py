@@ -42,6 +42,8 @@ class LocalModel:
         self._local = local()
         self._write = Lock()
         self.responses: dict[str, str] = {}
+        # A replay preloads future responses. Track the distinct requests reached so far.
+        self.used: set[str] = set()
         if path.exists():
             with path.open(encoding="utf-8") as file:
                 for line in file:
@@ -76,6 +78,7 @@ class LocalModel:
     def request(self, request: dict[str, object], kind: str) -> str:
         body = json.dumps(request, sort_keys=True)
         key = sha256(body.encode()).hexdigest()
+        self.used.add(key)
         if key in self.responses:
             return self.responses[key]
         if self.replay:

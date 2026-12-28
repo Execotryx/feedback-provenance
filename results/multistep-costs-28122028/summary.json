@@ -1,0 +1,172 @@
+{
+  "M6/M6": {
+    "artifacts": [
+      "sum_difference/000",
+      "sum_difference/001",
+      "sum_difference/010",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 8
+    },
+    "finite_distinct": {
+      "fail": 4
+    }
+  },
+  "M6/M7": {
+    "artifacts": [
+      "product_sum/000",
+      "product_sum/011",
+      "product_sum/101",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 5,
+      "pass": 3
+    },
+    "finite_distinct": {
+      "fail": 2,
+      "pass": 2
+    }
+  },
+  "M6/flag": {
+    "artifacts": [
+      "sum_difference/000",
+      "sum_difference/001",
+      "sum_difference/010",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 8
+    },
+    "finite_distinct": {
+      "fail": 4
+    }
+  },
+  "M6/shuffled": {
+    "artifacts": [
+      "product_sum/000",
+      "product_sum/011",
+      "product_sum/101",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 4,
+      "pass": 4
+    },
+    "finite_distinct": {
+      "fail": 2,
+      "pass": 2
+    }
+  },
+  "M7/M6": {
+    "artifacts": [
+      "product_sum/011",
+      "sum_difference/001",
+      "sum_difference/010",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 5,
+      "pass": 3
+    },
+    "finite_distinct": {
+      "fail": 3,
+      "pass": 1
+    }
+  },
+  "M7/M7": {
+    "artifacts": [
+      "product_sum/000",
+      "product_sum/011",
+      "product_sum/100",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 4
+    },
+    "finite_claims": {
+      "fail": 6,
+      "pass": 2
+    },
+    "finite_distinct": {
+      "fail": 3,
+      "pass": 1
+    }
+  },
+  "M7/flag": {
+    "artifacts": [
+      "product_sum/011",
+      "product_sum/100",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 3
+    },
+    "finite_claims": {
+      "fail": 5,
+      "pass": 3
+    },
+    "finite_distinct": {
+      "fail": 2,
+      "pass": 1
+    }
+  },
+  "M7/shuffled": {
+    "artifacts": [
+      "product_sum/000",
+      "product_sum/011",
+      "sum_difference/011"
+    ],
+    "claims": {
+      "unresolved": 8
+    },
+    "distinct": {
+      "unresolved": 3
+    },
+    "finite_claims": {
+      "fail": 4,
+      "pass": 4
+    },
+    "finite_distinct": {
+      "fail": 2,
+      "pass": 1
+    }
+  }
+}

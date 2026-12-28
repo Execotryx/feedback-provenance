@@ -1,4 +1,6 @@
 from dataclasses import replace
+from hashlib import sha256
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -15,6 +17,22 @@ from experiments.multistep.search import (
 
 
 class SearchTests(unittest.TestCase):
+    def test_preloaded_future_calls_are_not_counted_at_freeze(self):
+        requests: list[dict[str, object]] = [{"prompt": "development"}, {"prompt": "sealed"}]
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "responses.jsonl"
+            rows = [dict(key=sha256(json.dumps(r).encode()).hexdigest(), answer="1")
+                    for r in requests]
+            path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+            model = LocalModel(path, "fixture", True)
+            self.assertEqual(len(model.responses), 2)
+            self.assertEqual(len(model.used), 0)
+            model.request(requests[0], "solve")
+            model.request(requests[0], "solve")
+            self.assertEqual(model.used, {rows[0]["key"]})
+            model.request(requests[1], "solve")
+            self.assertEqual(model.used, set(model.responses))
+
     def setUp(self):
         self.editor = Mock(spec=LocalModel, model="fixture")
         self.editor.request.return_value = "1"

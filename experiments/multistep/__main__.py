@@ -21,15 +21,18 @@ def run(out: Path, replay: bool) -> None:
     groups, ids = portfolio(blocks, screens)
     claims = [e for group in groups for e in group]
     plans = freeze_plans(claims, ids)
+    reached = len(study.model.used)
+    if study.model.used != set(list(study.model.responses)[:reached]):
+        raise ValueError("Pre-grading requests cross the recorded freeze")
     study.save("decisions", dict(plans=plans, eligible=ids, screening=screens,
-                                 requests_before_sealed=len(study.model.responses)))
+                                 requests_before_sealed=reached))
     print("Frozen", len(ids), "claims and", len(set(ids.values())), "edits", flush=True)
     sealed = fresh(evaluation, blocks, "sealed")
     labels = grades(sealed)
     study.save("adjudication", dict(paired=sealed, grades=labels))
     summary = summarize(blocks, groups, ids, plans, labels)
-    summary.update(invalid_solver=evaluation.invalid, unique_calls=len(study.model.responses),
-                   repeat_calls=len(repeat.responses))
+    summary.update(invalid_solver=evaluation.invalid, unique_calls=len(study.model.used),
+                   repeat_calls=len(repeat.used))
     study.finish(summary)
     print(summary["claims"], summary["distinct_M7_minus_M6"])
 
