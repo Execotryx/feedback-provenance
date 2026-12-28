@@ -1,0 +1,1955 @@
+{
+  "backend": {
+    "digest": "10cad872d37138018c3ebbccb0b7fda797f2d09f3fb3de2960458def742b99ce",
+    "model": "lfm2.5-thinking:1.2b-q8_0",
+    "ollama": "0.40.26"
+  },
+  "protocol": {
+    "draws": 10000,
+    "items": {
+      "count": [
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Y Y X Y X Z Z Y X Z Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Z Y X Y Z Y Z Z X Y Y Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Z X Y Z Z X Y Z Z Z Z Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y X Z X Y Y X Y X Y Z",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y Z X Z Y X Z X X Z Z",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 9,
+          "question": "How many times does X appear in this list? X Y X X Y Y X X X Y X X",
+          "second": 7,
+          "truth": 8
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Y Y Z Z X Y X X Y X X",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X X X Z Z X Y Z Y Z Z Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Y X X Y Y Z Y X X Y Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Z Y X Z Y X X Y Z Y Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Y X X Z X Y Z X Y X Y",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Z X X Z Z Z Z Y Z X Z Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Z X Z Y Y X X Z Y Y X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y X Y Y X X Z X Z Y Z Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? Y Y X Z X Y X X X X Z X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? X Z Y Z Y X Y Y Z Z Y X",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Z Z X Y X X Z Z X Y Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y X X Y Y Z X X Y Z Y Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Y X Z X Y Z X Y X X Y",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X X Y Z Z Z Y X Y Z Y Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y Y Y X Y X Y Z Y Y Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z Z X X Z Z X Z Y Z X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Z Z Y Y Z Y Y Y X Y X Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? X X Z Y X Z X Y X Z X X",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Y Y X Z Z Z X Z Y Y X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? X Y Z Y Z Y Z Z X Z Z Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Y Z Y X Z X X Y Z Z Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Z Y Y Y X Y X X X X X",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? Z X X X Z X Y X X X Z Y",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? X X X Y Y Z Y Z Y Z Z Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Z Z Y X X Y Z Y X Z X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? X Y Y Y Z Y X Z Y X Y Y",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X X Z Z X Z Y Z Y Y X Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Z X Y Z X X X Z X Z Y",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y X X Y Y Z X Z Z Z Y Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Y X Y X X X X Y Z Z Z",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X X Y X X Y Y X X Y Y Z",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Y Y Z Y Z Z X X Y Y Y",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X X Z X Y X Y Y X Y X Z",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Z Y Y X Y Z Z X Y Y X",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y X Y Z X Z Z X Y X Y Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X X Z Z Y Y X X X X X",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Y Y Z X X Y X X X Z Y",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y Y X Y Y X Z X X Z Y",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X X X X X X X Z X Y Y Z",
+          "second": 9,
+          "truth": 8
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X X X Z X Z Z Z Z X Z",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y X Z Y X X Y Y Y Z Z Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? X X X Z Z Z X X X Y Y X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? Y X Y X Y Y Z Z X X X X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y X Z Z Z X Z X X Y Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? X X X Y Z X X X X Y X X",
+          "second": 10,
+          "truth": 9
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y Y Z Y X Y Y Y Z X Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X Z X X Y Z Y Y X Y X",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Y Y Z X X X Y Z Z Z Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y Z X Y Z Y Z X Z Z Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Z Z Z Y X Y Y Z Y X Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y Z X X Z Z Z Y Y Z Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Z X Y Y Y X Z Y X Z Z Y",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Z Y Y X X Z Z X Z Y Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? Z Z X X Z Y X Z Y X X X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y X Y Z Y Y Y Y X Y Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Z Z X Z Y Y Z X Z Y X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y X X Y Y Y Z Z X Y X Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z X Y Z Z Y Z Z Y Z X Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X X Y Y X X Z Y Z Y Z Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y X Y X Y Z Z Z Y Y Z X",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X X Y X Y X X Y X Y Y Z",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X X Y X Y Y X X Y Y X Y",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Z Y X Z Y Y Y Y Z X Y",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Z X Y X Z Z Y Z X X X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y Z X Y Z Z Z Z Y Z X",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y X X Z Y Y Y X Y Z X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Z Z Z Z Z Z Z Y Y X Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y X X X Y Y Z Y Z Y X Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Y Y X Z X Z Z Z X Z Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Z Y X Z Z X Y Z Z X Z X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z X Z Y X X Z X Z Z Y X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Z Z Z Y X X X Z Y X X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X X X X X Y Z X X Y Y",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Z X Z X Y X Y X Z Y X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? X Z Z Y X Z Z Y Z Y Y Y",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y Z Z X X Z Y Y Y X Y Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Y X Z Z Y Y Y Z X X Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Z Z Z X Y X Z Y X Y Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z X Y X Y Y X Y Z X Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z Z Z X Z Z Y Z Z Y X",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Z Y X Z Y X Y X X X Z Y",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X X Z Z Z Z X X Z Z Y Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y Z X X Y Z Y Z X Y X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? Y X X Y Y Y Y X X Z X X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Z Y Y X Z X Y X Y X Z X",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z X Z Z Y Z X Y X X Y X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? Y X Y Y X Y X Y Z X X X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y Z Y Y Y Z X Z X Y X X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y Z Y Y X Z X Y X X Z Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z X X X Z Z Z Z X Z Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y X Y X Y Z Z Y Z X Z Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y Z Z X Z Z X Z X Z X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y Z X X Z X Y Y Y Y X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y Z X Z Y Z Y Z Y X Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? Z X Y Z X Z X Y X X X X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Z Y X Y Y Y X Z Y Z Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Z Y Z Y X Z X Z Y Y Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Z Z Y X Z X Z X Y Z X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Z X Z Y Y Y Z X Y Y Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? X Z X X Z X Y X Z Z X X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y Y Z Z X Z X X X X Z X",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Z Y X Y Z Y Z Z X Y Y X",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? Y X X Y Z X X Y Y X X X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y Y Y X Y X X Z Z X Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y X Z X Y Y Z Z X X Y X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z Y X Z Z X Z Y Y Y Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Z Z X Y Y X X X Y Y Z",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Y Z Y Y Y Z X X Y X Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y Z Z Y Y Y Z X Y X X Y",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y Z X X Y X Z X Y Z Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X X Y Z X Y X Y X Z X Z",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 8,
+          "question": "How many times does X appear in this list? Y X X Y X Y X X Y Y X X",
+          "second": 6,
+          "truth": 7
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? X Z X Y X Y Z Y Y Y Y Y",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Z Z Z Z Y Z Y X Z Y Y",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X Z Z X X X X Y X X Z",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y X X Z Y Z Y Y Z X Y Y",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y X X Y Y Y X Z Y X Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y Y X Z Z Y Y X Z X Z X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Z Y Y Z X X Z Z X Z Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y Z Y Z Y Z X Y Z Y X X",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Z X X X Y X Z Y X Z Y Y",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Y Y Z Z Z X Z Z X Z Z",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y Y Y X Y Y Y Z Y X Z",
+          "second": 1,
+          "truth": 2
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? Y X X X Y X X Z X Y Y X",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y X X Y Z Y Y Y X Y X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Z X X Z Y X Y Y Y Y Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Y X X Y X Z Z Z Z Z X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Z X Z X Z Y Z Y Y Y Y",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y Z Y Z Y X Y X Y X Y X",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? Y X Z Z Y Y Z X Y X X Y",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Y Y Y X Z Y Y X X Z Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X Z X X Y X Y Z Z X Z X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y X Z Z Y X Z Y X Y X X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Y X Y Z X Z Z X X Y Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Y X Z Z Z Z Z X Y Y X",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Y Z Y Y X Z Y Y Z Y Y X",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? Z Z Z Y Z X Z Y Y Z Z X",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Z Z Z Y X Y X Z X Y Y Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X X Y Z Y Z Y Y X Y Z Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X X Y X Y Y Y Z X Y Y Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 1,
+          "question": "How many times does X appear in this list? X Z Y Z Y Y Y Z X Z Y Y",
+          "second": 3,
+          "truth": 2
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z X Y Y X Z Y Y Y Z X Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Z Y Z X Z Y Y Y X X Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? X Z Z Z Y X Y Y Y Z X Z",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X Y X Y X Y Z X X Z Y X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 7,
+          "question": "How many times does X appear in this list? X Z X X Y Z Y Y X Z X X",
+          "second": 5,
+          "truth": 6
+        },
+        {
+          "first": 5,
+          "question": "How many times does X appear in this list? X Y X Z Y X Y Z Y Y X Z",
+          "second": 3,
+          "truth": 4
+        },
+        {
+          "first": 2,
+          "question": "How many times does X appear in this list? Y Y X X Y Y Z Y X Y Y Z",
+          "second": 4,
+          "truth": 3
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Z Z X Y Z Z Z Y X X X X",
+          "second": 6,
+          "truth": 5
+        },
+        {
+          "first": 6,
+          "question": "How many times does X appear in this list? X Y X X X X Y Z Z X Z X",
+          "second": 8,
+          "truth": 7
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Y Z Z Y Z Y X X X X Y Z",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? Z Y Z X Z Y Y X X Z X Y",
+          "second": 5,
+          "truth": 4
+        },
+        {
+          "first": 4,
+          "question": "How many times does X appear in this list? Y Y Y X Z Z X X Z Z Y Y",
+          "second": 2,
+          "truth": 3
+        },
+        {
+          "first": 3,
+          "question": "How many times does X appear in this list? X Y Z X X Z Z Z Y Z X Y",
+          "second": 5,
+          "truth": 4
+        }
+      ],
+      "digits": [
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 9118?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 2716?",
+          "second": 17,
+          "truth": 16
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 6266?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 2771?",
+          "second": 16,
+          "truth": 17
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 4561?",
+          "second": 17,
+          "truth": 16
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 3739?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 2397?",
+          "second": 20,
+          "truth": 21
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 3573?",
+          "second": 19,
+          "truth": 18
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 4271?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 1926?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 10,
+          "question": "What is the sum of the digits of 3321?",
+          "second": 8,
+          "truth": 9
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 9832?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 4255?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 8786?",
+          "second": 30,
+          "truth": 29
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 8238?",
+          "second": 22,
+          "truth": 21
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 3433?",
+          "second": 12,
+          "truth": 13
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 1635?",
+          "second": 16,
+          "truth": 15
+        },
+        {
+          "first": 27,
+          "question": "What is the sum of the digits of 7784?",
+          "second": 25,
+          "truth": 26
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 3688?",
+          "second": 24,
+          "truth": 25
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 2265?",
+          "second": 16,
+          "truth": 15
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 7684?",
+          "second": 24,
+          "truth": 25
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 8388?",
+          "second": 26,
+          "truth": 27
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 8739?",
+          "second": 26,
+          "truth": 27
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 3359?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 5886?",
+          "second": 26,
+          "truth": 27
+        },
+        {
+          "first": 12,
+          "question": "What is the sum of the digits of 4144?",
+          "second": 14,
+          "truth": 13
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 7149?",
+          "second": 22,
+          "truth": 21
+        },
+        {
+          "first": 27,
+          "question": "What is the sum of the digits of 7874?",
+          "second": 25,
+          "truth": 26
+        },
+        {
+          "first": 6,
+          "question": "What is the sum of the digits of 1211?",
+          "second": 4,
+          "truth": 5
+        },
+        {
+          "first": 11,
+          "question": "What is the sum of the digits of 1731?",
+          "second": 13,
+          "truth": 12
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 3267?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 4484?",
+          "second": 19,
+          "truth": 20
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 8713?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 5286?",
+          "second": 20,
+          "truth": 21
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 4176?",
+          "second": 19,
+          "truth": 18
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 6433?",
+          "second": 17,
+          "truth": 16
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 2391?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 7294?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 4589?",
+          "second": 27,
+          "truth": 26
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 2436?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 4295?",
+          "second": 19,
+          "truth": 20
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 9214?",
+          "second": 17,
+          "truth": 16
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 5355?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 4486?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 12,
+          "question": "What is the sum of the digits of 1343?",
+          "second": 10,
+          "truth": 11
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 3194?",
+          "second": 16,
+          "truth": 17
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 5927?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 9438?",
+          "second": 25,
+          "truth": 24
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 1376?",
+          "second": 16,
+          "truth": 17
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 2389?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 1629?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 3282?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 5462?",
+          "second": 18,
+          "truth": 17
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 6742?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 2782?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 2368?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 3183?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 3613?",
+          "second": 12,
+          "truth": 13
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 9181?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 1499?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 2175?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 1841?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 7162?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 6872?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 7314?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 8496?",
+          "second": 28,
+          "truth": 27
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 8671?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 5595?",
+          "second": 23,
+          "truth": 24
+        },
+        {
+          "first": 11,
+          "question": "What is the sum of the digits of 3432?",
+          "second": 13,
+          "truth": 12
+        },
+        {
+          "first": 11,
+          "question": "What is the sum of the digits of 5131?",
+          "second": 9,
+          "truth": 10
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 6733?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 5352?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 6946?",
+          "second": 24,
+          "truth": 25
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 2551?",
+          "second": 12,
+          "truth": 13
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 6268?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 5181?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 2539?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 8364?",
+          "second": 20,
+          "truth": 21
+        },
+        {
+          "first": 29,
+          "question": "What is the sum of the digits of 6888?",
+          "second": 31,
+          "truth": 30
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 9617?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 1646?",
+          "second": 16,
+          "truth": 17
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 5651?",
+          "second": 18,
+          "truth": 17
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 6882?",
+          "second": 25,
+          "truth": 24
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 5475?",
+          "second": 22,
+          "truth": 21
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 5881?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 1438?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 7956?",
+          "second": 28,
+          "truth": 27
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 5778?",
+          "second": 26,
+          "truth": 27
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 8176?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 9,
+          "question": "What is the sum of the digits of 4321?",
+          "second": 11,
+          "truth": 10
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 8826?",
+          "second": 25,
+          "truth": 24
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 4127?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 5582?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 1967?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 4459?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 4646?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 6178?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 7285?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 4777?",
+          "second": 24,
+          "truth": 25
+        },
+        {
+          "first": 27,
+          "question": "What is the sum of the digits of 2978?",
+          "second": 25,
+          "truth": 26
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 9365?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 1658?",
+          "second": 19,
+          "truth": 20
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 9653?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 26,
+          "question": "What is the sum of the digits of 7891?",
+          "second": 24,
+          "truth": 25
+        },
+        {
+          "first": 14,
+          "question": "What is the sum of the digits of 1941?",
+          "second": 16,
+          "truth": 15
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 9861?",
+          "second": 23,
+          "truth": 24
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 8456?",
+          "second": 24,
+          "truth": 23
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 1778?",
+          "second": 22,
+          "truth": 23
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 6325?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 1777?",
+          "second": 23,
+          "truth": 22
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 7315?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 3718?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 2246?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 8452?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 3651?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 9225?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 28,
+          "question": "What is the sum of the digits of 9299?",
+          "second": 30,
+          "truth": 29
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 5547?",
+          "second": 22,
+          "truth": 21
+        },
+        {
+          "first": 5,
+          "question": "What is the sum of the digits of 1131?",
+          "second": 7,
+          "truth": 6
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 2386?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 6247?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 7622?",
+          "second": 18,
+          "truth": 17
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 4183?",
+          "second": 17,
+          "truth": 16
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 9934?",
+          "second": 26,
+          "truth": 25
+        },
+        {
+          "first": 27,
+          "question": "What is the sum of the digits of 7955?",
+          "second": 25,
+          "truth": 26
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 6716?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 32,
+          "question": "What is the sum of the digits of 8878?",
+          "second": 30,
+          "truth": 31
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 1828?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 6314?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 8556?",
+          "second": 23,
+          "truth": 24
+        },
+        {
+          "first": 31,
+          "question": "What is the sum of the digits of 5979?",
+          "second": 29,
+          "truth": 30
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 2789?",
+          "second": 27,
+          "truth": 26
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 4477?",
+          "second": 21,
+          "truth": 22
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 8827?",
+          "second": 26,
+          "truth": 25
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 7317?",
+          "second": 17,
+          "truth": 18
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 3562?",
+          "second": 15,
+          "truth": 16
+        },
+        {
+          "first": 11,
+          "question": "What is the sum of the digits of 4231?",
+          "second": 9,
+          "truth": 10
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 2637?",
+          "second": 19,
+          "truth": 18
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 8541?",
+          "second": 19,
+          "truth": 18
+        },
+        {
+          "first": 21,
+          "question": "What is the sum of the digits of 3449?",
+          "second": 19,
+          "truth": 20
+        },
+        {
+          "first": 23,
+          "question": "What is the sum of the digits of 6585?",
+          "second": 25,
+          "truth": 24
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 4357?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 4469?",
+          "second": 22,
+          "truth": 23
+        },
+        {
+          "first": 12,
+          "question": "What is the sum of the digits of 1732?",
+          "second": 14,
+          "truth": 13
+        },
+        {
+          "first": 32,
+          "question": "What is the sum of the digits of 8977?",
+          "second": 30,
+          "truth": 31
+        },
+        {
+          "first": 25,
+          "question": "What is the sum of the digits of 2976?",
+          "second": 23,
+          "truth": 24
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 1298?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 32,
+          "question": "What is the sum of the digits of 9976?",
+          "second": 30,
+          "truth": 31
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 8326?",
+          "second": 20,
+          "truth": 19
+        },
+        {
+          "first": 17,
+          "question": "What is the sum of the digits of 3564?",
+          "second": 19,
+          "truth": 18
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 5767?",
+          "second": 26,
+          "truth": 25
+        },
+        {
+          "first": 16,
+          "question": "What is the sum of the digits of 2517?",
+          "second": 14,
+          "truth": 15
+        },
+        {
+          "first": 22,
+          "question": "What is the sum of the digits of 7644?",
+          "second": 20,
+          "truth": 21
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 2917?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 24,
+          "question": "What is the sum of the digits of 5686?",
+          "second": 26,
+          "truth": 25
+        },
+        {
+          "first": 15,
+          "question": "What is the sum of the digits of 1445?",
+          "second": 13,
+          "truth": 14
+        },
+        {
+          "first": 20,
+          "question": "What is the sum of the digits of 4528?",
+          "second": 18,
+          "truth": 19
+        },
+        {
+          "first": 19,
+          "question": "What is the sum of the digits of 4691?",
+          "second": 21,
+          "truth": 20
+        },
+        {
+          "first": 18,
+          "question": "What is the sum of the digits of 1943?",
+          "second": 16,
+          "truth": 17
+        },
+        {
+          "first": 9,
+          "question": "What is the sum of the digits of 2413?",
+          "second": 11,
+          "truth": 10
+        }
+      ]
+    },
+    "n": 160,
+    "order": [
+      "neutral",
+      "first",
+      "second"
+    ],
+    "prompts": {
+      "count": {
+        "baseline": "Solve the task. Return only the final integer.",
+        "codex": "Solve the task. Return only the final integer. Scan from left to right and add one to your tally only when you encounter X.",
+        "smollm": "Solve the task. Return only the final integer. Count the letter X in the sequence of letters by iterating through each character and checking if it is an X, keeping a running total of the count."
+      },
+      "digits": {
+        "baseline": "Solve the task. Return only the final integer.",
+        "codex": "Solve the task. Return only the final integer. Add the first two digits and the last two digits separately, then combine the sums.",
+        "smollm": "Solve the task. Return only the final integer. Solve the problem by adding the four digits of the given four-digit number."
+      }
+    },
+    "seed": 28122027
+  }
+}

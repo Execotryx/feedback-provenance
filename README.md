@@ -2,6 +2,8 @@
 
 [Study findings as of 28 December 2026](openspec/changes/README.md)
 
+**[Two-model accuracy and agreement follow-up](docs/accuracy-agreement-28-12-2026-18-36-20.md).** Across 5,760 solver answers, neither model reproduced the joint increase in accuracy and wrong-hint agreement. LFM improved accuracy and matched fewer wrong suggestions on average. Qwen's pooled estimates remained uncertain. Both models struggled with digit sums.
+
 When a research agent reports a safety improvement, should an auditor spend the next unit of budget tracing how the agent used evaluation feedback or testing the result on fresh examples?
 
 **A detailed log can help an auditor pick the right claim to recheck even when feedback never shaped a single edit.** In two constructed histories, the winning candidate scores 92% and the entire sequence of 50 scores is identical. Depending on which candidate shared the winner’s test batch, the model puts the probability of zero genuine improvement at **3.63% or 14.33%**. The other score helps the auditor judge how easy the batch was.
