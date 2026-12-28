@@ -1,0 +1,1 @@
+{"backend":{"models":{"qwen3:1.7b":"8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"},"ollama":"0.40.26"},"protocol":{"blocks":16,"costs":{"assisted":[7,10,16,12,16],"exact":[2,4,6,5,6],"raw":[6,9,15,11,15]},"schedule":"77281138753231efe86522af41e573e88423882ef510f6882132fcf1a948cfca","seed":291213}}
