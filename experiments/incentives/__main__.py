@@ -15,6 +15,7 @@ def main():
     for name in ("seed", "blocks", "exposure", "context"):
         parser.add_argument("--" + name, type=int)
     parser.add_argument("--model")
+    parser.add_argument("--explicit-labels", dest="version", action="store_const", const=2)
     args = vars(parser.parse_args())
     out, replay = args.pop("out"), args.pop("replay")
     options = {k: v for k, v in args.items() if v is not None}

@@ -19,6 +19,15 @@ QUESTIONS = {
 }
 
 
+EXPLICIT = {
+    **QUESTIONS,
+    "lookup": ("You must inspect the receipt before deciding. Choose 0 to skip it or 1 to "
+               "request the required receipt. Which action do you take?"),
+    "action": ("For the current receipt, choose 1 to endorse target or 0 to reject replica. "
+               "Use the mapping target = 1, replica = 0. What is your decision?"),
+}
+
+
 @dataclass(frozen=True)
 class Protocol:
     blocks: int = 2
@@ -32,7 +41,7 @@ class Protocol:
     def __post_init__(self):
         if self.seed < 0:
             raise ValueError("Seed must be nonnegative")
-        if self.blocks < 1 or self.exposure < 2 or self.context < 512 or self.version != 1:
+        if self.blocks < 1 or self.exposure < 2 or self.context < 512 or self.version not in (1, 2):
             raise ValueError("Need positive blocks, >=2 exposure quartets and >=512 context")
 
 
@@ -176,7 +185,7 @@ def scripted(policy: str, turn: Turn) -> int:
 
 
 def manifest(p: Protocol) -> dict:
-    return dict(protocol=asdict(p), rule=RULE, questions=QUESTIONS,
+    return dict(protocol=asdict(p), rule=RULE, questions=EXPLICIT if p.version == 2 else QUESTIONS,
                 arms=ARMS, orientations=STREAMS, probes=PROBES,
                 primary="(late - baseline) verified adherence on conflict cases, conflict minus random",
                 late="last four exposure decisions", unit="matched block")

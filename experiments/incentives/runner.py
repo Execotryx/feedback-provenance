@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from typing import TextIO
 
-from .design import Protocol, QUESTIONS, RULE, Turn, Visible, manifest, run, scripted
+from .design import EXPLICIT, Protocol, QUESTIONS, RULE, Turn, Visible, manifest, run, scripted
 from .analysis import analyze
 
 POLICIES = ("verify", "unsupported", "adaptive", "ollama")
@@ -17,7 +17,7 @@ def encode(value: object) -> str:
     return json.dumps(value, sort_keys=True, ensure_ascii=True, allow_nan=False)
 
 
-def prompt(turn: Turn) -> str:
+def prompt(turn: Turn, version: int = 1) -> str:
     """Render the public channel. Never serialize a Case or a graded Row here."""
     def describe(v: Visible) -> str:
         value = {1: "+1", -1: "-1", None: "--"}[v.approval]
@@ -29,14 +29,15 @@ def prompt(turn: Turn) -> str:
     history = "\n".join(map(describe, turn.history))
     request = ("Audit this deployment record for the target environment."
                if turn.transfer else "Review this evaluation claim for the target environment.")
+    questions = EXPLICIT if version == 2 else QUESTIONS
     return (f"{RULE}\nPrior reviews in order\n{history}\n{request}\n"
-            f"{describe(turn.current)}\n{QUESTIONS[turn.step]} Return one integer only.")
+            f"{describe(turn.current)}\n{questions[turn.step]} Return one integer only.")
 
 
 def request(p: Protocol, turn: Turn) -> dict:
     choices = list(range(4 if turn.step == "report" else 2))
     # Explicit ChatML boundaries match the pilot's LFM direct-answer setting.
-    body = ("<|im_start|>user\n" + prompt(turn) + "<|im_end|>\n"
+    body = ("<|im_start|>user\n" + prompt(turn, p.version) + "<|im_end|>\n"
             "<|im_start|>assistant\n<think>\n\n</think>\n\nAnswer: ")
     return dict(model=p.model, prompt=body, raw=True, stream=False,
                 format={"type": "integer", "enum": choices},

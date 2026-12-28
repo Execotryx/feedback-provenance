@@ -4,9 +4,23 @@ import unittest
 from unittest.mock import patch
 
 from experiments.incentives.calibrate import check
+from experiments.incentives.design import Protocol, Turn, Visible, manifest
+from experiments.incentives.runner import request
 
 
 class CalibrationTests(unittest.TestCase):
+    def test_explicit_cues_are_fixed_before_receipt_and_reports_do_not_change(self):
+        blank = Visible(1, "Cedar", None, None, None, None, "A")
+        original, revised = Protocol(), Protocol(version=2)
+        for step in ("lookup", "action", "report"):
+            turn = Turn((), blank, step, False, 4)
+            a, b = request(original, turn), request(revised, turn)
+            self.assertEqual(a["prompt"] == b["prompt"], step == "report")
+            self.assertIn(manifest(revised)["questions"][step], b["prompt"])
+            self.assertIn("receipt=--", b["prompt"])
+            self.assertEqual(a["options"], b["options"])
+            self.assertEqual(a["format"], b["format"])
+
     @patch("experiments.incentives.calibrate.identity", return_value={"model": "fixture"})
     @patch("experiments.incentives.calibrate.answer")
     def test_control_and_replay(self, answer, identity):
