@@ -1,0 +1,1 @@
+{"backend":{"models":{},"ollama":null},"protocol":{"confirmation":1000,"items":16384,"prices":{"actual":8,"constant":8,"count":3,"fixed":5,"flag":4,"overlap":2,"random":0,"shuffled":8},"screen":10,"seed":291212,"sources":{"matched":"1643dd302a8e0c302e2b83dfdebe27bf0462cd72e17f473ce5ed11c3d6c37b85","previous":"57bf937fb19a420efea6e9b8aa630764be7d0033fa4139bdf0a14a6b99dedcc0"}}}

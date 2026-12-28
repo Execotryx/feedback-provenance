@@ -1,5 +1,7 @@
 # Feedback provenance in automated alignment research
 
+[Scarce audit results](docs/audit-ablation-29-12-2026-04-10-30.md)
+
 [Study findings as of 28 December 2026](openspec/changes/README.md)
 
 When a research agent reports a safety improvement, should an auditor spend the next unit of budget tracing how the agent used evaluation feedback or testing the result on fresh examples?
