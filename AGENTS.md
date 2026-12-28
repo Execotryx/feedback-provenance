@@ -10,3 +10,5 @@
 - Keep the original warning experiment independent. The pilot must run without importing or invoking it.
 - Use OpenSpec for implementation plans. Record changes and their reasons in a new `docs/` Markdown file with a `dd-MM-yyyy-HH-mm-ss` timestamp. Keep this file and CLAUDE.md current when adding features.
 - Keep [Test C](docs/incentives-19-12-2026-13-40-00.md) independent of both pilot studies and the warning replay. Run `uv run pyright experiments/incentives tests/test_incentives.py` as well. Collect only in a new directory. Preserve both preference orientations and the decision freeze before self-report and feedback.
+
+- For [Scaled audit of executable revisions](docs/scaled-audits-29-12-2026-03-11-54.md), verify `experiments.scaled.power` before `experiments.scaled`, use fresh directories and preserve the freeze before sealed evaluation. Check `uv run pyright experiments/tapes.py experiments/scaled tests/test_scaled.py`.

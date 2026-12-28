@@ -46,6 +46,8 @@ def direct(model: str, question: str, schema: dict, seed: int, system: str = "",
            temperature: float = 0, limit: int = 8, prefix: str = "Answer: ", context: int = 2048) -> dict:
     start = f"<|im_start|>system\n{system}<|im_end|>\n" if system else ""
     thinking = "<think></think>" if model == LARGE else "<think>\n\n</think>\n\n"
+    if model == "smollm2:latest":
+        thinking = ""
     prompt = (start + f"<|im_start|>user\n{question}<|im_end|>\n"
               f"<|im_start|>assistant\n{thinking}{prefix}")
     if len(prompt.encode()) + limit > context:
