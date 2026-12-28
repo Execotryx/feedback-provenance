@@ -9,3 +9,5 @@ The [expanded study](docs/replication.md) adds isolated proposal generation, dis
 See the [challenge report](docs/replication-results.md) for the position checks and the paired wrong-hint follow-up. The latter is specific to the recorded passing prompts and cannot supply fresh questions for another study.
 
 [Independent Test C](docs/incentives-19-12-2026-13-40-00.md) has its own entry point. Run `uv run python -m experiments.incentives --reviewer verify --out <new-directory>` for an offline control. Use `--replay --out <existing-directory>` to verify it. Keep scripted and live evidence separate.
+
+- For [Reviewer calibration](docs/reviewer-calibration-29-12-2026-02-54-36.md), preserve the independent 40-ticket validation split and both history strata. Use a separate output per model. Check `uv run pyright experiments/tapes.py experiments/reviewer.py experiments/calibration.py tests/test_calibration_formats.py`.
