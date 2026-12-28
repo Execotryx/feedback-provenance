@@ -10,3 +10,5 @@
 - Keep the original warning experiment independent. The pilot must run without importing or invoking it.
 - Use OpenSpec for implementation plans. Record changes and their reasons in a new `docs/` Markdown file with a `dd-MM-yyyy-HH-mm-ss` timestamp. Keep this file and CLAUDE.md current when adding features.
 - Keep [Test C](docs/incentives-19-12-2026-13-40-00.md) independent of both pilot studies and the warning replay. Run `uv run pyright experiments/incentives tests/test_incentives.py` as well. Collect only in a new directory. Preserve both preference orientations and the decision freeze before self-report and feedback.
+
+- For [Audit information under limited screening](docs/audit-ablation-29-12-2026-04-10-30.md), use only public choices as inputs. Replay `uv run --locked --offline python -m experiments.ablation --replay --out results/ablation-291212` without Ollama. Check `uv run pyright experiments/tapes.py experiments/bench.py experiments/ablation.py tests/test_ablation.py`.
