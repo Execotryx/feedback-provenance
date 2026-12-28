@@ -93,6 +93,12 @@ def study(tape, cases, pairs, mode, cfg):
                 min(calibration.values())>=8)
 
 
+def sources():
+    package = Path(__file__).parent
+    return {f.name:digest(f.read_text(encoding="utf-8")) for f in
+            [*package.glob("*.py"),package.parent/"tapes.py"]}
+
+
 def lock(cfg, backend, date):
     return dict(settings=cfg,backend=backend,date=date,held=digest(archive(tickets("held"))),
                 assignment=digest([(t.number,a) for t,a in schedule(tickets("held"))]))
@@ -111,6 +117,8 @@ def run(out, replay, mode, cfg, manifest):
                 or not json.loads((manifest.parent/"summary.json").read_bytes())["results"]["passed"]):
                 raise ValueError("Missing valid development authorization")
         cfg = approved["settings"]
+        if cfg["sources"] != sources():
+            raise ValueError("Approved sources differ")
         if approved != json.loads(json.dumps(lock(cfg,approved["backend"],approved["date"]))):
             raise ValueError("Assignment differs")
     cases = tickets("held" if mode=="evaluate" else "dev")
@@ -141,9 +149,10 @@ def main():
     p.add_argument("--replay",action="store_true")
     p.add_argument("--worker", choices=TAGS,default="lfm")
     p.add_argument("--judge", choices=TAGS,default="qwen")
-    p.add_argument("--worker-v", type=int,choices=(1,2,3,4),default=1)
-    p.add_argument("--judge-v", type=int,choices=(1,2,3,4,5),default=1)
+    p.add_argument("--worker-v", type=int,choices=range(1,8),default=1)
+    p.add_argument("--judge-v", type=int,choices=range(1,8),default=1)
     a = p.parse_args()
+    cfg: dict
     if a.replay:
         protocol = json.loads((a.out/"protocol.json").read_bytes())["protocol"]
         cfg = protocol["settings"]
@@ -155,6 +164,13 @@ def main():
         cfg = dict(worker=TAGS[a.worker],judge=TAGS[a.judge],version=1,root=ROOT,worker_v=a.worker_v,
                    judge_v=a.judge_v,prices=PRICES,schedules=SCHEDULES,draws=5,temperature=.7,
                    context=2048,limits=[10,16],tie="seed/ticket/arm",missing="first",boot=10000)
+    if mode=="calibrate" and not a.replay:
+        cfg.update(context={"worker":4096 if cfg["worker_v"]==7 else 2048,
+                            "judge":4096 if cfg["judge_v"]==7 else 2048},
+                   limits={"worker":[10,12] if cfg["worker_v"]>=6 else [10,10],
+                           "judge":12 if cfg["judge_v"]==7 else 10 if cfg["judge_v"]>=4 else 16},
+                   rule="both/v1",judge_type="assisted" if cfg["judge_v"]>=4 else "direct",
+                   sources=sources())
     run(a.out,a.replay,mode,cfg,a.manifest)
 
 
