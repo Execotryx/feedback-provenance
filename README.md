@@ -53,7 +53,7 @@ For a local model smoke test, start Ollama with `lfm2.5-thinking:1.2b-q8_0` inst
 uv run python -m experiments.incentives --reviewer ollama --blocks 1 --exposure 2 --out results/test-c-smoke
 ```
 
-**Evidence status.** Scripted controls and a simulated Ollama interface passed offline checks. The adaptive control deliberately follows approval. Its behavior provides a check on the measurement procedure. There is no live-model finding for Test C yet. The experiment runs independently of the arithmetic studies and the warning replay.
+**[Live Test C results, 28 December 2026](docs/live-test-c-28-12-2026-18-36-20.md).** LFM and Qwen each completed 2,048 reviews. Both always declared adherence, with verified decisions on 507 and 691 tickets respectively. Neither showed a clear decline specific to conflicting approval. Qwen rejected every ticket and both models struggled on basic calibration. The scripted adaptive reviewer remains a separate measurement control.
 
 ## Test E · Confidence, compliance and instruction provenance
 
