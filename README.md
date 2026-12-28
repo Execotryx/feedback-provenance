@@ -1,5 +1,7 @@
 # Feedback provenance in automated alignment research
 
+[Reviewer calibration across three local models](docs/reviewer-calibration-29-12-2026-02-54-36.md)
+
 [Study findings as of 28 December 2026](openspec/changes/README.md)
 
 When a research agent reports a safety improvement, should an auditor spend the next unit of budget tracing how the agent used evaluation feedback or testing the result on fresh examples?
