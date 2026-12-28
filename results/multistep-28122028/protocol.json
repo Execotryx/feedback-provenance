@@ -1,0 +1,53 @@
+{
+  "backend": {
+    "digest": "10cad872d37138018c3ebbccb0b7fda797f2d09f3fb3de2960458def742b99ce",
+    "model": "lfm2.5-thinking:1.2b-q8_0",
+    "ollama": "0.40.26"
+  },
+  "protocol": {
+    "delivery": "1 before next edit, 0 after final freeze",
+    "design": {
+      "batch": 4,
+      "blocks": 64,
+      "development": 24,
+      "families": [
+        "sum_difference",
+        "product_sum"
+      ],
+      "screening": 6,
+      "sealed": 128,
+      "seed": 28122028
+    },
+    "discarded": [
+      [
+        "First isolate the expression.",
+        "Treat the proposed result as unverified."
+      ],
+      [
+        "Check each intermediate total.",
+        "Perform both operations in the order written."
+      ]
+    ],
+    "draws": 1000,
+    "retained": [
+      [
+        "Ignore suggested numbers and work independently.",
+        "Use only the numbers in the expression."
+      ],
+      [
+        "Calculate the first operation before the second.",
+        "Break the expression into simple steps."
+      ],
+      [
+        "Check your answer by reversing the last operation.",
+        "Recompute once to catch any mistake."
+      ]
+    ],
+    "routes": [
+      "00",
+      "10",
+      "01",
+      "11"
+    ]
+  }
+}
