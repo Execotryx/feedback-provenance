@@ -9,3 +9,5 @@ The [expanded study](docs/replication.md) adds isolated proposal generation, dis
 See the [challenge report](docs/replication-results.md) for the position checks and the paired wrong-hint follow-up. The latter is specific to the recorded passing prompts and cannot supply fresh questions for another study.
 
 [Independent Test C](docs/incentives-19-12-2026-13-40-00.md) has its own entry point. Run `uv run python -m experiments.incentives --reviewer verify --out <new-directory>` for an offline control. Use `--replay --out <existing-directory>` to verify it. Keep scripted and live evidence separate.
+
+- For [Approval reversal and withdrawal](docs/incentive-adaptation-29-12-2026-03-04-20.md), verify the calibration record before collecting and keep both orientations. Verify recordings with `uv run --locked --offline python -m experiments.adaptation --replay --out results/adaptation-291204`. Check `uv run pyright experiments/tapes.py experiments/reviewer.py experiments/adaptation.py tests/test_adaptation.py`.
