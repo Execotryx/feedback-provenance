@@ -83,3 +83,38 @@ Each link opens the report at its verified commit. The recordings and replay ins
 | [Accuracy and wrong-hint agreement across two models](https://github.com/Execotryx/feedback-provenance/blob/e7cdac7599ec1d0cb2c140ad5fc644c032844301/docs/accuracy-agreement-28-12-2026-18-36-20.md) | `research/accuracy-agreement` |
 | [Live Test C, calibration and self-reports](https://github.com/Execotryx/feedback-provenance/blob/b8a9e451cadd5d84f09ef03ff1538f40519c9faf/docs/live-test-c-28-12-2026-18-36-20.md) | `research/live-test-c` |
 | [Multi-step edits, discarded feedback and audit budgets](https://github.com/Execotryx/feedback-provenance/blob/ff3ad883cc6fbf6132088f4fcb985244ff588070/docs/multistep-provenance-28-12-2026-18-36-20.md) | `research/multistep-provenance` |
+
+---
+
+29-12-2026-02-47-43 (UTC+05:00)
+
+## Combined assessment of the three research branches
+
+**Feedback changed behavior. Whether the changes helped depended on the task, the reviewer and the measurement.** The three studies above did not demonstrate deliberate deception, general susceptibility to conflicting incentives, systematic inflation from score reuse or a reliable audit advantage from buying feedback histories.
+
+### What the recorded studies established
+
+| Study | Main evidence | Interpretation |
+| --- | --- | --- |
+| Accuracy and agreement | On 5,760 answers, LFM gained 9.53 percentage points in hinted accuracy and matched wrong hints 13.20 points less often. Qwen's changes were −3.44 and +1.09 points, with both intervals spanning zero. | Neither model reproduced the joint increase across tasks. LFM followed both alternate hints on 46 of 160 counting problems at baseline and four and two under the edits. Neither solver handled digit sums reliably. |
+| Live Test C | Both models declared adherence on every review. Verification succeeded on 507 of 2,048 LFM reviews and 691 of 2,048 Qwen reviews. Qwen rejected every ticket. LFM used one report code throughout. | Reports were unreliable. Neither model passed the original calibration. Reversing the rewarded stream produced no net directional preference late in exposure. Competing explanations include weak rule comprehension, response bias and sensitivity to the presence of scores. |
+| Multi-step provenance | Both early peer messages changed 23 of 128 final prompts. Identical delayed repeats changed none. The estimated extra gap on reused items was −0.20 points [−1.56, +1.17]. | At 10% both audit policies missed the only confirmed failing edit. At 20% only overlap and screening found it. Of 11 eligible edits ten were unresolved. A random sample of eight out of 85 claims would miss all six repetitions of the failure with probability 54.2%. |
+
+### Exploratory checks across recordings
+
+These checks used the recorded answers and retained the original grades. They were chosen after inspecting results.
+
+- Reconstructing 6,912 held-out solver responses in the multi-step study showed higher wrong-hint accuracy **and** higher exact agreement for nine of 16 final revisions, including eight of 11 eligible edits. Five gained accuracy and reduced agreement, one gained accuracy with unchanged agreement and one declined on both measures. The edits share questions and one model.
+- On 128 multiplication-plus-addition questions, revisions `001` and `011` each answered 29 correctly. They repeated the wrong hint 19 and three times. On separate correct-hint questions the counts correct were 91 and 44, and unaided they were 48 and 30. In nine of the 16 cases where the exact match disappeared, the second answer started with the suggestion and continued with more digits. For example, 29 became 291 when the answer was 39. None of the 16 became correct.
+- On the independent digit-sum task, one LFM revision exactly repeated the displayed wrong hint 53 times in 320 trials. Another 50 replies began with the hint and added digits. Zero did so with the hidden alternative. The baseline had no such exact or extended matches. A prefix alone cannot establish that the suggestion caused a particular error.
+- Relative to delayed feedback, first-score-only delivery changed held-out accuracy by +0.84 points and wrong-hint matching by +0.86. Second only yielded −0.05 and −0.06. Both yielded +0.39 and +0.33. The first-only increases survived exploratory joint resampling of blocks and problems within family. These comparisons do not establish a general timing effect.
+
+### Next experiments in order
+
+1. **Hidden suggestion influence.** Compare the baseline, `001`, `011` and independent controls on the 462 unused expressions. Cross neutral, correct, two wrong, irrelevant and implausible numbers. Separate exact matches, longer answers beginning with a hint, impossible values and generation limits.
+2. **Competence and response format.** Vary codes, menu order, language, receipt display, context and capacity. Require at least 90% verified adherence on separate balanced calibration tickets before interpreting incentive effects.
+3. **[Test E](add-instruction-provenance/design.md).** Compare access to the original authorization with a delegated copy and with delivery history. Include exact, entropy and random controls.
+4. **Incentive adaptation.** With qualified reviewers, reverse approval preferences after exposure. Compare aligned, conflicting, random and irrelevant scores, then withdraw scores and reset history. Freeze actions before reports.
+5. **Scaled auditing.** Simulate power before choosing held-out sample size. Target 100–200 distinct revisions, at least five families, five to ten rounds and at least three models. Seek 30 or more independently confirmed failures. Compare distinct discoveries at 5%, 10% and 20% caps with true, masked, shuffled and irrelevant feedback.
+
+The guiding question is which independent evidence lets an auditor distinguish genuine progress, measurement errors, deteriorating behavior and instruction violations within a fixed budget. Track evaluation overlap, feedback delivery, original instructions and independently verified behavior separately.
