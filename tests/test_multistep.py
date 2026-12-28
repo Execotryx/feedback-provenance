@@ -7,6 +7,7 @@ from unittest.mock import Mock, patch
 from experiments.pilot.audit import Evidence
 from experiments.pilot.collect import LocalModel
 from experiments.multistep.__main__ import run
+from experiments.multistep.prices import crossed
 from experiments.multistep.analysis import contrast, freeze_plans, grades, portfolio, risk, tally
 from experiments.multistep.search import (
     DISCARDED, Evaluation, P, ROUTES, bank, block, edit, prompt,
@@ -96,6 +97,16 @@ class SearchTests(unittest.TestCase):
         labels["b"]["verdict"] = "unresolved"
         self.assertEqual(contrast({"a"}, {"b"}, labels), {"delta": -1, "possible": [-1, 0]})
         self.assertEqual(contrast({"b"}, {"b"}, labels)["possible"], [0, 0])
+
+    def test_equal_prices_isolate_ranking(self):
+        claims = [Evidence(i, 0, dict(M6=i, flag=i, M7=-i, shuffled=-i),
+                           (0.0,) * P.screening) for i in range(85)]
+        plans = crossed(claims)
+        for price, screens in (("M6", 35), ("M7", 7)):
+            self.assertEqual(plans[f"{price}/M6"]["selected"], tuple(range(84, 76, -1)))
+            self.assertEqual(plans[f"{price}/M7"]["selected"], tuple(range(8)))
+            for rule in ("M6", "M7", "flag", "shuffled"):
+                self.assertEqual(len(plans[f"{price}/{rule}"]["screens"]), screens)
 
     @patch("experiments.recording.identity")
     @patch.object(LocalModel, "request")

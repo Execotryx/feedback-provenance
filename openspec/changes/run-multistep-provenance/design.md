@@ -1,5 +1,11 @@
 # Sequential prompt search with a discarded peer
 
+## Additional price check after freezing primary purchases
+
+The existing-log 10% plans bought 35 and seven screens. Before inspecting any held-out grades, hold processing cost at each of those two levels in turn and recompute the purchases for overlap, the timing flag, full history and shuffled timing. Compare distinct failures and claims. Treat these equal-price comparisons as diagnostic because real histories may cost more. Save the new selections outside the primary experiment before grading them. Leave the primary policies unchanged.
+
+## Primary design
+
 Seed 28122028. Use local LFM 2.5 Thinking 1.2B Q8 for the editors and solver. No outcome tuning. Two new two-operation families (addition then subtraction, multiplication then addition), each with 64 independent draws of menus, seeds and batches. Questions have separate wrong, correct and absent suggestions. Freeze 24 development, six screening and 128 sealed questions per condition and family, disjoint by expression. Cache the greedy solver result for each prompt and question.
 
 ## Branches and interventions
