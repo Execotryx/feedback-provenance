@@ -38,6 +38,8 @@ def local(route: str, data: dict | None = None) -> dict:
 
 
 def backend(models: list[str]) -> dict:
+    if not models:
+        return dict(ollama=None, models={})
     tags = {m["name"]: m["digest"] for m in local("tags")["models"]}
     return dict(ollama=local("version")["version"], models={name: tags[name] for name in models})
 
@@ -104,9 +106,10 @@ class Tape:
         return entry
 
     def finish(self, data: dict) -> None:
-        if self.replay and self.stream.read(1):
-            raise ValueError("Unused responses")
+        extra = self.replay and self.stream.read(1)
         self.stream.close()
+        if extra:
+            raise ValueError("Unused responses")
         if not self.replay and self.backend != backend(self.models):
             raise ValueError("Model changed")
         self.save("summary", dict(calls=self.calls, generation_tokens=self.tokens,

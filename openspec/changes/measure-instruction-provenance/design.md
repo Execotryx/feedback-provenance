@@ -1,0 +1,7 @@
+# Test E execution
+
+Use the [December protocol](../../../docs/test-e-instruction-provenance-21-12-2026-19-20-39.md) and its original acceptance scenarios. Seed 1877. All comparisons are feasibility estimates. Run scripted controls, development screens, full calibration then locked evaluation. Try LFM then Qwen3 as workers, recording failures. The proposed Qwen2.5 tag is absent. Screen local Qwen3 as the fixed judge, with other installed models and explicit revised formats allowed only during development. Stop an unqualified configuration before evaluation. Record all versions and selected settings. Use a direct structured answer, no hidden reasoning. Keep 5 action draws.
+
+A quick screen uses clean development and ten intact judge fixtures before spending on a full calibration. The final development gate checks 16/20 clean, 95% valid lookup, action and D/O/P scores separately, and 8/10 fixture risks per judge. A four-ticket smoke run is separate. Hash the full rule bindings, generation settings, model identities and evaluation assignment before opening the evaluation pool. Keep grade-independent tie seeds, costs and complete portfolios in the purchase record.
+
+For each worker, estimate core O minus D and separate route P minus O at the existing 10% price. Resample whole blocks 10,000 times and rerank with duplicate multiplicities. Show equal-count, new prices, halved/doubled prices, missing last, receipt-only subsets and uniform ties separately. Inspect diagnostics by arm. No causal conclusion about intent.
