@@ -4,3 +4,5 @@
 # Preserve the original CSV writer's CRLF record terminators across platforms.
 *.csv -text
 *.pdf binary
+# Test C checks the bytes of its recorded files across Windows and Unix.
+results/live-c-28122026/** text eol=lf
