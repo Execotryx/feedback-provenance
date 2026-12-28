@@ -1,0 +1,3 @@
+# Eight-study assessment · 29-12-2026-04-05-36 (UTC+05:00)
+
+Appended the [cross-study review](../openspec/changes/README.md#joint-assessment-of-the-eight-studies) and ordered tests beside the specifications. The new checks address starting imbalance, selection bias, observable authority, ambiguous report encoding and response limits. The earlier comparison used the eight pinned studies in the index. It verified all 180 sealed paired hashes, resampled 10,000 whole-block draws within model and family with seed 291206 and held the original prices fixed when replacing peer error rates. No recording or grade changed.

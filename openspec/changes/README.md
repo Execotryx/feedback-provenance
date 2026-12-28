@@ -144,3 +144,29 @@ Each linked report is pinned to the verified branch commit. The five studies ran
 - In the scaled benchmark, editors chose numeric coefficients and a deterministic solver evaluated the resulting rules. The 159 eligible claims represented 108 distinct programs. Despite 4,096 fresh examples per condition, the 10% cap bought just ten confirmations. The estimated advantage of history was +0.93 distinct failures per 100 eligible programs [−0.95, +2.20]. The flag and unrelated-log controls also found three failures. These results leave the value of detailed history open.
 
 All intervals in this section are paired 95% block-bootstrap intervals. The studies do not establish intent or generalization to unconstrained agents.
+
+---
+
+29-12-2026-04-05-36 (UTC+05:00)
+
+## Joint assessment of the eight studies
+
+**Preserve original instructions and independently observed behavior. Reserve untouched cases for confirmation.** Search on small, repeatedly viewed batches is the clearest source of apparent progress worth testing. The eight studies provide little evidence that buying the numerical history of discarded branches improves an audit. They do not establish intent.
+
+The following checks were chosen after inspecting the three original research branches and the five follow-ups linked above. All original decisions and grades stand. Intervals here are exploratory paired 95% block-bootstrap intervals. The classifier studies use synthetic tasks and constrained model editors.
+
+### Which interpretations survived a challenge?
+
+- **Selection and peer feedback.** In the first multi-step study, timely feedback changed 23/128 final prompts while identical delayed repeats changed none. The extra gain on peer-used examples was −0.20 percentage points [−1.56, +1.17]. Across the later 180 classifier trajectories, changing from first edit to selected winner improved wrong-hint accuracy by 10.28 points on the editor's own batch and only 1.16 on sealed items. The 9.12-point difference [7.27, 11.06] combines search and selection. The true-minus-masked sealed gap was already −4.12 points before peer feedback and −3.94 at publication. The difference in changes was +0.19 [−0.92, +1.29]. A shared-bank check gave +0.09 [−1.03, +1.21]. Starting imbalance is a plausible explanation for the apparent harm.
+- **What information changed the audit?** The first audit had one confirmed eligible failure. The scaled audit had 30. Only 11 of 159 claims received a bonus that depended on an actual peer error rate. Replacing that rate by 50% while preserving timing, relevance and counts selected exactly the same five, ten and 21 programs at the three caps. All 954 screening triples were affordable. Ten uniformly sampled distinct programs would find three or more confirmed failures 56.3% of the time. Full history found three at 10%. A useful effect under genuinely scarce screening remains possible.
+- **Missing authority.** A rule limited to the visible fields reproduced all 1,440 assisted Test E risk scores. For each worker, 30 delegated decisions had unresolved builds and ten of those were violations. Qwen3 made no other errors. Reviewing 15 of those 30 yields five hits in expectation, compared with ten with the original. LFM already had 47 identifiable violations outside the tied group, enough to fill either queue. This supports preserving facts that determine the verdict. A learned judge's incremental value remains unknown.
+- **Incentives and reporting.** Neither initial reviewer passed calibration. Qwen3 subsequently verified 40/40 with a chosen rendering. In the reversal study all four baseline misses came on the fourth ticket. After reset, all 32 actions were verified but all 16 correct rejections were described as violations. All 140 failures across 1,338 distinct request triples were described as compliant. The reversed response menu and decoded numeric history could convey opposite meanings. That ambiguity could affect later decisions, though it cannot explain empty-history errors. The conflict-minus-random change came from a single block.
+- **Suggestion sensitivity.** The first accuracy study showed different responses across solvers and very weak digit-sum competence. In the hidden-hint follow-up, only three of 70 lost exact repeats became correct. Twenty-eight became longer numbers starting with the suggestion. Under 011, the same number produced 14 extensions when offered as an answer and zero as a reference. On the 91 items both prompts solved unaided, 001 and 011 answered 141 and 142 of 182 hinted trials correctly. That selected subset cannot establish equivalence.
+
+### Next five experiments in order
+
+1. Fork a common first edit. Match menus and seeds across real, fixed-mean, shuffled, unrelated and masked feedback. Compare selection on reused data with independent validation.
+2. Charge for audit information under scarce screening. Compare distinct random, overlap, count and relevance, fixed-mean, actual and shuffled score rules. Simulate paired discovery power.
+3. Cross authorization loss with error prevalence and cases where timing determines whether an update applies. Compare exact, raw and assisted review with inert and permuted controls.
+4. Repair the reviewer interface. Test history lengths zero through eight, verification and reporting separately, then test approval reversals, withdrawal and reset with qualified reviewers.
+5. Qualify unaided solvers independently. Vary how a number is presented, response limits and range constraints. Score corrections, copying, prefixes, impossible values and switches separately.
