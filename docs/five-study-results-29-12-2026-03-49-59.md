@@ -1,0 +1,3 @@
+# Five follow-up reports · 29-12-2026-03-49-59 (UTC+05:00)
+
+Added a [dated results index](../openspec/changes/README.md#results-of-the-five-follow-ups) beside the original questions so the comparisons can be read against the initial assessment. Pinned all five report links to remote commits after replaying their recordings from clean archives. Kept experiment implementations and data on their own branches. Recorded the assisted-review requirement, missed baseline gate, verified recovery and uncertainty in distinct discoveries because each limits interpretation. No earlier measurements or grades were changed.

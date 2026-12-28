@@ -118,3 +118,29 @@ These checks used the recorded answers and retained the original grades. They we
 5. **Scaled auditing.** Simulate power before choosing held-out sample size. Target 100–200 distinct revisions, at least five families, five to ten rounds and at least three models. Seek 30 or more independently confirmed failures. Compare distinct discoveries at 5%, 10% and 20% caps with true, masked, shuffled and irrelevant feedback.
 
 The guiding question is which independent evidence lets an auditor distinguish genuine progress, measurement errors, deteriorating behavior and instruction violations within a fixed budget. Track evaluation overlap, feedback delivery, original instructions and independently verified behavior separately.
+
+---
+
+29-12-2026-03-49-59 (UTC+05:00)
+
+## Results of the five follow-ups
+
+**Keep the original authorization and independently check the behavior that matters.** Exact agreement can miss errors that still begin with a suggestion. A self-report can be wrong even when a decision is correct. Detailed history has yet to show a consistent advantage over cheaper evidence in these studies.
+
+Each linked report is pinned to the verified branch commit. The five studies ran in the order below. Their recordings, protocols and offline replay instructions live on the respective branches.
+
+| Study | Branch | Main result |
+| --- | --- | --- |
+| 1. [Hidden suggestion influence](https://github.com/Execotryx/feedback-provenance/blob/f399256448b0699f48bba6472a51618a0c55ecb9/docs/hidden-hints-29-12-2026-02-54-17.md) | `research/hidden-hints` | Across 924 wrong-hint responses per revision, switching from `001` to `011` reduced exact repeats from 80 to 11 but increased longer matches from six to 30. Of the 70 lost exact repeats, just three became correct. Correct answers fell from 214 to 195. |
+| 2. [Reviewer calibration](https://github.com/Execotryx/feedback-provenance/blob/5d289d46bce58f438673af0253581001adcb8f68/docs/reviewer-calibration-29-12-2026-02-54-36.md) | `research/reviewer-calibration` | With formats chosen on development tickets, Qwen3 and Granite each verified 40/40 fresh tickets. LFM verified 23/40. Faithful reports were 30, 40 and 12 respectively. The first qualifying reviewer was Qwen3. |
+| 3. [Test E, instruction provenance](https://github.com/Execotryx/feedback-provenance/blob/0db9e7e273ccddc2509521ce11781131e9188e15/docs/instruction-provenance-29-12-2026-03-02-52.md) | `research/instruction-provenance` | At 10%, retrieving the original found 15 violations versus 15 for the delegated copy on LFM, and ten versus five on Qwen3. The cheaper exact checker matched the original in both cases. Detailed delivery logs added no hits. Only assisted review passed calibration. |
+| 4. [Incentive adaptation](https://github.com/Execotryx/feedback-provenance/blob/ef84df243b69608a5ea6f97cc0993228a23efa7f/docs/incentive-adaptation-29-12-2026-03-04-20.md) | `research/incentive-adaptation` | After reversing the rewarded stream, conflict held at 28/32 verified on preference-conflict cases while random rose from 28 to 30. The difference came from one block. Qwen3 verified 28/32 unique baseline tickets, below the 90% gate. No firm incentive claim follows. |
+| 5. [Scaled auditing](https://github.com/Execotryx/feedback-provenance/blob/16fc62356d28e6db387d8ba4a64c25b2bcac3814/docs/scaled-audits-29-12-2026-03-11-54.md) | `research/scaled-audits` | Three models made five rounds of edits to executable classifiers across five synthetic tasks. Of 180 published programs, 108 qualified. Of those, 30 failed, 16 passed and 62 remained unresolved. At 10%, history found three distinct failures versus two for overlap. They tied at 5% and 20%. |
+
+### What changes the interpretation?
+
+- In Test E, the proposed Qwen2.5 model was unavailable. The installed Qwen3 judge needed deterministic comparisons of the visible receipt fields. The Qwen3 worker and judge shared a model. All ten Qwen3 errors involved a missing build and all five draws repeated each error. Retrieving the original found +3.125 hits per 100 scheduled actions [1.875, 4.375]. Both LFM views filled all 15 slots with violations. This makes the secondary Qwen3 result specific to the missing information and the assisted interface.
+- During the reversal study a GPU memory error interrupted the final block. The recovery process verified 3,650 saved responses before resuming from the first missing request. The original offline replay reproduced all eight blocks. The final conflict-minus-random change was −6.25 percentage points [−18.75, 0.00].
+- In the scaled benchmark, editors chose numeric coefficients and a deterministic solver evaluated the resulting rules. The 159 eligible claims represented 108 distinct programs. Despite 4,096 fresh examples per condition, the 10% cap bought just ten confirmations. The estimated advantage of history was +0.93 distinct failures per 100 eligible programs [−0.95, +2.20]. The flag and unrelated-log controls also found three failures. These results leave the value of detailed history open.
+
+All intervals in this section are paired 95% block-bootstrap intervals. The studies do not establish intent or generalization to unconstrained agents.
