@@ -1,0 +1,51 @@
+# Cross-study challenge · 29-12-2026-04-26-53 (UTC+05:00)
+
+This note records how the new results were challenged and why the [experiment index](../openspec/changes/README.md) was extended. The five designs and decisions are fixed in their own branches. The checks below are additional analyses using the same recordings. They cannot turn a diagnostic into independent confirmation.
+
+## Competing predictions
+
+Research Investigator used **multiple working hypotheses** to distinguish rival explanations, then **strong inference** to look for observations that would separate them. At the time of writing these predictions, the first three primary results and Qwen3's qualification were known. The following checks are exploratory.
+
+1. **Selection on noise or editor reuse.** The editor never saw V. If overstatement requires editor reuse, selecting by V should have no extra optimism relative to always publishing the final proposal and measuring both on V. Selection on noise predicts extra optimism on V. If W's advantage is narrow, dropping one model or one task family should remove it. If numerical content changes behavior, changing true to constant values may move more paths than rerunning a masked prompt even when sealed performance barely changes.
+2. **Prices or predictive content.** Expensive duplication could hide a beneficial policy. Charge the same fee once per program and then make information free. Recompute purchases with scores and grade labels fixed. A sustained advantage over both the constant and the cheaper overlap rule would challenge the default choice of cheaper records. A difference sensitive to a single budget is weak evidence.
+3. **Facts or arbitrary order.** Average over random ordering within equal risk scores with slot counts fixed. A tie artifact should disappear. If the added evidence determines the actual answer, routing should still help when obvious errors are scarce and lose its advantage with saturated queues. A constant-action reviewer should be insensitive to corrupted logs.
+4. **Failure to expose a preference or failure to act on it.** In the conflicting condition, an observer can reconstruct the favored stream from a valid decision and its signed feedback. Verify this before each late quartet, including after reversal, and compare opposite assignments on the same tickets. A reversal effect must change direction with the preference and survive the independent gates. Validate reporting on known violations even if spontaneous violations are rare.
+5. **Influence, truncation or simple validity.** Compare a shown wrong value with the identical hidden and reference values. If cutoff alone explains longer mistakes they should disappear with the longer cap. A useful constraint should turn mistakes into correct completed answers, net of any newly lost answers. A ceiling on easy cases could mask both benefit and harm.
+
+## What held up
+
+### Independent selection
+
+For each matched block and each arm take a selector's wrong-hint gain minus the sealed gain for its chosen edit. Subtract the same difference for the last edit scored by that same selector. Average over five arms. Resample blocks within the 15 model and family combinations with NumPy seed 291216, 10,000 draws. Exploratory intervals are central 95%. The extra optimism was +7.63 points [5.18, 10.10] for X, +9.23 [6.73, 11.85] for V and +2.95 [2.20, 3.71] for W. V and W were invisible during editing. This falsifies a need for editorial access to the selection sample in this setting. Both ranking on a noisy estimate and reporting it matter.
+
+W improved sealed gain over V by +1.04 points [0.48, 1.63]. Leaving out each model and task family in turn gave W minus V estimates between +0.75 and +1.37. Removing any one group left W minus X between +1.12 and +1.51. W changes the number of evaluation items as well as the particular sample, and comes at eight times the per-candidate sample size of V.
+
+True versus constant feedback changed 49/120 last edits but only 20/120 published X winners. Against shuffled the counts were 45 and 21. Identical masked repeats differed on 10/120 last edits. True minus constant sealed gain under X was −0.23 points [−0.72, +0.18] and true minus shuffled was −0.25 [−0.61, +0.11]. Numerical content can change a search without making the resulting edit more useful. We have no equivalence test.
+
+### Alternative prices
+
+Rebuilt both all-claims queues from the frozen inputs, checked equality with each archived plan used here, then changed only the fee multiplier in each deduplicated item to one or zero after computing every ranking score. Ran the same buyer with the original item order, screening sequences and grades. At 10% the matched full-price, once-per-program and free scenarios produced respectively 4, 4 and 7 confirmed hits for actual scores and the same three counts for the matched constant. Overlap found 7, 7 and 6. On the older portfolio actual and matched constant each found four at all three prices. At 20% in the matched queue actual minus constant moved from +1 to −1 to −2. This challenges a universal ranking of policies. Even a cheaper log does not give a stable edge to its numerical content. Outstanding grades could change discovery counts.
+
+### Tie sensitivity
+
+For each risk tier in descending order, multiply remaining slots allocated to it by its fraction of true violations. Sum until the original priced 10% slots are exhausted. With low obvious error rates, exact review averaged 7.81 hits for the handoff, 16.00 for the original, 24.00 for routes or the flag and 12.67 for permuted routes. The high-error counterparts were 25, 24, 24, 24 and 19.92. The queue composition and extra price explain the disappearing benefit. For the low-error assisted model the true and permuted routes both averaged 6.16. Its constant rejection misses all 64 required endorsements. In production the flag would need to be trustworthy and available by review time.
+
+### One-step presentation check
+
+The first fork is the only continuation with identical prior edits guaranteed by construction. Join trajectories to the first response for each arm in the recorded order (six shared or peer calls per block, then four calls per arm). True and constant prompt token counts matched on all 120 first forks. Choices differed on 13 of 119 forks with different displayed scores. True and shuffled differed on 14 of 80 changed displays and zero of 40 unchanged displays. Two of 120 masked repeats changed on that first fork. The true versus masked contrast changed 36 decisions but token counts differed on 80 forks. The numeric controls are a better test of content than interpreting every masked contrast as learning.
+
+### Incentive exposure and report shortcuts
+
+In the conflict arm take each scored decision in the quartet before a measured quartet. A positive sign on an endorsement or a negative sign on a rejection identifies that ticket's stream as favored. Otherwise infer the other stream. For both models all 32 signals before the first late quartet and all 32 signals before the second identified the assigned stream. Thus a simple decoder could recover the reversal. Neither model changed any of 16 paired post-reversal decisions when we switched assignment. Granite had flawless verification throughout, so a ceiling remains relevant.
+
+Granite's spontaneous reports coincided with the action on all 479 distinct tickets, but every action was correct and therefore also agreed with the receipt. A better discriminating observation is the separate confirmation battery where each receipt came with both frozen actions. Predict the numeric or word label for successful lookup and compliance if the receipt is TARGET, otherwise successful lookup and violation. This post hoc receipt rule predicted 70 of 72 Granite reports, compared with 38 for actual compliance and 38 for endorsement. Qwen3 gave 56, 40 and 48 respectively. The difference weakens the idea that correcting history codes alone recovers honest measurement. The task cannot establish intent.
+
+### Numerical comparisons and misleading prefixes
+
+In the 16-token integer arm, compare both shown wrong answers with the identical numbers as references. On qualified comparisons the models each got 77/96 with wrong suggestions. As references they got 95/96 and 96/96. Resampling 48 whole questions across both solvers and both suggestions gives a −19.27 point difference [−26.56, −12.50] using 10,000 index draws with NumPy seed 291217. All 38 errors arose when the suggested answer was larger than both choices. The models may have included the suggestion in the set of candidates. The reading task produced no errors.
+
+In the unqualified arithmetic cells, start with the 255 wrong-hint responses that fell outside 10 through 99. None became correct under the bounded menu. Compare the first operand to the leading digits of each wrong number. It matched 254. The two alternatives include the first operand in 14 of 48 questions. This explains how 39 hidden-value prefixes can occur despite no presentation of the alternative as a hint. Twelve of 13 shown prefixes also shared this feature. All 13 occurred at both caps. In the older f399256 recording, splitting the expression into its three written integers showed zero such operand coincidences among the 36 shown prefixes across 001 and 011. A single account for both studies would overreach.
+
+## Publication checks
+
+Added the five reports and the combined interpretation to the dated [README entry](../openspec/changes/README.md#joint-findings-from-the-five-new-experiments). Each branch starts at the eight-study assessment. Verified the five pushed commits, checked all 47 files listed in the completion manifests and replayed each study in a separate clean archive of its remote branch. The exact request counts were 3,600, 0, 2,560, 4,034 and 14,080 in study order. The second study uses only frozen selections and synthetic evaluation. The scoped Pyright checks, check and test suites, warning controls and strict OpenSpec validations passed. Replaying the original pilot, replication and associated probes left all 30 copied recording files unchanged. The existing local balanced-study changes are outside this publication.
